@@ -2054,18 +2054,18 @@ VANGUARD_SUMMARIES = {
             'Some caution is wisdom; some is fear wearing a sensible suit. The test is whether the reason changes. Prudence updates when new information arrives; fear finds a new reason when the old one is answered. Pick one thing you have postponed more than twice and write down each reason you gave. If the reasons keep changing but the decision never does, the data you are looking at is fear, and the useful question is what exactly you are afraid of losing.'
         ),
     },
-    '2026-11-30': {
-        "title": 'Multiply the Right Thing',
+    "2026-11-30": {
+        "title": 'The Monday After Jarvis: Multiply the Right Thing',
         "chapter": 'Chapter 9: AI as Force Multiplier',
         "summary": (
-            'AI multiplies whatever it is pointed at: a clear process becomes faster, a confused one becomes faster confusion. Before you add another tool, pick one workflow you are tempted to automate and write the steps on one page, as you would explain them to a new hire. If you cannot do it cleanly, fix the process first. A force multiplier on a weak position only gets you to the wrong place sooner.'
+            'This weekend business leaders went from setting up accounts to running agents connected to their own knowledge and their own code. The harder part starts on an ordinary Monday. AI multiplies whatever it is pointed at, so point it at one workflow you understand well enough to write on a page. Run your weekend build on real work this week, review every result yourself, and fix the process before you scale it. A multiplier on a weak process only gets you to the wrong place sooner.'
         ),
     },
-    '2026-12-01': {
-        "title": 'Who Do You Only Hear From When Something Is Wrong?',
+    "2026-12-01": {
+        "title": 'Not Everyone Was in the Room: Take the Weekend Back to Your Tribe',
         "chapter": 'Chapter 10: Tribe as Coordination',
         "summary": (
-            'Coordination breaks down in the quiet spaces, with the people you only contact when there is a problem. Every such exchange starts with friction because there is no trust in the account to draw on. Name one person in your tribe, team or client base you only hear from in a crisis. Reach out this week with something useful and no request attached. The next difficult conversation will start from a different place.'
+            "Coordination is what turns one person's learning into a tribe's capability. Around 40 people spent the weekend building agents in Zagreb; most of the people they work with were not there. Pick one thing you learned, a context file, a second brain, a single habit, and show it to someone in your tribe or team this week, on their work rather than yours. A skill that stays with the person who attended is a souvenir. One that spreads is coordination."
         ),
     },
     '2026-12-02': {
@@ -4666,6 +4666,22 @@ TALI_STEPS = {
         'focus': "Chasing Jarvis starts today: three days with Dr. Tali Režun and Srđan Jovanović to build and test your own AI prototype. Dr. Tali opens every programme with 'a domain expert powered by AI becomes superhuman', on one condition: you learn to give agents the right context. Chapter 6 adds the discipline of the campaign: intent first, then action. Today's AI News is the warning: an app agency found many AI-built prototypes it was asked to rescue had never launched, and owners didn't always control their own code.",
         'question': 'By Sunday you should have a working AI prototype. In one sentence: what problem will it solve, for whom, and how will you know on Sunday that it works? Then name the one piece of context about your domain that the agents will need from you on day one.',
         'model_answer': "A good mission sentence is narrow enough to finish in three days, for example: 'Turn the weekly sales export into a one-page summary for the regional manager that flags the three accounts that dropped most; it works if she would send it on unchanged.' Notice what that rules out: no dashboard, no new data source, no feature you cannot test by Sunday. The context is the part only you can supply: the rules you apply without thinking, what a good output looks like, two real examples, and the exceptions that trip up new people. Write it in plain files you own, and keep your own copy of everything the prototype depends on; the agency study found owners who could not take their own app with them. The Vanguard move: write the sentence and the context file before 09:00 Zagreb time, and test the prototype against that sentence at the end of each day.",
+    },
+    "2026-11-30": {
+        'step': 'After Chasing Jarvis — AI as Force Multiplier',
+        'title': 'From Weekend Build to Monday Work',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7532478966713159681/',
+        'focus': "Dr. Tali's Day 2 post sums up the weekend: business leaders, not developers, went from setting up accounts to running agents connected to their own knowledge and their own code repositories in a single day. Chapter 9's test is what happens next: a force multiplier only helps if it is pointed at real work and checked. Today's AI News is the reminder that comes with GitHub: coding agents have been leaking passwords and keys into public repositories.",
+        'question': "Dr. Tali's Day 2 point: in one day, business leaders went from setting up accounts to running agents connected to their own knowledge and code. Now it's Monday. Which one task from your Chasing Jarvis build will you run on real work this week, and what is your rule for checking every result and keeping passwords and keys out of your repository?",
+        'model_answer': "Pick the task that recurs and that you can judge quickly: a weekly report, a client summary, a first draft you already write by hand. If you can't tell in two minutes whether the output is right, it's the wrong first task. Run it alongside your normal method for a week, compare, and keep a short note of every correction; those notes become the context that makes next week's run better. For the repository, three habits cover most of the risk: keep keys and passwords in a local file that is never committed, add the agent's own settings folder to .gitignore, and look at what a commit contains before you push it. The Apiiro finding came from a convenience click, not an attack. The Vanguard move: choose the one task today, write your checking rule in one line, and make sure your repo holds code and documents, never secrets.",
+    },
+    "2026-12-01": {
+        'step': 'Chasing Jarvis Warm-up — Tribe as Coordination',
+        'title': 'Not Everyone Could Be in the Room',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/',
+        'focus': "Dr. Tali closed the Chasing Jarvis module in Zagreb and, because not everyone could be in the room, opened a free self-paced Warm-up course: read his articles, build one small thing, prove it with your own repository and commits, pass a quiz per module. Chapter 10 asks the same of every participant: turn what one person learned into something the tribe can use. Today's AI News shows why the files must be yours: AI app builder Rocket is closing and telling users to download their code.",
+        'question': 'Dr. Tali opened the free Chasing Jarvis Warm-up because not everyone could be in the room, and the course checks real evidence: your repository, your commits, your live address. Who in your tribe or team would benefit most from what you built or learned this weekend, and what one thing will you show them this week so it works on their own computer and in their own files?',
+        'model_answer': "Choose the person with the most repetitive work and the least time to learn, not the most enthusiastic colleague. Then pick the smallest thing that changes their week: a context file for one recurring task, a second-brain folder with three of their own documents in it, or a single prompt that turns their raw notes into a client summary. Set it up on their machine, with their files, so it keeps working after you leave the room; a demo on your laptop is forgotten by Friday. Rocket's shutdown is the reason to insist on that: anything that only lives inside one platform can be switched off for reasons nobody controls. Point them to the free Warm-up for the rest. The Vanguard move: name the person today, book thirty minutes, and leave them with one working file they own.",
     },
 
 
@@ -7284,8 +7300,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "An app agency's review of 570 project inquiries found most apps it was asked to rescue had never launched, AI-built prototypes often arrived unfinished, and in five of six recent sales calls owners did not fully control their own code or accounts; the agency says its data isn't representative",
-    "source": 'AppMakers USA',
+    "headline": 'Rocket, an Indian AI app builder and rival to Lovable and Replit that says over 1.5 million people have used it, will shut down on 31 December after a planned funding round fell through; users are being told to download their code and data before then',
+    "source": 'TechCrunch',
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7637,6 +7653,16 @@ AI_NEWS_OVERRIDE = {
         "headline": "An app agency's review of 570 project inquiries found most apps it was asked to rescue had never launched, AI-built prototypes often arrived unfinished, and in five of six recent sales calls owners did not fully control their own code or accounts; the agency says its data isn't representative",
         "source": 'AppMakers USA',
         "url": 'https://www.24-7pressrelease.com/press-release/540850/ai-built-app-prototypes-are-reaching-agencies-unfinished-appmakers-usa-inquiry-study-finds',
+    },
+    "2026-11-30": {
+        "headline": "Security firm Apiiro found 2,539 passwords and keys in 1,994 public GitHub repositories, many saved by Claude Code's 'don't ask again' approvals file and committed with the code; Together AI later disclosed its own coding agent pushed a private key to a public repo",
+        "source": 'The Hacker News',
+        "url": 'https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html',
+    },
+    "2026-12-01": {
+        "headline": 'Rocket, an Indian AI app builder and rival to Lovable and Replit that says over 1.5 million people have used it, will shut down on 31 December after a planned funding round fell through; users are being told to download their code and data before then',
+        "source": 'TechCrunch',
+        "url": 'https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down',
     },
 }
 

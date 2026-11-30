@@ -258,6 +258,8 @@ def build_briefing():
 "2026-11-25": {"quote": "📄 <b>Superintelligence is arriving. Who decides how fast, and who is asked?</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530928180904386560/"},
 "2026-11-26": {"quote": "📄 <b>A domain expert powered by AI becomes superhuman.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531298348130275328/"},
 "2026-11-27": {"quote": "📄 <b>A domain expert powered by AI becomes superhuman.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531298348130275328/"},
+"2026-11-30": {"quote": "📄 <b>Chasing Jarvis, Day 2: the cohort stopped learning about agents and started building them.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532478966713159681/"},
+"2026-12-01": {"quote": "📄 <b>Not everyone could be in the room: Chasing Jarvis Warm-up, a free self-paced course.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/"},
     }
 
     lines = []
@@ -413,6 +415,8 @@ def build_briefing():
         "2026-11-25": "OpenAI's chief scientist has proposed that rival AI labs agree common limits they won't cross until safety monitoring catches up, a positive-sum bet in the middle of a race. Chapter 4: which of the five axioms would the people who deal with you every week say you actually live by, and which one would none of them pick?",
         "2026-11-26": "OpenAI will now pay local experts up to $8,000 a month to help independent small businesses adopt AI for free. Chapter 5: next year's dangerous competitor may be a small one getting a coach this month. Which small signal in your market have you dismissed, and would it worry you if it doubled every quarter?",
         "2026-11-27": "Chasing Jarvis starts today at 09:00 Zagreb time (10:00 SA). A new agency study found most AI-built prototypes it was asked to rescue had never launched, and owners often didn't control their own code. Chapter 6: what single mission will your prototype serve by Sunday, and will you own every file it runs on?",
+        "2026-11-30": 'Chasing Jarvis is done: around 40 people left Zagreb with their own agents, second brains and GitHub repos. A security firm just found 2,539 passwords and keys leaked into public GitHub repos by coding agents. Chapter 9: which weekend build will you run on real work this week, and have you checked what your repo makes public?',
+        "2026-12-01": "Dr. Tali has opened a free, self-paced Chasing Jarvis Warm-up for everyone who couldn't be in Zagreb. Meanwhile AI app builder Rocket closes on 31 December and is telling users to download their code. Chapter 10: who in your tribe missed the weekend, and what one thing will you show them this week, in files they own?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -597,6 +601,11 @@ def build_briefing():
                     "<a href='https://cotrugli.online/groups/vanguard/zoom/meetings/31/?wm=1&amp;mi=89651107877'>\u2192 Join Zoom Meeting</a>\n"
                     "<b>Meeting ID:</b> 896 5110 7877 | <b>Passcode:</b> VANGUR27</blockquote>"
                 )
+                lines.append("")
+            elif date_key >= "2026-11-30":
+                # 30 Nov: Nardus — AI Development and Management module finished and removed in total; no date yet for the next Zoom.
+                lines.append("\U0001f4c5 <b>NEXT ZOOM SESSION</b>")
+                lines.append("<i>To be confirmed</i>")
                 lines.append("")
             elif date_key == "2026-11-27":
                 # 27 Nov: Day 1 of the AI Development and Management module (Nardus: weekend session is the focus; Zagreb time)
@@ -1275,6 +1284,8 @@ def build_briefing():
                                {"quote": "\U0001f4c4 <b>Four webs. Four verbs. One question nobody asks about the history of the internet</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7526579376985960448/"}],
                 "2026-11-14": {"quote": "\U0001f4c4 <b>Your AI can now talk to other people's AI.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7526192582322712578/"},
                 "2026-11-18": {"quote": "\U0001f4c4 <b>Bring the AI you already use. Enable free agent-to-agent communication.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528363826338033664/"},
+                "2026-11-30": {"quote": "\U0001f4c4 <b>Chasing Jarvis, Day 1: whoever manages context well, manages the agent.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532090509549264897/"},
+                "2026-12-01": {"quote": "\U0001f4c4 <b>Chasing Jarvis, Day 2: the cohort stopped learning about agents and started building them.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532478966713159681/"},
             }
             if date_key in extra_cj_entries:
                 _extras = extra_cj_entries[date_key]
