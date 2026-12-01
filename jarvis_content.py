@@ -2068,11 +2068,11 @@ VANGUARD_SUMMARIES = {
             "Coordination is what turns one person's learning into a tribe's capability. Around 40 people spent the weekend building agents in Zagreb; most of the people they work with were not there. Pick one thing you learned, a context file, a second brain, a single habit, and show it to someone in your tribe or team this week, on their work rather than yours. A skill that stays with the person who attended is a souvenir. One that spreads is coordination."
         ),
     },
-    '2026-12-02': {
-        "title": "What Can You Do Now That You Couldn't in January?",
-        "chapter": 'Chapter 11: What You Now Possess',
+    "2026-12-02": {
+        "title": "What You Possess Is What You Can Prove",
+        "chapter": "Chapter 11: What You Now Possess",
         "summary": (
-            'Progress in a programme like this is easy to underestimate because it arrives one session at a time. Take ten minutes and list what you can actually do now, not what you have read: decisions you make differently, tools you use without thinking, conversations you no longer avoid. Then pick the one item you have not yet used at work under real stakes. Possession only counts once it has been tested.'
+            "Chapter 11 asks what you now possess, and this week adds a sharper test: can you prove it? Dr. Tali's free Warm-up course does not take your word for it; it checks your repository, your commits and your live address. Take ten minutes and list three things you can do now that you could not in January. Next to each, write the evidence: a file, a result, a person who saw it work on real stakes. What you cannot show, you are still borrowing."
         ),
     },
     '2026-12-03': {
@@ -4682,6 +4682,14 @@ TALI_STEPS = {
         'focus': "Dr. Tali closed the Chasing Jarvis module in Zagreb and, because not everyone could be in the room, opened a free self-paced Warm-up course: read his articles, build one small thing, prove it with your own repository and commits, pass a quiz per module. Chapter 10 asks the same of every participant: turn what one person learned into something the tribe can use. Today's AI News shows why the files must be yours: AI app builder Rocket is closing and telling users to download their code.",
         'question': 'Dr. Tali opened the free Chasing Jarvis Warm-up because not everyone could be in the room, and the course checks real evidence: your repository, your commits, your live address. Who in your tribe or team would benefit most from what you built or learned this weekend, and what one thing will you show them this week so it works on their own computer and in their own files?',
         'model_answer': "Choose the person with the most repetitive work and the least time to learn, not the most enthusiastic colleague. Then pick the smallest thing that changes their week: a context file for one recurring task, a second-brain folder with three of their own documents in it, or a single prompt that turns their raw notes into a client summary. Set it up on their machine, with their files, so it keeps working after you leave the room; a demo on your laptop is forgotten by Friday. Rocket's shutdown is the reason to insist on that: anything that only lives inside one platform can be switched off for reasons nobody controls. Point them to the free Warm-up for the rest. The Vanguard move: name the person today, book thirty minutes, and leave them with one working file they own.",
+    },
+    "2026-12-02": {
+        'step': 'Chasing Jarvis Warm-up — What You Now Possess',
+        'title': 'Trust the Check, Not the Claim',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/',
+        'focus': "Dr. Tali's free Chasing Jarvis Warm-up has one rule: trust the check, not the claim. The course looks at your repository, your commits and your live address, not at what you say you learned. Chapter 11 asks what you now possess; Jannes du Plooy's AI Notary post adds that every decision can be proven. Today's AI News shows the other side: Google admitted an automated check wrongly locked a developer out of his whole account, and is widening SMS verification so people can fix it themselves.",
+        'question': "Dr. Tali's Warm-up rule is 'trust the check, not the claim'. Name one thing you can do now that you couldn't in January, and the evidence that would prove it to someone who wasn't there: a file, a commit, a result, a person who saw it. If you have no evidence yet, what will you produce this week?",
+        'model_answer': "Most people list what they have read or attended; that is a claim, not a possession. A stronger entry names an action and its proof: 'I now brief an agent with a context file before every client report; here is the file, and here are three reports it produced that my manager sent on unchanged.' Evidence comes in three kinds: something you can open (a file, a repository, a live page), a result someone else can check (time saved, errors caught), and a witness who saw it work on real stakes. If you can't produce any of these, the skill is still borrowed. That is the point of the Warm-up's checks and of a sealed record like AI Notary: when doubt comes, the argument ends at the evidence. Google's lockout shows the cost of the opposite, an automated decision nobody could explain until the post went viral. The Vanguard move: write your one line today, attach the proof, and if there is none, produce it before Friday.",
     },
 
 
@@ -7300,8 +7308,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": 'Rocket, an Indian AI app builder and rival to Lovable and Replit that says over 1.5 million people have used it, will shut down on 31 December after a planned funding round fell through; users are being told to download their code and data before then',
-    "source": 'TechCrunch',
+    "headline": 'Google says its automated anti-hijacking checks wrongly locked a developer out of his whole account, a ban that went viral on X; it is now widening SMS verification so more users can fix wrongful suspensions themselves, though it has not said which accounts qualify',
+    "source": 'Android Authority',
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7663,6 +7671,11 @@ AI_NEWS_OVERRIDE = {
         "headline": 'Rocket, an Indian AI app builder and rival to Lovable and Replit that says over 1.5 million people have used it, will shut down on 31 December after a planned funding round fell through; users are being told to download their code and data before then',
         "source": 'TechCrunch',
         "url": 'https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down',
+    },
+    "2026-12-02": {
+        "headline": 'Google says its automated anti-hijacking checks wrongly locked a developer out of his whole account, a ban that went viral on X; it is now widening SMS verification so more users can fix wrongful suspensions themselves, though it has not said which accounts qualify',
+        "source": 'Android Authority',
+        "url": 'https://www.androidauthority.com/google-account-suspension-mistake-antigravity-gemini-3741096/',
     },
 }
 

@@ -260,6 +260,7 @@ def build_briefing():
 "2026-11-27": {"quote": "📄 <b>A domain expert powered by AI becomes superhuman.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531298348130275328/"},
 "2026-11-30": {"quote": "📄 <b>Chasing Jarvis, Day 2: the cohort stopped learning about agents and started building them.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532478966713159681/"},
 "2026-12-01": {"quote": "📄 <b>Not everyone could be in the room: Chasing Jarvis Warm-up, a free self-paced course.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/"},
+"2026-12-02": {"quote": "📄 <b>Not everyone could be in the room: Chasing Jarvis Warm-up, a free self-paced course.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/"},
     }
 
     lines = []
@@ -417,6 +418,7 @@ def build_briefing():
         "2026-11-27": "Chasing Jarvis starts today at 09:00 Zagreb time (10:00 SA). A new agency study found most AI-built prototypes it was asked to rescue had never launched, and owners often didn't control their own code. Chapter 6: what single mission will your prototype serve by Sunday, and will you own every file it runs on?",
         "2026-11-30": 'Chasing Jarvis is done: around 40 people left Zagreb with their own agents, second brains and GitHub repos. A security firm just found 2,539 passwords and keys leaked into public GitHub repos by coding agents. Chapter 9: which weekend build will you run on real work this week, and have you checked what your repo makes public?',
         "2026-12-01": "Dr. Tali has opened a free, self-paced Chasing Jarvis Warm-up for everyone who couldn't be in Zagreb. Meanwhile AI app builder Rocket closes on 31 December and is telling users to download their code. Chapter 10: who in your tribe missed the weekend, and what one thing will you show them this week, in files they own?",
+        "2026-12-02": "Dr. Tali's free Warm-up course trusts the check, not the claim: it looks at your repository, your commits and your live address. Jannes du Plooy's AI Notary seals what a debtor agreed so a court can check it. Chapter 11: what can you do now that you couldn't in January, and what evidence would prove it to someone who wasn't there?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -1295,6 +1297,16 @@ def build_briefing():
                     lines.append(extra_cj["quote"])
                     lines.append("<a href='" + extra_cj["url"] + "'>" + _tali_label(extra_cj["url"]) + "</a>")
                     lines.append("")
+            # AI NOTARY — Jannes du Plooy's own post, kept as its own block (Nardus sheet B40/B41, 1 Dec)
+            notary_entries = {
+                "2026-12-02": {"quote": "\U0001f4c4 <b>Debtors agreed to pay. Then they said they never did.</b> AI Notary seals the commitment the moment they press submit. Not every decision is made by AI. Every decision can be proven.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533434337413832704/"},
+            }
+            if date_key in notary_entries:
+                _ne = notary_entries[date_key]
+                lines.append("\u2696\ufe0f <b>AI NOTARY \u2014 Jannes du Plooy</b>")
+                lines.append(_ne["quote"])
+                lines.append("<a href='" + _ne["url"] + "'>\u2192 Jannes du Plooy on LinkedIn</a>")
+                lines.append("")
             # AI INVESTMENT LAB — LinkedIn post from Nardus sheet B46/B47, 16 Oct
             if date_key == "2026-10-17":
                 lines.append("\U0001f4c8 <b>AI INVESTMENT LAB — Prof. Dan Ye</b>")
@@ -1349,7 +1361,7 @@ def build_briefing():
             elif date_key >= "2026-10-05":
                 lines.append("\U0001f680 <b>VANGUARD SPRINT PROGRAMME</b>")
                 lines.append(
-                    "<blockquote><i>All Chiefs · All Tribes · Sprint 8 in progress</i>\n\n"
+                    "<blockquote><i>All Chiefs · All Tribes · " + ("Sprints in progress" if date_key >= "2026-12-02" else "Sprint 8 in progress") + "</i>\n\n"
                     "<i>This week: what did your tribe ship?</i></blockquote>"
                 )
                 lines.append("")
