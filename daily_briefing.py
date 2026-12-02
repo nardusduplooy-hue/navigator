@@ -261,6 +261,7 @@ def build_briefing():
 "2026-11-30": {"quote": "📄 <b>Chasing Jarvis, Day 2: the cohort stopped learning about agents and started building them.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532478966713159681/"},
 "2026-12-01": {"quote": "📄 <b>Not everyone could be in the room: Chasing Jarvis Warm-up, a free self-paced course.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/"},
 "2026-12-02": {"quote": "📄 <b>Not everyone could be in the room: Chasing Jarvis Warm-up, a free self-paced course.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/"},
+"2026-12-03": {"quote": "📄 <b>From zero to a live MVP in just 3 days.</b> COTRUGLI's wrap-up of Chasing Jarvis in Zagreb.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533847323408326656/"},
     }
 
     lines = []
@@ -419,6 +420,7 @@ def build_briefing():
         "2026-11-30": 'Chasing Jarvis is done: around 40 people left Zagreb with their own agents, second brains and GitHub repos. A security firm just found 2,539 passwords and keys leaked into public GitHub repos by coding agents. Chapter 9: which weekend build will you run on real work this week, and have you checked what your repo makes public?',
         "2026-12-01": "Dr. Tali has opened a free, self-paced Chasing Jarvis Warm-up for everyone who couldn't be in Zagreb. Meanwhile AI app builder Rocket closes on 31 December and is telling users to download their code. Chapter 10: who in your tribe missed the weekend, and what one thing will you show them this week, in files they own?",
         "2026-12-02": "Dr. Tali's free Warm-up course trusts the check, not the claim: it looks at your repository, your commits and your live address. Jannes du Plooy's AI Notary seals what a debtor agreed so a court can check it. Chapter 11: what can you do now that you couldn't in January, and what evidence would prove it to someone who wasn't there?",
+        "2026-12-03": "Around 40 executives went from zero to a live MVP in three days in Zagreb. This week Anthropic delayed its next model six weeks to shore up security and alignment, though critics say that isn't enough. Chapter 12: which pattern does your own build encode, wolf, sheepdog or sheep, and what would you slow down to protect its users?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":

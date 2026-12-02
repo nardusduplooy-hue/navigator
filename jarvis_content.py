@@ -2075,11 +2075,11 @@ VANGUARD_SUMMARIES = {
             "Chapter 11 asks what you now possess, and this week adds a sharper test: can you prove it? Dr. Tali's free Warm-up course does not take your word for it; it checks your repository, your commits and your live address. Take ten minutes and list three things you can do now that you could not in January. Next to each, write the evidence: a file, a result, a person who saw it work on real stakes. What you cannot show, you are still borrowing."
         ),
     },
-    '2026-12-03': {
-        "title": 'When Did You Last Play the Wolf?',
+    "2026-12-03": {
+        "title": 'Wolf, Sheepdog or Sheep: Which One Did You Just Build?',
         "chapter": 'Chapter 12: The Three Patterns (Wolf/Sheepdog/Sheep)',
         "summary": (
-            'It is comfortable to see yourself as the sheepdog and others as wolves or sheep. The harder exercise is to find the moment you played the wolf: took credit, pushed a cost onto someone who could not push back, won a point that weakened the tribe. Everyone has one. Name yours from the last month, without justifying it, and decide what repairing it would take. Sheepdogs are not people who never bite; they are people who notice when they did.'
+            "Executives now ship live MVPs in three days, so the patterns show up in what we build, not only in how we behave. The wolf's tool extracts: it harvests data, locks users in, hides what it does. The sheep's tool never ships, waiting for permission. The sheepdog's tool protects the people it serves and says plainly what it can and cannot do. Look at your build and ask which pattern it encodes. Agents will scale whichever one you give them."
         ),
     },
     '2026-12-04': {
@@ -4690,6 +4690,14 @@ TALI_STEPS = {
         'focus': "Dr. Tali's free Chasing Jarvis Warm-up has one rule: trust the check, not the claim. The course looks at your repository, your commits and your live address, not at what you say you learned. Chapter 11 asks what you now possess; Jannes du Plooy's AI Notary post adds that every decision can be proven. Today's AI News shows the other side: Google admitted an automated check wrongly locked a developer out of his whole account, and is widening SMS verification so people can fix it themselves.",
         'question': "Dr. Tali's Warm-up rule is 'trust the check, not the claim'. Name one thing you can do now that you couldn't in January, and the evidence that would prove it to someone who wasn't there: a file, a commit, a result, a person who saw it. If you have no evidence yet, what will you produce this week?",
         'model_answer': "Most people list what they have read or attended; that is a claim, not a possession. A stronger entry names an action and its proof: 'I now brief an agent with a context file before every client report; here is the file, and here are three reports it produced that my manager sent on unchanged.' Evidence comes in three kinds: something you can open (a file, a repository, a live page), a result someone else can check (time saved, errors caught), and a witness who saw it work on real stakes. If you can't produce any of these, the skill is still borrowed. That is the point of the Warm-up's checks and of a sealed record like AI Notary: when doubt comes, the argument ends at the evidence. Google's lockout shows the cost of the opposite, an automated decision nobody could explain until the post went viral. The Vanguard move: write your one line today, attach the proof, and if there is none, produce it before Friday.",
+    },
+    "2026-12-03": {
+        'step': 'From Zero to a Live MVP — The Three Patterns',
+        'title': 'Which Pattern Does Your Build Encode?',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7533847323408326656/',
+        'focus': "COTRUGLI's wrap-up of the Zagreb module, reposted by Dr. Tali: around 40 business leaders went from zero to a live MVP in three days, because the quality came from context engineering and orchestration, not from picking the best model. Chapter 12 asks the next question: now that you can ship, what pattern does your software carry? Today's AI News shows a lab choosing the sheepdog's cost: Anthropic slowing its next model to strengthen security and alignment, while critics argue it should go further.",
+        'question': 'Around 40 executives went from zero to a live MVP in three days. Now that you can ship, look at the tool you built or want to build. Does it take from its users (wolf), protect them even when that costs speed (sheepdog), or never ship while it waits for permission (sheep)? Name one design choice that proves your answer.',
+        'model_answer': "The pattern lives in small design choices, not in the mission statement. A wolf build collects more data than the task needs, makes it hard to export or leave, and lets the agent act without showing its work. A sheep build is the one still waiting for a perfect spec or a sign-off nobody asked for. A sheepdog build ships, but with guardrails a user can see: it asks before it sends or spends anything, says when it is unsure, keeps the user's data in files they own, and logs what it did. Pick one concrete choice from your MVP, such as what happens when the agent is wrong, and check which pattern it follows. If you can't name a single protective choice, you have built a fast wolf or a polite sheep. The Vanguard move: add one visible safeguard to your build this week, and tell one user what it protects them from.",
     },
 
 
@@ -7308,8 +7316,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": 'Google says its automated anti-hijacking checks wrongly locked a developer out of his whole account, a ban that went viral on X; it is now widening SMS verification so more users can fix wrongful suspensions themselves, though it has not said which accounts qualify',
-    "source": 'Android Authority',
+    "headline": "Anthropic has delayed pretraining its next model by at least six weeks and moved over 100 staff to alignment and security, as CEO Dario Amodei calls for laws to slow frontier AI; critics say even his proposed timelines are too fast and that Anthropic's lobbying hasn't matched his essays",
+    "source": 'TechCrunch',
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7676,6 +7684,11 @@ AI_NEWS_OVERRIDE = {
         "headline": 'Google says its automated anti-hijacking checks wrongly locked a developer out of his whole account, a ban that went viral on X; it is now widening SMS verification so more users can fix wrongful suspensions themselves, though it has not said which accounts qualify',
         "source": 'Android Authority',
         "url": 'https://www.androidauthority.com/google-account-suspension-mistake-antigravity-gemini-3741096/',
+    },
+    "2026-12-03": {
+        "headline": "Anthropic has delayed pretraining its next model by at least six weeks and moved over 100 staff to alignment and security, as CEO Dario Amodei calls for laws to slow frontier AI; critics say even his proposed timelines are too fast and that Anthropic's lobbying hasn't matched his essays",
+        "source": 'TechCrunch',
+        "url": 'https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/',
     },
 }
 
