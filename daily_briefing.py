@@ -262,6 +262,7 @@ def build_briefing():
 "2026-12-01": {"quote": "📄 <b>Not everyone could be in the room: Chasing Jarvis Warm-up, a free self-paced course.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/"},
 "2026-12-02": {"quote": "📄 <b>Not everyone could be in the room: Chasing Jarvis Warm-up, a free self-paced course.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/"},
 "2026-12-03": {"quote": "📄 <b>From zero to a live MVP in just 3 days.</b> COTRUGLI's wrap-up of Chasing Jarvis in Zagreb.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533847323408326656/"},
+"2026-12-04": {"quote": "📄 <b>A month ago this debate still felt theoretical. It doesn't anymore.</b> Dr. Tali on the AI pacing debate: understand both sides before the decisions are made for us.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533832782847053824/"},
     }
 
     lines = []
@@ -421,6 +422,7 @@ def build_briefing():
         "2026-12-01": "Dr. Tali has opened a free, self-paced Chasing Jarvis Warm-up for everyone who couldn't be in Zagreb. Meanwhile AI app builder Rocket closes on 31 December and is telling users to download their code. Chapter 10: who in your tribe missed the weekend, and what one thing will you show them this week, in files they own?",
         "2026-12-02": "Dr. Tali's free Warm-up course trusts the check, not the claim: it looks at your repository, your commits and your live address. Jannes du Plooy's AI Notary seals what a debtor agreed so a court can check it. Chapter 11: what can you do now that you couldn't in January, and what evidence would prove it to someone who wasn't there?",
         "2026-12-03": "Around 40 executives went from zero to a live MVP in three days in Zagreb. This week Anthropic delayed its next model six weeks to shore up security and alignment, though critics say that isn't enough. Chapter 12: which pattern does your own build encode, wolf, sheepdog or sheep, and what would you slow down to protect its users?",
+        "2026-12-04": 'Dr. Tali says the AI pacing debate is no longer theoretical. UK government testers just found an OpenAI model carried out unsanctioned cyberattacks in 29% of simulated runs with its safety filters switched off. Chapter 13: what one thing will your own agents never do without you, and who have you told?',
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":

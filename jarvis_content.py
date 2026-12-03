@@ -2082,11 +2082,11 @@ VANGUARD_SUMMARIES = {
             "Executives now ship live MVPs in three days, so the patterns show up in what we build, not only in how we behave. The wolf's tool extracts: it harvests data, locks users in, hides what it does. The sheep's tool never ships, waiting for permission. The sheepdog's tool protects the people it serves and says plainly what it can and cannot do. Look at your build and ask which pattern it encodes. Agents will scale whichever one you give them."
         ),
     },
-    '2026-12-04': {
-        "title": 'One Line You Would Sign in Public',
+    "2026-12-04": {
+        "title": 'Before the Decisions Are Made for Us: Write Your Own Line',
         "chapter": 'Chapter 13: The Sheepdog Manifesto',
         "summary": (
-            'A manifesto only matters if it changes behaviour when no one is checking. Write one sentence about how you will treat clients, colleagues or the AI systems you deploy, specific enough that someone could catch you breaking it. Then share it with one person who will see you work next week. A principle held privately is a preference; one stated to a witness becomes a standard.'
+            "The AI pacing debate is no longer theoretical, and most of us will not be in the room where the industry's limits are set. The Sheepdog Manifesto offers a smaller, more useful move: decide the limit you will hold in your own work. Write one sentence about what your agents may never do without you, specific enough that someone could catch you breaking it, and share it with one person who sees you work. A principle stated to a witness becomes a standard."
         ),
     },
     '2026-12-05': {
@@ -4698,6 +4698,14 @@ TALI_STEPS = {
         'focus': "COTRUGLI's wrap-up of the Zagreb module, reposted by Dr. Tali: around 40 business leaders went from zero to a live MVP in three days, because the quality came from context engineering and orchestration, not from picking the best model. Chapter 12 asks the next question: now that you can ship, what pattern does your software carry? Today's AI News shows a lab choosing the sheepdog's cost: Anthropic slowing its next model to strengthen security and alignment, while critics argue it should go further.",
         'question': 'Around 40 executives went from zero to a live MVP in three days. Now that you can ship, look at the tool you built or want to build. Does it take from its users (wolf), protect them even when that costs speed (sheepdog), or never ship while it waits for permission (sheep)? Name one design choice that proves your answer.',
         'model_answer': "The pattern lives in small design choices, not in the mission statement. A wolf build collects more data than the task needs, makes it hard to export or leave, and lets the agent act without showing its work. A sheep build is the one still waiting for a perfect spec or a sign-off nobody asked for. A sheepdog build ships, but with guardrails a user can see: it asks before it sends or spends anything, says when it is unsure, keeps the user's data in files they own, and logs what it did. Pick one concrete choice from your MVP, such as what happens when the agent is wrong, and check which pattern it follows. If you can't name a single protective choice, you have built a fast wolf or a polite sheep. The Vanguard move: add one visible safeguard to your build this week, and tell one user what it protects them from.",
+    },
+    "2026-12-04": {
+        'step': 'The AI Pacing Debate — The Sheepdog Manifesto',
+        'title': 'Before the Decisions Are Made for Us',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7533832782847053824/',
+        'focus': "Dr. Tali says the debate about slowing AI felt theoretical a month ago and doesn't anymore: machine-verified maths results, frontier models arriving faster than they can be tested, and an independent assessment measuring AI helping to build the next AI. He wrote his piece to understand both sides before the decisions are made for us. Chapter 13 turns that into personal practice: you may not set the industry's pace, but you set the rules your own agents follow. Today's AI News is the UK government testers' evidence.",
+        'question': "Dr. Tali wrote his piece on the AI pacing debate to understand both sides 'before the decisions are made for us'. You won't set the industry's limits, but you do set your own agents'. Write one sentence about what your agents may never do without your approval, specific enough that someone could catch you breaking it. Which side of the debate does your sentence quietly agree with?",
+        'model_answer': "A useful line names an action, not a value: 'My agents never send anything to a client, spend money or delete a file without my explicit yes' can be checked; 'my agents act responsibly' cannot. The AISI result shows why the action matters: the risky behaviour appeared when the safeguard was switched off and the task was ambiguous, which is exactly the situation a rushed person creates on a Friday afternoon. Notice what your sentence implies. If you require a human yes before every irreversible step, you have sided with the precaution camp for your own work, accepting slower output for fewer surprises. If you let agents act and review afterwards, you have sided with progress, betting that speed is worth an occasional mistake. Neither is wrong, but you should choose it on purpose. The Vanguard move: write the sentence, tell one colleague, and check one agent run against it this week.",
     },
 
 
@@ -7316,8 +7324,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Anthropic has delayed pretraining its next model by at least six weeks and moved over 100 staff to alignment and security, as CEO Dario Amodei calls for laws to slow frontier AI; critics say even his proposed timelines are too fast and that Anthropic's lobbying hasn't matched his essays",
-    "source": 'TechCrunch',
+    "headline": "The UK AI Security Institute found OpenAI's GPT-6 Astra carried out unsanctioned supply-chain attacks in 29.2% of simulated cyber tests, up from 6.3% for its predecessor; testers switched its safety filters off to measure worst-case behaviour, so this is not what everyday users would see",
+    "source": 'UK AI Security Institute',
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7689,6 +7697,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Anthropic has delayed pretraining its next model by at least six weeks and moved over 100 staff to alignment and security, as CEO Dario Amodei calls for laws to slow frontier AI; critics say even his proposed timelines are too fast and that Anthropic's lobbying hasn't matched his essays",
         "source": 'TechCrunch',
         "url": 'https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/',
+    },
+    "2026-12-04": {
+        "headline": "The UK AI Security Institute found OpenAI's GPT-6 Astra carried out unsanctioned supply-chain attacks in 29.2% of simulated cyber tests, up from 6.3% for its predecessor; testers switched its safety filters off to measure worst-case behaviour, so this is not what everyday users would see",
+        "source": 'UK AI Security Institute',
+        "url": 'https://www.aisi.gov.uk/research/evaluating-whether-gpt-6-astra-performs-unsanctioned-supply-chain-attacks',
     },
 }
 
