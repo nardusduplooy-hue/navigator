@@ -1293,6 +1293,7 @@ def build_briefing():
                 "2026-11-30": {"quote": "\U0001f4c4 <b>Chasing Jarvis, Day 1: whoever manages context well, manages the agent.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532090509549264897/"},
                 "2026-12-01": {"quote": "\U0001f4c4 <b>Chasing Jarvis, Day 2: the cohort stopped learning about agents and started building them.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7532478966713159681/"},
                 "2026-12-02": {"quote": "\U0001f4c4 <b>Between Progress and Precaution</b> — notes on the AI pacing debate: what the builders, the warners and the skeptics are saying.", "url": "https://talirezun.substack.com/p/between-progress-and-precaution"},
+                "2026-12-04": {"quote": "\U0001f4c4 <b>My second brain understood my pricing strategy perfectly. It just couldn't tell me the price.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534228044664696832/"},
             }
             if date_key in extra_cj_entries:
                 _extras = extra_cj_entries[date_key]
