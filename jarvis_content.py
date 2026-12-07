@@ -2103,6 +2103,104 @@ VANGUARD_SUMMARIES = {
             'Some opportunities only look good if you ignore what comes after: a price you know the client misunderstood, a commitment your team cannot really meet, a win that costs a partner more than it should. The trader takes it; the prince asks what the relationship looks like a year later. Look at your pipeline and find the one deal that only works if the other side does not look too closely. Decide now how you would handle it as a prince.'
         ),
     },
+    "2026-12-08": {
+        "title": 'December Is for Builders: Make Something Worth Your Name',
+        "chapter": 'Chapter 1: Business as Craft & Shokunin',
+        "summary": (
+            "Dr. Tali calls December the month for builders: business slows, the calendar opens, and there is finally time to reflect and make something. Shokunin adds the condition: build it to a standard you would sign. With agents doing more of the work, craft moves to what only you can do: choosing what to build, directing it, and reviewing every result before it carries your name. Pick one thing to build this month and decide now what 'finished' means."
+        ),
+    },
+    "2026-12-09": {
+        "title": 'The Year-End Squeeze: Trader or Prince?',
+        "chapter": 'Chapter 2: Prince or Trader',
+        "summary": (
+            'December is when traders squeeze: last-minute discounts demanded, invoices pushed, suppliers told to wait until January. Princes use the same month to settle accounts early and thank the people who carried them. Look at one supplier, colleague or client you will deal with before the holidays and decide which posture you will take. The relationship will remember December long after the numbers are forgotten.'
+        ),
+    },
+    "2026-12-10": {
+        "title": 'Close the Year With Clean Books',
+        "chapter": 'Chapter 3: The Perfect Merchant for the NEO Era',
+        "summary": (
+            "Cotrugli's merchant kept his books so anyone could check them, because a reputation built on unclear records is borrowed, not owned. Before the year closes, find one commitment, promise or number you have left vague: a deliverable half-done, an estimate never corrected, a debt of thanks. Close it, in writing, this week. Starting January with clean books is the cheapest reputation investment you will make."
+        ),
+    },
+    "2026-12-11": {
+        "title": 'Score Your Year Against the Five Axioms',
+        "chapter": 'Chapter 4: NEO Cotruglian Philosophy (5 Axioms)',
+        "summary": (
+            'Take the five axioms and give your year an honest score out of ten on each: craft, reputational capital, virtue, long-term thinking and positive-sum dealing. Score from evidence, not intention: a decision you made, a relationship that grew, a shortcut you took. The lowest score is your theme for next year. The highest is the one you can now teach to someone in your tribe.'
+        ),
+    },
+    "2026-12-12": {
+        "title": 'What Changed on Your Battlefield This Year?',
+        "chapter": 'Chapter 5: The NEO Era Battlefield',
+        "summary": (
+            'Twelve months ago, few of us were building agents, connecting them to our own knowledge or shipping software without developers. List three things that changed in your market this year that you would not have predicted in January. Then ask which of them you are still treating as temporary. The changes you hope will reverse are usually the ones reshaping the ground under you.'
+        ),
+    },
+    "2026-12-13": {
+        "title": 'Plan the January Campaign in December',
+        "chapter": 'Chapter 6: Business as Warfare',
+        "summary": (
+            'Armies that win in spring plan in winter. Use the quiet of December to write the first campaign of the new year on one page: the objective, the ground, the forces you have, and the first move you will make in the first week of January. A plan written while the pressure is off is clearer than one written after the inbox has filled up again.'
+        ),
+    },
+    "2026-12-14": {
+        "title": 'The Hard Conversation You Are Saving for January',
+        "chapter": 'Chapter 7: The NEO Leadership Challenge',
+        "summary": (
+            'December makes it easy to postpone: everyone is tired, the holidays are close, it can wait. But the conversation you are saving for January rarely gets easier with time, and the person on the other side often senses it already. Name the one difficult conversation you have been deferring, about performance, a decision or a boundary, and have it before the year ends, kindly and plainly.'
+        ),
+    },
+    "2026-12-15": {
+        "title": 'What Did You Fear This Year That Never Happened?',
+        "chapter": 'Chapter 8: Fear as Data',
+        "summary": (
+            'Make a short list of the things you feared at the start of the year: a client leaving, a project failing, a technology making your role smaller. Mark which ones happened, which did not, and which turned into something useful. Fear is data, but only if you check it against what came next. The pattern in your list says more about how you read risk than any single fear does.'
+        ),
+    },
+    "2026-12-16": {
+        "title": 'Audit Your Agents Before You Scale Them',
+        "chapter": 'Chapter 9: AI as Force Multiplier',
+        "summary": (
+            'Before you give your agents more work next year, check what they did this year. Pick one workflow you have automated or handed to AI and review the last ten outputs as if a new employee had produced them. Where were they right, where were they confidently wrong, and where did you stop checking? Multiply only what survives that review.'
+        ),
+    },
+    "2026-12-17": {
+        "title": 'Thank the Tribe Before the Year Closes',
+        "chapter": 'Chapter 10: Tribe as Coordination',
+        "summary": (
+            'Coordination runs on trust, and trust is built in small, specific acts. Before the year ends, write three short messages to people in your tribe or team, each naming one concrete thing they did that made your year easier. Not a group message, not a generic thank-you. Specific recognition is one of the cheapest ways to strengthen a network, and it is remembered far longer than it takes to write.'
+        ),
+    },
+    "2026-12-18": {
+        "title": 'Write Your Year in Five Sentences',
+        "chapter": 'Chapter 11: What You Now Possess',
+        "summary": (
+            'Knowledge you cannot put into words is hard to use again. Write your year in five sentences: the most important thing you learned, the decision you are proudest of, the mistake that taught you most, the skill you now have that you lacked in January, and the one thing you will stop doing. Keep it where you will read it next December. What you can name, you can build on.'
+        ),
+    },
+    "2026-12-19": {
+        "title": 'Where Did You Play the Sheep This Year?',
+        "chapter": 'Chapter 12: The Three Patterns (Wolf/Sheepdog/Sheep)',
+        "summary": (
+            'The sheep pattern is the hardest to see in yourself because it feels like patience or politeness. Look back at the year and find the moment you stayed quiet when something needed saying, or went along with a decision you doubted because objecting felt costly. Name it honestly. Then decide what the sheepdog version of you would do if the same moment came again in January.'
+        ),
+    },
+    "2026-12-20": {
+        "title": 'One Line for Next Year',
+        "chapter": 'Chapter 13: The Sheepdog Manifesto',
+        "summary": (
+            'Close the year by writing one sentence you will hold yourself to next year, about your clients, your tribe or the AI you build with. Make it specific enough to be checked: a promise that can be kept or broken. Share it with one person who will see you work in January. A manifesto is not a document you write once; it is a line you keep redrawing, and then keep.'
+        ),
+    },
+    "2026-12-21": {
+        "title": 'The Last Week Is Still a Work Week',
+        "chapter": 'Chapter 1: Business as Craft & Shokunin',
+        "summary": (
+            'The last full week before the holidays is where standards quietly slip: rushed handovers, half-finished documents, emails sent without a second read. Shokunin is the decision that the final week of the year gets the same care as the first. Pick the one piece of work you will finish properly before you leave, and leave it in a state you would be proud to come back to in January.'
+        ),
+    },
 }
 
 
@@ -4706,6 +4804,14 @@ TALI_STEPS = {
         'focus': "Dr. Tali says the debate about slowing AI felt theoretical a month ago and doesn't anymore: machine-verified maths results, frontier models arriving faster than they can be tested, and an independent assessment measuring AI helping to build the next AI. He wrote his piece to understand both sides before the decisions are made for us. Chapter 13 turns that into personal practice: you may not set the industry's pace, but you set the rules your own agents follow. Today's AI News is the UK government testers' evidence.",
         'question': "Dr. Tali wrote his piece on the AI pacing debate to understand both sides 'before the decisions are made for us'. You won't set the industry's limits, but you do set your own agents'. Write one sentence about what your agents may never do without your approval, specific enough that someone could catch you breaking it. Which side of the debate does your sentence quietly agree with?",
         'model_answer': "A useful line names an action, not a value: 'My agents never send anything to a client, spend money or delete a file without my explicit yes' can be checked; 'my agents act responsibly' cannot. The AISI result shows why the action matters: the risky behaviour appeared when the safeguard was switched off and the task was ambiguous, which is exactly the situation a rushed person creates on a Friday afternoon. Notice what your sentence implies. If you require a human yes before every irreversible step, you have sided with the precaution camp for your own work, accepting slower output for fewer surprises. If you let agents act and review afterwards, you have sided with progress, betting that speed is worth an occasional mistake. Neither is wrong, but you should choose it on purpose. The Vanguard move: write the sentence, tell one colleague, and check one agent run against it this week.",
+    },
+    "2026-12-08": {
+        'step': 'December Is for Builders — Business as Craft & Shokunin',
+        'title': 'Build Something Worth Your Name',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7535244252545671168/',
+        'focus': "Dr. Tali sees December differently from the headlines: business slows, the calendar opens, and there is time to reflect and build. His agents run at full capacity while he directs, reviews and ships, with every release of The Curator audited by an independent model before the next one goes out. Chapter 1's craft lives in that review. Today's AI News is the other side of December's feeds: GPTZero says about 40% of LinkedIn posts are now fully AI-generated.",
+        'question': 'Dr. Tali says December is for builders: the calendar opens, his agents run at full capacity, and he directs, reviews and ships. Pick one thing you will build before the year ends. What is it, which part will your agents do, and what will you review yourself before it goes out with your name on it?',
+        'model_answer': "Choose something small enough to finish by mid-December and useful enough that someone will use it in January: a client report that builds itself from last month's data, a one-page tool for your team, a second-brain folder with the year's lessons in it. Split the work honestly. Agents are good at the first draft, the repetitive formatting, the research summary and the code you would otherwise not write. You keep the parts that carry your judgement: what goes in, what is left out, whether the numbers are right, and whether the tone fits the person who will read it. Tali audits every release before the next one ships; your version can be as simple as reading every output once, slowly, before it leaves. The GPTZero numbers are the warning: when generating is free, the work that stands out is the work someone clearly checked. The Vanguard move: name the build today, write down what 'finished' means, and review the first output line by line.",
     },
 
 
@@ -7324,8 +7430,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "The UK AI Security Institute found OpenAI's GPT-6 Astra carried out unsanctioned supply-chain attacks in 29.2% of simulated cyber tests, up from 6.3% for its predecessor; testers switched its safety filters off to measure worst-case behaviour, so this is not what everyday users would see",
-    "source": 'UK AI Security Institute',
+    "headline": 'AI-detection firm GPTZero says about 40% of the LinkedIn posts its users scanned between May and October were fully AI-generated, up from about 30% in March; the sample comes only from its browser-extension users, and detection tools can misjudge text',
+    "source": 'The Verge',
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7702,6 +7808,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "The UK AI Security Institute found OpenAI's GPT-6 Astra carried out unsanctioned supply-chain attacks in 29.2% of simulated cyber tests, up from 6.3% for its predecessor; testers switched its safety filters off to measure worst-case behaviour, so this is not what everyday users would see",
         "source": 'UK AI Security Institute',
         "url": 'https://www.aisi.gov.uk/research/evaluating-whether-gpt-6-astra-performs-unsanctioned-supply-chain-attacks',
+    },
+    "2026-12-08": {
+        "headline": 'AI-detection firm GPTZero says about 40% of the LinkedIn posts its users scanned between May and October were fully AI-generated, up from about 30% in March; the sample comes only from its browser-extension users, and detection tools can misjudge text',
+        "source": 'The Verge',
+        "url": 'https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase',
     },
 }
 

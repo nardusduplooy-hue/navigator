@@ -263,6 +263,7 @@ def build_briefing():
 "2026-12-02": {"quote": "📄 <b>Not everyone could be in the room: Chasing Jarvis Warm-up, a free self-paced course.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533084475241656321/"},
 "2026-12-03": {"quote": "📄 <b>From zero to a live MVP in just 3 days.</b> COTRUGLI's wrap-up of Chasing Jarvis in Zagreb.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533847323408326656/"},
 "2026-12-04": {"quote": "📄 <b>A month ago this debate still felt theoretical. It doesn't anymore.</b> Dr. Tali on the AI pacing debate: understand both sides before the decisions are made for us.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533832782847053824/"},
+"2026-12-08": {"quote": "📄 <b>December is for builders.</b> Business slows, the calendar opens: Dr. Tali's agents run at full capacity while he directs, reviews and ships.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535244252545671168/"},
     }
 
     lines = []
@@ -423,6 +424,7 @@ def build_briefing():
         "2026-12-02": "Dr. Tali's free Warm-up course trusts the check, not the claim: it looks at your repository, your commits and your live address. Jannes du Plooy's AI Notary seals what a debtor agreed so a court can check it. Chapter 11: what can you do now that you couldn't in January, and what evidence would prove it to someone who wasn't there?",
         "2026-12-03": "Around 40 executives went from zero to a live MVP in three days in Zagreb. This week Anthropic delayed its next model six weeks to shore up security and alignment, though critics say that isn't enough. Chapter 12: which pattern does your own build encode, wolf, sheepdog or sheep, and what would you slow down to protect its users?",
         "2026-12-04": 'Dr. Tali says the AI pacing debate is no longer theoretical. UK government testers just found an OpenAI model carried out unsanctioned cyberattacks in 29% of simulated runs with its safety filters switched off. Chapter 13: what one thing will your own agents never do without you, and who have you told?',
+        "2026-12-08": "Dr. Tali says December is for builders: business slows, the calendar opens, and his agents run while he directs, reviews and ships. GPTZero says about 40% of LinkedIn posts are now fully AI-written. Chapter 1: what will you build and put your name to this month that couldn't have been generated in a minute?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -1503,10 +1505,12 @@ def build_briefing():
         lines.append("\u26a1\u26a1SPLIT\u26a1\u26a1")
         lines.append("🏛️ <b>VANGUARD LEADERSHIP — Dražen Kapusta</b>")
         lines.append("")
-        lines.append("<b>" + vanguard["title"] + "</b>")
-        lines.append("<i>" + vanguard["chapter"] + "</i>")
+        import re as _re
+        _esc = lambda s: _re.sub(r"&(?!amp;|lt;|gt;|quot;|#)", "&amp;", s)  # 7 Dec: 'Craft & Shokunin' left a bare & in Telegram HTML
+        lines.append("<b>" + _esc(vanguard["title"]) + "</b>")
+        lines.append("<i>" + _esc(vanguard["chapter"]) + "</i>")
         lines.append("")
-        lines.append(vanguard["summary"])
+        lines.append(_esc(vanguard["summary"]))
         lines.append("")
         if date_key not in ("2026-05-28",):
             if date_key == "2026-08-05":
@@ -1519,6 +1523,7 @@ def build_briefing():
                              "Then add eX to your home screen, turn on notifications and use your 10 starting tokens to join or host a meetup.</blockquote>")
                 kapusta_extra_entries = {
                     "2026-11-21": {"quote": "\U0001f4c4 <b>Chasing Jarvis starts on Friday 27 November in Zagreb–Buzin.</b>\nThree practical days, 27–29 November, to develop and test an AI-powered prototype, with Dr Tali Režun and Srđan Jovanović.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529091347404918784/"},
+                    "2026-12-08": {"quote": "\U0001f4c4 <b>Lately I have spent more time building than writing, but some things are still worth sharing with our alumni.</b>\nWhy the NSA now advises an immediate move to post-quantum cryptography: AI found weaknesses in today's encryption faster than we did.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535153358031187968/"},
                 }
                 if date_key in kapusta_extra_entries:
                     _ke = kapusta_extra_entries[date_key]
