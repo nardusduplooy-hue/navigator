@@ -264,6 +264,7 @@ def build_briefing():
 "2026-12-03": {"quote": "📄 <b>From zero to a live MVP in just 3 days.</b> COTRUGLI's wrap-up of Chasing Jarvis in Zagreb.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533847323408326656/"},
 "2026-12-04": {"quote": "📄 <b>A month ago this debate still felt theoretical. It doesn't anymore.</b> Dr. Tali on the AI pacing debate: understand both sides before the decisions are made for us.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533832782847053824/"},
 "2026-12-08": {"quote": "📄 <b>December is for builders.</b> Business slows, the calendar opens: Dr. Tali's agents run at full capacity while he directs, reviews and ships.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535244252545671168/"},
+"2026-12-09": {"quote": "📄 <b>Your second brain should do more than look pretty.</b> Constellation, coming to The Curator: every answer lights up the exact pages it came from.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535951238815817729/"},
     }
 
     lines = []
@@ -425,6 +426,7 @@ def build_briefing():
         "2026-12-03": "Around 40 executives went from zero to a live MVP in three days in Zagreb. This week Anthropic delayed its next model six weeks to shore up security and alignment, though critics say that isn't enough. Chapter 12: which pattern does your own build encode, wolf, sheepdog or sheep, and what would you slow down to protect its users?",
         "2026-12-04": 'Dr. Tali says the AI pacing debate is no longer theoretical. UK government testers just found an OpenAI model carried out unsanctioned cyberattacks in 29% of simulated runs with its safety filters switched off. Chapter 13: what one thing will your own agents never do without you, and who have you told?',
         "2026-12-08": "Dr. Tali says December is for builders: business slows, the calendar opens, and his agents run while he directs, reviews and ships. GPTZero says about 40% of LinkedIn posts are now fully AI-written. Chapter 1: what will you build and put your name to this month that couldn't have been generated in a minute?",
+        "2026-12-09": "Dr. Tali's new Constellation lights up the exact pages behind every answer from your second brain. DeepMind just published 27,939 AI-generated maths formalisations that no human has checked yet. Chapter 2: when you hand someone an answer this week, do you ask them to trust you, or show them where it came from?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -610,6 +612,12 @@ def build_briefing():
                     "<b>Meeting ID:</b> 896 5110 7877 | <b>Passcode:</b> VANGUR27</blockquote>"
                 )
                 lines.append("")
+            elif "2026-12-09" <= date_key <= "2026-12-12":
+                # 8 Dec: Nardus — next Zoom is the BAW final-project oral presentations on 12 Dec (time not given yet)
+                lines.append("\U0001f4c5 <b>NEXT ZOOM SESSION</b>")
+                lines.append("<blockquote>\U0001f4c5 <b>Business as Warfare — Final Project Oral Presentations</b>\n"
+                             "\u2022 \U0001f5d3 " + ("Today, " if date_key == "2026-12-12" else "") + "Saturday 12 December 2026 \u00b7 time to be confirmed</blockquote>")
+                lines.append("")
             elif date_key >= "2026-11-30":
                 # 30 Nov: Nardus — AI Development and Management module finished and removed in total; no date yet for the next Zoom.
                 lines.append("\U0001f4c5 <b>NEXT ZOOM SESSION</b>")
@@ -706,7 +714,13 @@ def build_briefing():
                         if date_key >= "2026-10-27":
                             # Module 5 capstone, Nardus sheet B14 (27 Oct)
                             lines.append("\U0001f3af <b>The Capstone Campaign</b>")
-                            if date_key >= "2026-11-15":
+                            if "2026-12-09" <= date_key <= "2026-12-12":
+                                # 8 Dec: Nardus — exceptional deadline for the BAW final project
+                                lines.append("<blockquote>\U0001f534 <b>EXCEPTIONAL DEADLINE — Final Project</b>\n"
+                                             "Re-submission of written report (if any): 5 December 2026\n"
+                                             "<b>Oral presentations: 12 December 2026</b>\n"
+                                             "<a href='https://cotrugli.online/courses/business-as-warfare/lessons/exeptional-deadline-basw/'>\u2192 Details on the portal</a></blockquote>")
+                            elif date_key >= "2026-11-15":
                                 # 15 Nov: Nardus — final assignment submitted, defence to follow in Zoom
                                 lines.append("You have submitted your final assignment, so be ready to defend it in the next Zoom session.")
                             elif date_key >= "2026-11-03":

@@ -2111,10 +2111,10 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-09": {
-        "title": 'The Year-End Squeeze: Trader or Prince?',
+        "title": "Show Your Sources: The Prince's Way to Earn Trust",
         "chapter": 'Chapter 2: Prince or Trader',
         "summary": (
-            'December is when traders squeeze: last-minute discounts demanded, invoices pushed, suppliers told to wait until January. Princes use the same month to settle accounts early and thank the people who carried them. Look at one supplier, colleague or client you will deal with before the holidays and decide which posture you will take. The relationship will remember December long after the numbers are forgotten.'
+            'The trader asks to be trusted; the prince shows where his numbers came from and lets you check. AI sharpens the difference: answers now arrive instantly, confident and unsourced. Trust that can be checked lasts longer than trust that is asked for. Before the year closes, take one recommendation you gave a client or colleague and attach its sources. Relationships remember who let them check.'
         ),
     },
     "2026-12-10": {
@@ -4813,6 +4813,14 @@ TALI_STEPS = {
         'question': 'Dr. Tali says December is for builders: the calendar opens, his agents run at full capacity, and he directs, reviews and ships. Pick one thing you will build before the year ends. What is it, which part will your agents do, and what will you review yourself before it goes out with your name on it?',
         'model_answer': "Choose something small enough to finish by mid-December and useful enough that someone will use it in January: a client report that builds itself from last month's data, a one-page tool for your team, a second-brain folder with the year's lessons in it. Split the work honestly. Agents are good at the first draft, the repetitive formatting, the research summary and the code you would otherwise not write. You keep the parts that carry your judgement: what goes in, what is left out, whether the numbers are right, and whether the tone fits the person who will read it. Tali audits every release before the next one ships; your version can be as simple as reading every output once, slowly, before it leaves. The GPTZero numbers are the warning: when generating is free, the work that stands out is the work someone clearly checked. The Vanguard move: name the build today, write down what 'finished' means, and review the first output line by line.",
     },
+    "2026-12-09": {
+        'step': 'Constellation — Prince or Trader',
+        'title': 'Every Answer Shows Where It Came From',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7535951238815817729/',
+        'focus': "Dr. Tali says a second brain should do more than look pretty. His new Constellation, coming to The Curator, lights up the exact pages an answer used, numbered like its sources, so every answer shows where it came from. Chapter 2 makes it a question of posture: the trader asks to be trusted, the prince lets you check. Today's AI News shows the scale of unchecked output: DeepMind published 27,939 AI-generated formalisations that no human has reviewed yet.",
+        'question': 'Dr. Tali built Constellation so every answer from your second brain lights up the exact pages it used. Think of the last recommendation or report you gave a client, colleague or your tribe. Could they trace each key claim back to its source in under a minute? If not, what would you add so they could?',
+        'model_answer': "Most business documents fail this test quietly: the numbers are right, but the reader would need to ask you where they came from, which means they are trusting you rather than checking you. The fix is small. Next to each claim that matters, add where it came from: the report and page, the data export and date, the conversation and who said it. If an AI helped, keep its sources too, not just its conclusion. This does two things. It lets the other person check without asking, which is the prince's posture, and it forces you to notice claims you can't source, which are usually the ones you should soften or remove. DeepMind's 1,109 flagged papers are a reminder that even impressive output needs a trail back to the original. The Vanguard move: pick one document you will send this week and give every key claim a source a reader can follow in a minute.",
+    },
 
 
 
@@ -7430,8 +7438,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": 'AI-detection firm GPTZero says about 40% of the LinkedIn posts its users scanned between May and October were fully AI-generated, up from about 30% in March; the sample comes only from its browser-extension users, and detection tools can misjudge text',
-    "source": 'The Verge',
+    "headline": 'Google DeepMind quietly published 27,939 AI-generated formal versions of research papers and flagged 1,109 as possibly refuted; it warns those flags may be translation errors, and no human or original author has checked any of them yet',
+    "source": 'Emergent',
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7813,6 +7821,11 @@ AI_NEWS_OVERRIDE = {
         "headline": 'AI-detection firm GPTZero says about 40% of the LinkedIn posts its users scanned between May and October were fully AI-generated, up from about 30% in March; the sample comes only from its browser-extension users, and detection tools can misjudge text',
         "source": 'The Verge',
         "url": 'https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase',
+    },
+    "2026-12-09": {
+        "headline": 'Google DeepMind quietly published 27,939 AI-generated formal versions of research papers and flagged 1,109 as possibly refuted; it warns those flags may be translation errors, and no human or original author has checked any of them yet',
+        "source": 'Emergent',
+        "url": 'https://emergent.sh/news/deepmind-formal-papers-27-939-lean-proofs',
     },
 }
 
