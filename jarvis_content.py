@@ -2118,10 +2118,10 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-10": {
-        "title": 'Close the Year With Clean Books',
+        "title": "Clean Books Before the Year Closes, Including Your Agents'",
         "chapter": 'Chapter 3: The Perfect Merchant for the NEO Era',
         "summary": (
-            "Cotrugli's merchant kept his books so anyone could check them, because a reputation built on unclear records is borrowed, not owned. Before the year closes, find one commitment, promise or number you have left vague: a deliverable half-done, an estimate never corrected, a debt of thanks. Close it, in writing, this week. Starting January with clean books is the cheapest reputation investment you will make."
+            "Dražen Kapusta's perfect merchant for the NEO era keeps books anyone can check, because a reputation built on records nobody can read is borrowed, not owned. That now includes the work your agents do for you. Before the year closes, close one vague commitment in writing, and make sure that for any task an agent did this month you could show what it did and who approved it. Clean books in January are the cheapest reputation you will ever buy."
         ),
     },
     "2026-12-11": {
@@ -4821,6 +4821,14 @@ TALI_STEPS = {
         'question': 'Dr. Tali built Constellation so every answer from your second brain lights up the exact pages it used. Think of the last recommendation or report you gave a client, colleague or your tribe. Could they trace each key claim back to its source in under a minute? If not, what would you add so they could?',
         'model_answer': "Most business documents fail this test quietly: the numbers are right, but the reader would need to ask you where they came from, which means they are trusting you rather than checking you. The fix is small. Next to each claim that matters, add where it came from: the report and page, the data export and date, the conversation and who said it. If an AI helped, keep its sources too, not just its conclusion. This does two things. It lets the other person check without asking, which is the prince's posture, and it forces you to notice claims you can't source, which are usually the ones you should soften or remove. DeepMind's 1,109 flagged papers are a reminder that even impressive output needs a trail back to the original. The Vanguard move: pick one document you will send this week and give every key claim a source a reader can follow in a minute.",
     },
+    "2026-12-10": {
+        'step': "This Week's Build — The Perfect Merchant",
+        'title': 'Could You Show What Your Agents Did?',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7536313381847187456/',
+        'focus': "Dr. Tali's build this week: Constellation for The Curator, with 12 agents working in parallel, one model orchestrating and two independent models auditing. He says the code isn't the hard part; the camera angle is, because that decides how the work feels to the person using it. Dražen Kapusta's Chapter 3 adds the merchant's rule: keep books anyone can check. Today's AI News shows how far most companies are from that with their agents.",
+        'question': "Dr. Tali has two independent AI models audit the work of his 12 agents before anything ships. In Dražen Kapusta's Chapter 3, the perfect merchant keeps books anyone can check. For one task an AI did for you this month, could you show what it did, which sources it used and who approved the result? What would you need to start recording so you could?",
+        'model_answer': "For most of us the honest answer is 'partly': the output is saved, but the prompt, the sources and the moment someone said 'fine, send it' are gone. A merchant's book for agent work needs only four lines per task: what was asked, what the agent produced, what it relied on, and who approved it and when. A simple running note or a folder per client is enough; you don't need special software to start. Tali goes further by having a second and third model check the first, which catches errors a tired human would miss, but the principle is the same: the work is only as trustworthy as the record behind it. The Nylas numbers show why this matters now: half of companies already had an agent make a mistake, and half could not fully reconstruct what happened. The Vanguard move: start a one-page agent log this week, and close one open commitment in writing before the year ends.",
+    },
 
 
 
@@ -7438,8 +7446,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": 'Google DeepMind quietly published 27,939 AI-generated formal versions of research papers and flagged 1,109 as possibly refuted; it warns those flags may be translation errors, and no human or original author has checked any of them yet',
-    "source": 'Emergent',
+    "headline": 'A survey of 1,030 US professionals for Nylas, which sells communications tools to AI builders, found 54% had an AI agent make a mistake in the past 90 days, and only 53% could produce a full log of what their agents did last week',
+    "source": 'National Law Review',
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7826,6 +7834,11 @@ AI_NEWS_OVERRIDE = {
         "headline": 'Google DeepMind quietly published 27,939 AI-generated formal versions of research papers and flagged 1,109 as possibly refuted; it warns those flags may be translation errors, and no human or original author has checked any of them yet',
         "source": 'Emergent',
         "url": 'https://emergent.sh/news/deepmind-formal-papers-27-939-lean-proofs',
+    },
+    "2026-12-10": {
+        "headline": 'A survey of 1,030 US professionals for Nylas, which sells communications tools to AI builders, found 54% had an AI agent make a mistake in the past 90 days, and only 53% could produce a full log of what their agents did last week',
+        "source": 'National Law Review',
+        "url": 'https://natlawreview.com/press-releases/54-companies-report-ai-agent-error-past-90-days-nylas-survey-finds',
     },
 }
 

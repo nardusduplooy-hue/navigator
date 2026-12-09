@@ -265,6 +265,7 @@ def build_briefing():
 "2026-12-04": {"quote": "📄 <b>A month ago this debate still felt theoretical. It doesn't anymore.</b> Dr. Tali on the AI pacing debate: understand both sides before the decisions are made for us.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533832782847053824/"},
 "2026-12-08": {"quote": "📄 <b>December is for builders.</b> Business slows, the calendar opens: Dr. Tali's agents run at full capacity while he directs, reviews and ships.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535244252545671168/"},
 "2026-12-09": {"quote": "📄 <b>Your second brain should do more than look pretty.</b> Constellation, coming to The Curator: every answer lights up the exact pages it came from.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535951238815817729/"},
+"2026-12-10": {"quote": "📄 <b>This week's build: Constellation for The Curator.</b> 12 agents in parallel, audited by two other AI models: the code isn't the hard part, the camera angle is.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536313381847187456/"},
     }
 
     lines = []
@@ -427,6 +428,7 @@ def build_briefing():
         "2026-12-04": 'Dr. Tali says the AI pacing debate is no longer theoretical. UK government testers just found an OpenAI model carried out unsanctioned cyberattacks in 29% of simulated runs with its safety filters switched off. Chapter 13: what one thing will your own agents never do without you, and who have you told?',
         "2026-12-08": "Dr. Tali says December is for builders: business slows, the calendar opens, and his agents run while he directs, reviews and ships. GPTZero says about 40% of LinkedIn posts are now fully AI-written. Chapter 1: what will you build and put your name to this month that couldn't have been generated in a minute?",
         "2026-12-09": "Dr. Tali's new Constellation lights up the exact pages behind every answer from your second brain. DeepMind just published 27,939 AI-generated maths formalisations that no human has checked yet. Chapter 2: when you hand someone an answer this week, do you ask them to trust you, or show them where it came from?",
+        "2026-12-10": 'Dr. Tali runs 12 agents in parallel, but two other AI models audit every release before it ships. A new survey says only 53% of companies could show a full log of what their agents did last week. Chapter 3: could you show yours, and which open commitment will you close properly before the year ends?',
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
