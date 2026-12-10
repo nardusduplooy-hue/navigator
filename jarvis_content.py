@@ -2125,10 +2125,10 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-11": {
-        "title": 'Score Your Year Against the Five Axioms',
+        "title": 'Virtue as Competitive Architecture: Be the Answer Nobody Has to Re-Check',
         "chapter": 'Chapter 4: NEO Cotruglian Philosophy (5 Axioms)',
         "summary": (
-            'Take the five axioms and give your year an honest score out of ten on each: craft, reputational capital, virtue, long-term thinking and positive-sum dealing. Score from evidence, not intention: a decision you made, a relationship that grew, a shortcut you took. The lowest score is your theme for next year. The highest is the one you can now teach to someone in your tribe.'
+            "In Dražen Kapusta's third axiom, virtue is competitive architecture: honest, reliable partners are cheaper to work with because nobody has to re-check everything they say. A system that scores higher but invents more is a worse partner, whatever its benchmark. Score your year against the five axioms, starting with this one: where did people have to double-check you, and where could they simply rely on you? Reliability is the axiom clients pay for without being asked."
         ),
     },
     "2026-12-12": {
@@ -4829,6 +4829,14 @@ TALI_STEPS = {
         'question': "Dr. Tali has two independent AI models audit the work of his 12 agents before anything ships. In Dražen Kapusta's Chapter 3, the perfect merchant keeps books anyone can check. For one task an AI did for you this month, could you show what it did, which sources it used and who approved the result? What would you need to start recording so you could?",
         'model_answer': "For most of us the honest answer is 'partly': the output is saved, but the prompt, the sources and the moment someone said 'fine, send it' are gone. A merchant's book for agent work needs only four lines per task: what was asked, what the agent produced, what it relied on, and who approved it and when. A simple running note or a folder per client is enough; you don't need special software to start. Tali goes further by having a second and third model check the first, which catches errors a tired human would miss, but the principle is the same: the work is only as trustworthy as the record behind it. The Nylas numbers show why this matters now: half of companies already had an agent make a mistake, and half could not fully reconstruct what happened. The Vanguard move: start a one-page agent log this week, and close one open commitment in writing before the year ends.",
     },
+    "2026-12-11": {
+        'step': 'Constellation Released — The Five Axioms',
+        'title': 'Every AI Answer Hides Where It Came From',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7536716001468489728/',
+        'focus': "Dr. Tali released Constellation in The Curator v4.14.0: a 3D map of your second brain beside the chat, where the pages an answer used light up and you can see how they connect, or which source stands alone at the edge of the argument. Dražen Kapusta's third axiom explains why that matters: virtue is competitive architecture, because honesty lowers the cost of checking. Today's AI News shows the opposite trade: a model that scores higher but makes things up more often.",
+        'question': "Dr. Tali says every AI answer hides where it came from, so Constellation shows the pages an answer used and how they connect. Dražen Kapusta's third axiom says virtue is competitive architecture: honesty lowers the cost of checking. Score your own year: in which piece of work did people simply rely on you, and in which did they need to double-check? What made the difference?",
+        'model_answer': "The difference is rarely talent; it is usually traceability and track record. The work people rely on tends to show its workings: numbers with a source, a recommendation that admits its assumptions, a report that says plainly what it doesn't know. The work they re-check is usually confident but opaque, or comes from a period when you were rushed and they noticed. That is exactly what the Muse Ember result shows at machine scale: a higher benchmark score did not make the model more reliable, because it filled gaps with invention instead of saying 'I don't know'. People do the same under pressure. Constellation is Tali's answer for knowledge work: make the path from answer to source visible, including the source that stands alone. The Vanguard move: take the piece of work people double-checked, find the one thing that would have let them rely on it, and build that habit into January.",
+    },
 
 
 
@@ -7446,8 +7454,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": 'A survey of 1,030 US professionals for Nylas, which sells communications tools to AI builders, found 54% had an AI agent make a mistake in the past 90 days, and only 53% could produce a full log of what their agents did last week',
-    "source": 'National Law Review',
+    "headline": "Independent testers Artificial Analysis found Meta's new Muse Ember 1.1 scored higher on benchmarks than its predecessor, but its hallucination rate on a knowledge test rose from 17.4% to 24.2%: a smarter-looking model that makes things up more often",
+    "source": 'Artificial Analysis',
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7839,6 +7847,11 @@ AI_NEWS_OVERRIDE = {
         "headline": 'A survey of 1,030 US professionals for Nylas, which sells communications tools to AI builders, found 54% had an AI agent make a mistake in the past 90 days, and only 53% could produce a full log of what their agents did last week',
         "source": 'National Law Review',
         "url": 'https://natlawreview.com/press-releases/54-companies-report-ai-agent-error-past-90-days-nylas-survey-finds',
+    },
+    "2026-12-11": {
+        "headline": "Independent testers Artificial Analysis found Meta's new Muse Ember 1.1 scored higher on benchmarks than its predecessor, but its hallucination rate on a knowledge test rose from 17.4% to 24.2%: a smarter-looking model that makes things up more often",
+        "source": 'Artificial Analysis',
+        "url": 'https://artificialanalysis.ai/articles/muse-ember-1-1',
     },
 }
 

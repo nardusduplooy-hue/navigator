@@ -266,6 +266,7 @@ def build_briefing():
 "2026-12-08": {"quote": "📄 <b>December is for builders.</b> Business slows, the calendar opens: Dr. Tali's agents run at full capacity while he directs, reviews and ships.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535244252545671168/"},
 "2026-12-09": {"quote": "📄 <b>Your second brain should do more than look pretty.</b> Constellation, coming to The Curator: every answer lights up the exact pages it came from.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535951238815817729/"},
 "2026-12-10": {"quote": "📄 <b>This week's build: Constellation for The Curator.</b> 12 agents in parallel, audited by two other AI models: the code isn't the hard part, the camera angle is.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536313381847187456/"},
+"2026-12-11": {"quote": "📄 <b>Every AI answer hides where it came from.</b> Constellation is out in The Curator v4.14.0: see the pages an answer used and how they connect.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536716001468489728/"},
     }
 
     lines = []
@@ -429,6 +430,7 @@ def build_briefing():
         "2026-12-08": "Dr. Tali says December is for builders: business slows, the calendar opens, and his agents run while he directs, reviews and ships. GPTZero says about 40% of LinkedIn posts are now fully AI-written. Chapter 1: what will you build and put your name to this month that couldn't have been generated in a minute?",
         "2026-12-09": "Dr. Tali's new Constellation lights up the exact pages behind every answer from your second brain. DeepMind just published 27,939 AI-generated maths formalisations that no human has checked yet. Chapter 2: when you hand someone an answer this week, do you ask them to trust you, or show them where it came from?",
         "2026-12-10": 'Dr. Tali runs 12 agents in parallel, but two other AI models audit every release before it ships. A new survey says only 53% of companies could show a full log of what their agents did last week. Chapter 3: could you show yours, and which open commitment will you close properly before the year ends?',
+        "2026-12-11": "Dr. Tali released Constellation today: ask your second brain a question and see which pages the answer used and how they connect. Independent testers found Meta's newest model scores higher but makes things up more often. Chapter 4: where this year did people have to double-check you, and where could they simply rely on you?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -617,8 +619,11 @@ def build_briefing():
             elif "2026-12-09" <= date_key <= "2026-12-12":
                 # 8 Dec: Nardus — next Zoom is the BAW final-project oral presentations on 12 Dec (time not given yet)
                 lines.append("\U0001f4c5 <b>NEXT ZOOM SESSION</b>")
-                lines.append("<blockquote>\U0001f4c5 <b>Business as Warfare — Final Project Oral Presentations</b>\n"
-                             "\u2022 \U0001f5d3 " + ("Today, " if date_key == "2026-12-12" else "") + "Saturday 12 December 2026 \u00b7 time to be confirmed</blockquote>")
+                # 10 Dec: Nardus — Zoom invite received: 17:00 Belgrade = 18:00 SA (CET)
+                lines.append("<blockquote>\U0001f4c5 <b>VANGUARD SESSION — Business as Warfare: Final Project Oral Presentations</b>\n"
+                             "\u2022 \U0001f5d3 " + ("Today, " if date_key == "2026-12-12" else "Tomorrow, " if date_key == "2026-12-11" else "") + "Saturday 12 December 2026, 17:00 Belgrade / Bratislava / Ljubljana (18:00 SA time)\n"
+                             "<a href='https://cotrugli.online/groups/vanguard/zoom/meetings/36/?wm=1&amp;mi=87680850769'>\u2192 Join Zoom Meeting</a>\n"
+                             "<b>Meeting ID:</b> 876 8085 0769 | <b>Passcode:</b> Exep_BasW</blockquote>")
                 lines.append("")
             elif date_key >= "2026-11-30":
                 # 30 Nov: Nardus — AI Development and Management module finished and removed in total; no date yet for the next Zoom.
