@@ -2132,10 +2132,10 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-12": {
-        "title": 'What Changed on Your Battlefield This Year?',
+        "title": 'Presentation Day: Defend the Whole Battlefield, Not One Hill',
         "chapter": 'Chapter 5: The NEO Era Battlefield',
         "summary": (
-            'Twelve months ago, few of us were building agents, connecting them to our own knowledge or shipping software without developers. List three things that changed in your market this year that you would not have predicted in January. Then ask which of them you are still treating as temporary. The changes you hope will reverse are usually the ones reshaping the ground under you.'
+            "On Dražen Kapusta's NEO battlefield, advantage comes from seeing the whole system, not from winning one isolated position. That is today's test. When you present your Business as Warfare work, the examiners will ask how the pieces connect, not only whether one finding is clever. Open with the situation, show your strongest evidence, name the critical gap honestly, and be ready to say what you would do next. A clear map of the ground beats a perfect answer to one question."
         ),
     },
     "2026-12-13": {
@@ -4837,6 +4837,14 @@ TALI_STEPS = {
         'question': "Dr. Tali says every AI answer hides where it came from, so Constellation shows the pages an answer used and how they connect. Dražen Kapusta's third axiom says virtue is competitive architecture: honesty lowers the cost of checking. Score your own year: in which piece of work did people simply rely on you, and in which did they need to double-check? What made the difference?",
         'model_answer': "The difference is rarely talent; it is usually traceability and track record. The work people rely on tends to show its workings: numbers with a source, a recommendation that admits its assumptions, a report that says plainly what it doesn't know. The work they re-check is usually confident but opaque, or comes from a period when you were rushed and they noticed. That is exactly what the Muse Ember result shows at machine scale: a higher benchmark score did not make the model more reliable, because it filled gaps with invention instead of saying 'I don't know'. People do the same under pressure. Constellation is Tali's answer for knowledge work: make the path from answer to source visible, including the source that stands alone. The Vanguard move: take the piece of work people double-checked, find the one thing that would have let them rely on it, and build that habit into January.",
     },
+    "2026-12-12": {
+        'step': 'Presentation Day — The NEO Era Battlefield',
+        'title': 'Situation, Evidence, Gap, Next Move',
+        'url': 'https://www.linkedin.com/feed/update/urn:li:activity:7536716001468489728/',
+        'focus': "Today is the Business as Warfare oral presentation session at 17:00 Belgrade (18:00 SA time). Dražen Kapusta's Chapter 5 says advantage on the NEO battlefield comes from seeing the whole system. Dr. Tali's Constellation makes the same point for knowledge: show how the sources connect, including the one standing alone. Today's AI News is the warning from engineering: an AI-improved part made the whole car worse.",
+        'question': "You have a few minutes to defend your Business as Warfare work. In one sentence each: what is the situation, what is your strongest piece of evidence, and what is the critical gap you have not closed? If an examiner asks 'what would you do next?', what is your answer?",
+        'model_answer': "Strong presentations under time pressure follow the same four beats every time. Situation: one sentence a stranger would understand, with no jargon. Evidence: the single strongest data point, named with its source, not five weak ones. Gap: the thing you could not confirm, said plainly before anyone asks; examiners trust a candidate who knows the limits of their own analysis. Next move: one concrete action and what it would tell you. Rehearse it out loud twice, time it, and cut anything that doesn't serve those four beats. Check your camera, light and sound ten minutes before 17:00 Belgrade (18:00 SA), and have your notes in a window you can see without reading from them. The Mazda story is the reminder: an improvement that looks good in one place can hurt the whole, so show how your finding fits the bigger picture. The Vanguard move: write the four sentences now, say them aloud, and walk in ready.",
+    },
 
 
 
@@ -7454,8 +7462,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Independent testers Artificial Analysis found Meta's new Muse Ember 1.1 scored higher on benchmarks than its predecessor, but its hallucination rate on a knowledge test rose from 17.4% to 24.2%: a smarter-looking model that makes things up more often",
-    "source": 'Artificial Analysis',
+    "headline": "Mazda and OpenAI used AI to redesign a car crash part that absorbed more energy in simulation, but one local improvement made the whole car's aerodynamics worse; the companies say engineering judgement still matters and final validation is left to testing",
+    "source": 'OpenAI',
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7852,6 +7860,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Independent testers Artificial Analysis found Meta's new Muse Ember 1.1 scored higher on benchmarks than its predecessor, but its hallucination rate on a knowledge test rose from 17.4% to 24.2%: a smarter-looking model that makes things up more often",
         "source": 'Artificial Analysis',
         "url": 'https://artificialanalysis.ai/articles/muse-ember-1-1',
+    },
+    "2026-12-12": {
+        "headline": "Mazda and OpenAI used AI to redesign a car crash part that absorbed more energy in simulation, but one local improvement made the whole car's aerodynamics worse; the companies say engineering judgement still matters and final validation is left to testing",
+        "source": 'OpenAI',
+        "url": 'https://openai.com/index/mazda-openai-automotive-design-astra/',
     },
 }
 

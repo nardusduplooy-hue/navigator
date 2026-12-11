@@ -36,7 +36,7 @@ _DATE_OVERRIDE = None
 _FORCE_WEEKEND_SEND = False
 
 # Weekend dates Nardus has asked to send automatically (e.g. Zoom-session Saturdays).
-_WEEKEND_SEND_DATES = {"2026-10-17", "2026-10-31", "2026-11-14", "2026-11-15", "2026-11-21"}
+_WEEKEND_SEND_DATES = {"2026-10-17", "2026-10-31", "2026-11-14", "2026-11-15", "2026-11-21", "2026-12-12"}
 
 def _is_weekend():
     d = datetime.strptime(today_str(), "%Y-%m-%d")
@@ -267,6 +267,7 @@ def build_briefing():
 "2026-12-09": {"quote": "📄 <b>Your second brain should do more than look pretty.</b> Constellation, coming to The Curator: every answer lights up the exact pages it came from.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535951238815817729/"},
 "2026-12-10": {"quote": "📄 <b>This week's build: Constellation for The Curator.</b> 12 agents in parallel, audited by two other AI models: the code isn't the hard part, the camera angle is.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536313381847187456/"},
 "2026-12-11": {"quote": "📄 <b>Every AI answer hides where it came from.</b> Constellation is out in The Curator v4.14.0: see the pages an answer used and how they connect.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536716001468489728/"},
+"2026-12-12": {"quote": "📄 <b>Every AI answer hides where it came from.</b> Constellation is out in The Curator v4.14.0: see the pages an answer used and how they connect.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536716001468489728/"},
     }
 
     lines = []
@@ -431,6 +432,7 @@ def build_briefing():
         "2026-12-09": "Dr. Tali's new Constellation lights up the exact pages behind every answer from your second brain. DeepMind just published 27,939 AI-generated maths formalisations that no human has checked yet. Chapter 2: when you hand someone an answer this week, do you ask them to trust you, or show them where it came from?",
         "2026-12-10": 'Dr. Tali runs 12 agents in parallel, but two other AI models audit every release before it ships. A new survey says only 53% of companies could show a full log of what their agents did last week. Chapter 3: could you show yours, and which open commitment will you close properly before the year ends?',
         "2026-12-11": "Dr. Tali released Constellation today: ask your second brain a question and see which pages the answer used and how they connect. Independent testers found Meta's newest model scores higher but makes things up more often. Chapter 4: where this year did people have to double-check you, and where could they simply rely on you?",
+        "2026-12-12": "Business as Warfare oral presentations are today at 17:00 Belgrade (18:00 SA). Mazda found that an AI-improved car part made the whole car's aerodynamics worse. Chapter 5: when you present today, can you show how your strongest finding fits the whole picture, and name the gap you haven't closed yet?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -721,7 +723,14 @@ def build_briefing():
                         if date_key >= "2026-10-27":
                             # Module 5 capstone, Nardus sheet B14 (27 Oct)
                             lines.append("\U0001f3af <b>The Capstone Campaign</b>")
-                            if "2026-12-09" <= date_key <= "2026-12-12":
+                            if date_key == "2026-12-12":
+                                # 11 Dec: Nardus — presentation-day notice from the BAW lecturer, with Nardus's "rise and shine" line
+                                lines.append("<blockquote>\U0001f534 <b>TODAY: Oral presentations, 17:00 Belgrade (18:00 SA time)</b>\n"
+                                             "Rise and shine: prepare your appearance, tune up your voice and polish your presentation. Be ready! \U0001f609\n"
+                                             "<b>You present if you:</b> first submitted on 5 December; scored 30\u201349 on the written report (your chance to PASS); or still need to explain text similarities. "
+                                             "Got a private message? Reply to confirm. Group reports: one member presents. Volunteers welcome by email. "
+                                             "Updated grades are on your Students Portal profile.</blockquote>")
+                            elif "2026-12-09" <= date_key <= "2026-12-11":
                                 # 8 Dec: Nardus — exceptional deadline for the BAW final project
                                 lines.append("<blockquote>\U0001f534 <b>EXCEPTIONAL DEADLINE — Final Project</b>\n"
                                              "Re-submission of written report (if any): 5 December 2026\n"
