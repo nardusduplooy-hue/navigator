@@ -268,6 +268,7 @@ def build_briefing():
 "2026-12-10": {"quote": "📄 <b>This week's build: Constellation for The Curator.</b> 12 agents in parallel, audited by two other AI models: the code isn't the hard part, the camera angle is.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536313381847187456/"},
 "2026-12-11": {"quote": "📄 <b>Every AI answer hides where it came from.</b> Constellation is out in The Curator v4.14.0: see the pages an answer used and how they connect.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536716001468489728/"},
 "2026-12-12": {"quote": "📄 <b>Every AI answer hides where it came from.</b> Constellation is out in The Curator v4.14.0: see the pages an answer used and how they connect.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536716001468489728/"},
+"2026-12-14": {"quote": "📄 <b>The AI debate is loud about the things people disagree on. It is quiet about what they already agree on.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537454419647369216/"},
     }
 
     lines = []
@@ -433,6 +434,7 @@ def build_briefing():
         "2026-12-10": 'Dr. Tali runs 12 agents in parallel, but two other AI models audit every release before it ships. A new survey says only 53% of companies could show a full log of what their agents did last week. Chapter 3: could you show yours, and which open commitment will you close properly before the year ends?',
         "2026-12-11": "Dr. Tali released Constellation today: ask your second brain a question and see which pages the answer used and how they connect. Independent testers found Meta's newest model scores higher but makes things up more often. Chapter 4: where this year did people have to double-check you, and where could they simply rely on you?",
         "2026-12-12": "Business as Warfare oral presentations are today at 17:00 Belgrade (18:00 SA). Mazda found that an AI-improved car part made the whole car's aerodynamics worse. Chapter 5: when you present today, can you show how your strongest finding fits the whole picture, and name the gap you haven't closed yet?",
+        "2026-12-14": "Dr. Tali says the AI debate is loud about what people disagree on and quiet about what they already agree on. This week cryptographers and the two biggest AI labs agree on the goal, finding and fixing weak encryption, and argue only about who gets access. Chapter 7: which hard conversation are you saving for January, and what do you and the other person already agree on?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -686,6 +688,7 @@ def build_briefing():
                 lines.append("")
             if date_key >= "2026-07-03":
                 lines.append("\U0001f4da <b>RUNNING COURSES</b>")
+                _baw_start = len(lines)  # 13 Dec: BAW block is cut from here on 14 Dec onward
                 lines.append("")
                 if date_key >= "2026-10-26":
                     # 26 Oct: heading per Nardus sheet B13
@@ -794,6 +797,8 @@ def build_briefing():
                     lines.append("\u26a0\ufe0f <b>Three actions DUE TODAY, 7pm CET</b> \u2014 full detail at <a href='https://nardusduplooy-hue.github.io/navigator/navigator_app.html'>Business as Warfare \u2014 Module 1</a>.")
                 elif "2026-07-07" <= date_key <= "2026-07-19":
                     lines.append("Three actions to complete by 7pm CET 19 July \u2014 full detail at <a href='https://nardusduplooy-hue.github.io/navigator/navigator_app.html'>Business as Warfare \u2014 Module 1</a>.")
+                if date_key >= "2026-12-14":
+                    del lines[_baw_start:]  # Nardus sheet B13-B17 (13 Dec): remove Business as Warfare
                 lines.append("")
             elif date_key >= "2026-06-29":
                 lines.append("\U0001f3a7 <b>BUSINESS AS WARFARE — MODULE 1</b>")

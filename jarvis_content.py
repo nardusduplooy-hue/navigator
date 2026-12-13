@@ -2146,10 +2146,10 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-14": {
-        "title": 'The Hard Conversation You Are Saving for January',
-        "chapter": 'Chapter 7: The NEO Leadership Challenge',
+        "title": "Start the Hard Conversation From Common Ground",
+        "chapter": "Chapter 7: The NEO Leadership Challenge",
         "summary": (
-            'December makes it easy to postpone: everyone is tired, the holidays are close, it can wait. But the conversation you are saving for January rarely gets easier with time, and the person on the other side often senses it already. Name the one difficult conversation you have been deferring, about performance, a decision or a boundary, and have it before the year ends, kindly and plainly.'
+            "December makes it easy to postpone: everyone is tired and it can wait until January. But the conversation you are saving rarely gets easier with time. Dr. Tali's point about the AI debate holds for any disagreement: the loud part is what divides people, yet the agreement is usually wider than it looks. Before you speak, write down what you and the other person already agree on, then name the one real difference. Have the conversation before the year ends, kindly and plainly, starting from the common ground."
         ),
     },
     "2026-12-15": {
@@ -4845,6 +4845,14 @@ TALI_STEPS = {
         'question': "You have a few minutes to defend your Business as Warfare work. In one sentence each: what is the situation, what is your strongest piece of evidence, and what is the critical gap you have not closed? If an examiner asks 'what would you do next?', what is your answer?",
         'model_answer': "Strong presentations under time pressure follow the same four beats every time. Situation: one sentence a stranger would understand, with no jargon. Evidence: the single strongest data point, named with its source, not five weak ones. Gap: the thing you could not confirm, said plainly before anyone asks; examiners trust a candidate who knows the limits of their own analysis. Next move: one concrete action and what it would tell you. Rehearse it out loud twice, time it, and cut anything that doesn't serve those four beats. Check your camera, light and sound ten minutes before 17:00 Belgrade (18:00 SA), and have your notes in a window you can see without reading from them. The Mazda story is the reminder: an improvement that looks good in one place can hurt the whole, so show how your finding fits the bigger picture. The Vanguard move: write the four sentences now, say them aloud, and walk in ready.",
     },
+    "2026-12-14": {
+        "step": "Common Ground — The NEO Leadership Challenge",
+        "title": "Start From What You Already Agree On",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537454419647369216/",
+        "focus": "Dr. Tali's new post, from his article Between Progress and Precaution: the AI debate is loud about disagreements and quiet about what people already agree on, such as independent testing of the most powerful models and keeping AI away from weapons. The real disagreement is narrower: how fast, and who decides. Chapter 7 applies this to leadership and the hard conversation you are saving for January. Today's AI News is a live example: leading cryptographers and the two biggest AI labs agree that weak encryption must be found and fixed, and disagree on who should get access to the models that find it.",
+        "question": "Dr. Tali says the AI debate is loud about disagreements and quiet about common ground. Think of the hard conversation you are saving for January. Write down three things you and the other person already agree on, then the one real difference. How will you open the conversation?",
+        "model_answer": "Most hard conversations open with the disagreement, so the other person defends before they listen. Start one step earlier. The three agreements are usually simple: you both want the client kept, the project delivered, the team to trust each other. Saying them out loud first shows you are on the same side of the table. Then name the real difference in one sentence, as narrowly as you can: not 'your work isn't good enough' but 'the monthly report has gone out late three times, and I need it by the fifth'. Narrow differences can be solved; broad ones can only be argued. The cryptographers' letter works the same way: it accepts that the weaknesses are real and the risk is serious, and asks for one specific change, controlled access for researchers. The Vanguard move: write your three agreements and your one sentence today, and book the conversation before the holidays.",
+    },
 
 
 
@@ -7462,8 +7470,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Mazda and OpenAI used AI to redesign a car crash part that absorbed more energy in simulation, but one local improvement made the whole car's aerodynamics worse; the companies say engineering judgement still matters and final validation is left to testing",
-    "source": 'OpenAI',
+    "headline": "Leading cryptographers, including Turing Award winners Martin Hellman and Cynthia Dwork, asked Anthropic and OpenAI in an open letter to give researchers controlled access to their most advanced models; the labs restricted crypto research after their AI found weaknesses in internet encryption, and say the limits are needed",
+    "source": "Crypto Briefing",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7865,6 +7873,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Mazda and OpenAI used AI to redesign a car crash part that absorbed more energy in simulation, but one local improvement made the whole car's aerodynamics worse; the companies say engineering judgement still matters and final validation is left to testing",
         "source": 'OpenAI',
         "url": 'https://openai.com/index/mazda-openai-automotive-design-astra/',
+    },
+    "2026-12-14": {
+        "headline": "Leading cryptographers, including Turing Award winners Martin Hellman and Cynthia Dwork, asked Anthropic and OpenAI in an open letter to give researchers controlled access to their most advanced models; the labs restricted crypto research after their AI found weaknesses in internet encryption, and say the limits are needed",
+        "source": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/cryptographers-urge-anthropic-openai-model-access/",
     },
 }
 
