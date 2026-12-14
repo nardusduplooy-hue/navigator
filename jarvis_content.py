@@ -4853,6 +4853,14 @@ TALI_STEPS = {
         "question": "Dr. Tali says the AI debate is loud about disagreements and quiet about common ground. Think of the hard conversation you are saving for January. Write down three things you and the other person already agree on, then the one real difference. How will you open the conversation?",
         "model_answer": "Most hard conversations open with the disagreement, so the other person defends before they listen. Start one step earlier. The three agreements are usually simple: you both want the client kept, the project delivered, the team to trust each other. Saying them out loud first shows you are on the same side of the table. Then name the real difference in one sentence, as narrowly as you can: not 'your work isn't good enough' but 'the monthly report has gone out late three times, and I need it by the fifth'. Narrow differences can be solved; broad ones can only be argued. The cryptographers' letter works the same way: it accepts that the weaknesses are real and the risk is serious, and asks for one specific change, controlled access for researchers. The Vanguard move: write your three agreements and your one sentence today, and book the conversation before the holidays.",
     },
+    "2026-12-15": {
+        "step": "Fear as Data — Try It Yourself",
+        "title": "The Fear You Can Test in a Week",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538153919038976000/",
+        "focus": "Dr. Tali's new post: most of the AI conversation can't only be about code. In his Chasing Jarvis programmes the biggest surprises come from people who never wrote a line of code: finance teams turning invoices into dashboards, designers building full design systems, support agents built from a company's own files. For founders, testing an idea now costs a week, not a funding round. Chapter 8 treats fear as data. Today's AI News is the data: the OECD found worry about losing a job to AI runs at twice the rate of actual AI job losses, and is now highest among people who don't use AI.",
+        "question": "The OECD found that people who don't use AI now worry more about it than people who do. Name one AI fear you held this year, about your job, your team or your business. What small test, one week or less, would show you whether that fear is accurate?",
+        "model_answer": "Fears about AI are usually stated in general terms, 'it will make my role smaller', which makes them impossible to check. Turn yours into a claim you can test. If you fear AI will make your reporting work redundant, give one real monthly report to an AI tool with your own files and see what it gets right, what it gets wrong, and what still needs your judgment. That last part is your value, now made visible. Dr. Tali's point is that the cost of finding out has collapsed: a wrong idea costs a week, not a funding round. The OECD data suggests the same about fear: the people who have tried AI worry less than those who haven't, because they have replaced a guess with evidence. Some fears will hold up; then you have learned where to invest. The Vanguard move: write the fear as one sentence today, design the one-week test, and run it before the holidays.",
+    },
 
 
 
@@ -7470,8 +7478,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Leading cryptographers, including Turing Award winners Martin Hellman and Cynthia Dwork, asked Anthropic and OpenAI in an open letter to give researchers controlled access to their most advanced models; the labs restricted crypto research after their AI found weaknesses in internet encryption, and say the limits are needed",
-    "source": "Crypto Briefing",
+    "headline": "An OECD survey of 22,000 workers in 13 countries found 16% extremely or very worried about losing their job to AI within a year, but only 8% knew of AI-related job losses where they work; worry is now higher among people who don't use AI than among those who do, and AI was a major cause of cuts at about 1% of adopting employers",
+    "source": "OECD",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7878,6 +7886,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Leading cryptographers, including Turing Award winners Martin Hellman and Cynthia Dwork, asked Anthropic and OpenAI in an open letter to give researchers controlled access to their most advanced models; the labs restricted crypto research after their AI found weaknesses in internet encryption, and say the limits are needed",
         "source": "Crypto Briefing",
         "url": "https://cryptobriefing.com/cryptographers-urge-anthropic-openai-model-access/",
+    },
+    "2026-12-15": {
+        "headline": "An OECD survey of 22,000 workers in 13 countries found 16% extremely or very worried about losing their job to AI within a year, but only 8% knew of AI-related job losses where they work; worry is now higher among people who don't use AI than among those who do, and AI was a major cause of cuts at about 1% of adopting employers",
+        "source": "OECD",
+        "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
     },
 }
 

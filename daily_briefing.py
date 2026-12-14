@@ -269,6 +269,7 @@ def build_briefing():
 "2026-12-11": {"quote": "📄 <b>Every AI answer hides where it came from.</b> Constellation is out in The Curator v4.14.0: see the pages an answer used and how they connect.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536716001468489728/"},
 "2026-12-12": {"quote": "📄 <b>Every AI answer hides where it came from.</b> Constellation is out in The Curator v4.14.0: see the pages an answer used and how they connect.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536716001468489728/"},
 "2026-12-14": {"quote": "📄 <b>The AI debate is loud about the things people disagree on. It is quiet about what they already agree on.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537454419647369216/"},
+"2026-12-15": {"quote": "📄 <b>Most of the AI conversation can not just be about code development.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538153919038976000/"},
     }
 
     lines = []
@@ -435,6 +436,7 @@ def build_briefing():
         "2026-12-11": "Dr. Tali released Constellation today: ask your second brain a question and see which pages the answer used and how they connect. Independent testers found Meta's newest model scores higher but makes things up more often. Chapter 4: where this year did people have to double-check you, and where could they simply rely on you?",
         "2026-12-12": "Business as Warfare oral presentations are today at 17:00 Belgrade (18:00 SA). Mazda found that an AI-improved car part made the whole car's aerodynamics worse. Chapter 5: when you present today, can you show how your strongest finding fits the whole picture, and name the gap you haven't closed yet?",
         "2026-12-14": "Dr. Tali says the AI debate is loud about what people disagree on and quiet about what they already agree on. This week cryptographers and the two biggest AI labs agree on the goal, finding and fixing weak encryption, and argue only about who gets access. Chapter 7: which hard conversation are you saving for January, and what do you and the other person already agree on?",
+        "2026-12-15": "An OECD survey found fear of losing your job to AI runs at twice the rate of actual AI job losses, and it is now highest among people who don't use AI. Dr. Tali sees the same in his programmes: the biggest surprises come from people who never wrote a line of code. Chapter 8: which AI fear did you carry this year, and what did trying it actually show you?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -1343,6 +1345,7 @@ def build_briefing():
             # AI NOTARY — Jannes du Plooy's own post, kept as its own block (Nardus sheet B40/B41, 1 Dec)
             notary_entries = {
                 "2026-12-02": {"quote": "\U0001f4c4 <b>Debtors agreed to pay. Then they said they never did.</b> AI Notary seals the commitment the moment they press submit. Not every decision is made by AI. Every decision can be proven.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533434337413832704/"},
+                "2026-12-15": {"quote": "\U0001f4c4 <b>AI.Notary. Know Your Agent.</b> An independent witness for AI decisions in regulated industries: every decision captured as a signed, tamper-evident receipt. Attestation, not assertion.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7481280021152833536/"},
             }
             if date_key in notary_entries:
                 _ne = notary_entries[date_key]
