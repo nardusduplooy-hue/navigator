@@ -2160,10 +2160,10 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-16": {
-        "title": 'Audit Your Agents Before You Scale Them',
-        "chapter": 'Chapter 9: AI as Force Multiplier',
+        "title": "Audit Your Agents Before You Scale Them",
+        "chapter": "Chapter 9: AI as Force Multiplier",
         "summary": (
-            'Before you give your agents more work next year, check what they did this year. Pick one workflow you have automated or handed to AI and review the last ten outputs as if a new employee had produced them. Where were they right, where were they confidently wrong, and where did you stop checking? Multiply only what survives that review.'
+            "Before you give your agents more work next year, check what they did this year. Dr. Tali's new lab shows the discipline: every experiment dated and sourced, and every claim checked against its source before it went live. Pick one workflow you have handed to AI and review the last ten outputs as if a new employee had produced them. Where were they right, where were they confidently wrong, and where did you stop checking? Multiply only what survives that review."
         ),
     },
     "2026-12-17": {
@@ -4861,6 +4861,14 @@ TALI_STEPS = {
         "question": "The OECD found that people who don't use AI now worry more about it than people who do. Name one AI fear you held this year, about your job, your team or your business. What small test, one week or less, would show you whether that fear is accurate?",
         "model_answer": "Fears about AI are usually stated in general terms, 'it will make my role smaller', which makes them impossible to check. Turn yours into a claim you can test. If you fear AI will make your reporting work redundant, give one real monthly report to an AI tool with your own files and see what it gets right, what it gets wrong, and what still needs your judgment. That last part is your value, now made visible. Dr. Tali's point is that the cost of finding out has collapsed: a wrong idea costs a week, not a funding round. The OECD data suggests the same about fear: the people who have tried AI worry less than those who haven't, because they have replaced a guess with evidence. Some fears will hold up; then you have learned where to invest. The Vanguard move: write the fear as one sentence today, design the one-week test, and run it before the holidays.",
     },
+    "2026-12-16": {
+        "step": "Block Labs — AI as Force Multiplier",
+        "title": "Multiply Only What Survives the Check",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538504367566446592/",
+        "focus": "Dr. Tali opened Block Labs on his hub: 14 experiments across six research lines, 6 of which became products, every step dated and sourced, and an independent fact-check of every claim before it went live. Each experiment ends one of three ways: it graduates, it keeps running, or it is shelved with a reason. Chapter 9 says AI multiplies whatever it is pointed at, so audit before you scale. Today's AI News shows the same discipline at the frontier: OpenAI posted claimed proofs of famous maths problems, and an MIT mathematician is already checking them.",
+        "question": "Dr. Tali ends every experiment one of three ways: it graduates, it keeps running, or it is shelved with a reason. Take three things you tried with AI this year. Which one graduates into real work next year, which keeps running as a test, and which do you shelve, and why?",
+        "model_answer": "Most people keep every experiment half-alive because shelving one feels like admitting failure. That spreads attention thin, and nothing scales. Sort honestly. Graduate the one you would defend in front of your manager: it saved real time, and you checked its outputs and found few errors. Keep running the one that looks promising but has not yet met real stakes, and give it a date to decide. Shelve the one that never got past the demo, and write one line on why: the data was messy, the task changed, the output needed too much fixing. That line is the asset; it stops you and your team repeating the experiment next year. OpenAI's maths claims show the standard: publish the work so it can be checked, and let the check decide. The Vanguard move: write your three verdicts today, with one reason each, and share them with your tribe.",
+    },
 
 
 
@@ -7478,8 +7486,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "An OECD survey of 22,000 workers in 13 countries found 16% extremely or very worried about losing their job to AI within a year, but only 8% knew of AI-related job losses where they work; worry is now higher among people who don't use AI than among those who do, and AI was a major cause of cuts at about 1% of adopting employers",
-    "source": "OECD",
+    "headline": "OpenAI posted 12 AI-written manuscripts claiming proofs of the abc conjecture and the extended Riemann hypothesis; an MIT mathematician's independent checks of the Lean proof files passed, but he notes they confirm only the formal statements, and the papers still await expert review",
+    "source": "Implicator.ai",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7891,6 +7899,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "An OECD survey of 22,000 workers in 13 countries found 16% extremely or very worried about losing their job to AI within a year, but only 8% knew of AI-related job losses where they work; worry is now higher among people who don't use AI than among those who do, and AI was a major cause of cuts at about 1% of adopting employers",
         "source": "OECD",
         "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+    },
+    "2026-12-16": {
+        "headline": "OpenAI posted 12 AI-written manuscripts claiming proofs of the abc conjecture and the extended Riemann hypothesis; an MIT mathematician's independent checks of the Lean proof files passed, but he notes they confirm only the formal statements, and the papers still await expert review",
+        "source": "Implicator.ai",
+        "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/",
     },
 }
 
