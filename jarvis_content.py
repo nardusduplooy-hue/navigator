@@ -2167,10 +2167,10 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-17": {
-        "title": 'Thank the Tribe Before the Year Closes',
-        "chapter": 'Chapter 10: Tribe as Coordination',
+        "title": "Write the Handoff Before You Leave",
+        "chapter": "Chapter 10: Tribe as Coordination",
         "summary": (
-            'Coordination runs on trust, and trust is built in small, specific acts. Before the year ends, write three short messages to people in your tribe or team, each naming one concrete thing they did that made your year easier. Not a group message, not a generic thank-you. Specific recognition is one of the cheapest ways to strengthen a network, and it is remembered far longer than it takes to write.'
+            "Dr. Tali's two AI agents, from two different companies, worked on one project without either being told twice what the other had done. What connected them was a shared record: the goal, the tasks, the handoffs and what comes next. Tribes need the same. Before the year closes, write the note your team would need to continue your work in January: what is done, what is open, and who decides. Coordination is not more meetings; it is fewer things explained twice."
         ),
     },
     "2026-12-18": {
@@ -2199,6 +2199,76 @@ VANGUARD_SUMMARIES = {
         "chapter": 'Chapter 1: Business as Craft & Shokunin',
         "summary": (
             'The last full week before the holidays is where standards quietly slip: rushed handovers, half-finished documents, emails sent without a second read. Shokunin is the decision that the final week of the year gets the same care as the first. Pick the one piece of work you will finish properly before you leave, and leave it in a state you would be proud to come back to in January.'
+        ),
+    },
+    "2026-12-22": {
+        "title": "Close the Deal You Would Be Proud to Explain",
+        "chapter": "Chapter 2: Prince or Trader",
+        "summary": (
+            "The trader closes whatever can be closed before the year ends; the prince closes only what he would be proud to explain in March. In the last days before the holidays, look at the one agreement you are rushing to sign. Would you describe its terms to the other side's manager without discomfort? If not, slow it down. A deal won by year-end pressure is often lost by February."
+        ),
+    },
+    "2026-12-23": {
+        "title": "Settle Your Small Debts Before the Year Turns",
+        "chapter": "Chapter 3: The Perfect Merchant for the NEO Era",
+        "summary": (
+            "Cotrugli's merchant closed his accounts before a new season, and the small ones mattered as much as the large. List the small debts you still carry: a promised introduction, an unanswered message, a favour you have not returned, a document you said you would send. Clear as many as you can today. A reputation is built less by big gestures than by the small promises that were kept."
+        ),
+    },
+    "2026-12-24": {
+        "title": "Which Axiom Did You Live By When No One Was Watching?",
+        "chapter": "Chapter 4: NEO Cotruglian Philosophy (5 Axioms)",
+        "summary": (
+            "Axioms are easy to state in a workshop and hard to keep on a quiet afternoon. Before the holiday, pick the one principle you say you lead by and find one moment this year when you kept it although nobody would have noticed if you had not. Then find one moment you let it slide. Both belong in the record. The gap between them is next year's work."
+        ),
+    },
+    "2026-12-25": {
+        "title": "Rest Is Part of the Campaign",
+        "chapter": "Chapter 5: The NEO Era Battlefield",
+        "summary": (
+            "No army fights every day, and no leader thinks clearly without rest. Today, step away from the battlefield on purpose: no inbox, no dashboard, no agent running in the background that you feel you must check. The best strategic thinking often arrives when you stop forcing it. Rest is not time lost to the campaign; it is how you come back able to see the whole field."
+        ),
+    },
+    "2026-12-26": {
+        "title": "Read the Year Like an After-Action Review",
+        "chapter": "Chapter 6: Business as Warfare",
+        "summary": (
+            "Armies learn through the after-action review: what was supposed to happen, what actually happened, why there was a difference, and what we will do next time. Take one campaign from your year, a client, a launch, a project, and answer those four questions in writing, without blame. The point is not to judge the year but to make sure January starts with what it taught you."
+        ),
+    },
+    "2026-12-27": {
+        "title": "The Decision Only You Can Make",
+        "chapter": "Chapter 7: The NEO Leadership Challenge",
+        "summary": (
+            "Every team carries a few decisions that keep circling because they belong to the leader and the leader has not made them. Use the quiet between the holidays to name the one decision on your desk that others are waiting for. Write down the options, what you know and what you would need to know. Then set the date you will decide in January, and tell the people who are waiting."
+        ),
+    },
+    "2026-12-28": {
+        "title": "The Risk You Did Not Take",
+        "chapter": "Chapter 8: Fear as Data",
+        "summary": (
+            "Looking back at the year, most people count the risks that went wrong. Count the one you did not take instead: the conversation you avoided, the idea you never tested, the role you did not apply for. Was the fear behind it accurate, or just loud? Fear is data, but only if you check it later. Decide whether that risk is worth taking in the first quarter of next year."
+        ),
+    },
+    "2026-12-29": {
+        "title": "Plan Next Year's First Agent on One Page",
+        "chapter": "Chapter 9: AI as Force Multiplier",
+        "summary": (
+            "AI multiplies whatever it is pointed at, so choose the target before the year starts. Write one page for the first task you will hand to an agent in January: the goal, the inputs, the rules you apply without thinking, two examples of good output, and how you will check the result. A clear page now saves weeks of correction later. The model is replaceable; the page is yours."
+        ),
+    },
+    "2026-12-30": {
+        "title": "Who Made Your Year Easier?",
+        "chapter": "Chapter 10: Tribe as Coordination",
+        "summary": (
+            "Coordination runs on trust, and trust is built in small, specific acts. Before the year ends, send three short messages to people in your tribe or team, each naming one concrete thing they did that made your year easier. Not a group message, not a generic thank-you. Specific recognition is one of the cheapest ways to strengthen a network, and it is remembered far longer than it takes to write."
+        ),
+    },
+    "2026-12-31": {
+        "title": "Write Your Year in Five Sentences",
+        "chapter": "Chapter 11: What You Now Possess",
+        "summary": (
+            "Knowledge you cannot put into words is hard to use again. On the last day of the year, write five sentences: the most important thing you learned, the decision you are proudest of, the mistake that taught you most, the skill you now have that you lacked in January, and the one thing you will stop doing. Keep it where you will read it next December. What you can name, you can build on."
         ),
     },
 }
@@ -4869,6 +4939,14 @@ TALI_STEPS = {
         "question": "Dr. Tali ends every experiment one of three ways: it graduates, it keeps running, or it is shelved with a reason. Take three things you tried with AI this year. Which one graduates into real work next year, which keeps running as a test, and which do you shelve, and why?",
         "model_answer": "Most people keep every experiment half-alive because shelving one feels like admitting failure. That spreads attention thin, and nothing scales. Sort honestly. Graduate the one you would defend in front of your manager: it saved real time, and you checked its outputs and found few errors. Keep running the one that looks promising but has not yet met real stakes, and give it a date to decide. Shelve the one that never got past the demo, and write one line on why: the data was messy, the task changed, the output needed too much fixing. That line is the asset; it stops you and your team repeating the experiment next year. OpenAI's maths claims show the standard: publish the work so it can be checked, and let the check decide. The Vanguard move: write your three verdicts today, with one reason each, and share them with your tribe.",
     },
+    "2026-12-17": {
+        "step": "Shared Memory — Tribe as Coordination",
+        "title": "Never Explain It Twice",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538924239966494722/",
+        "focus": "Dr. Tali's new post: Claude on his MacBook planned a small website change and handed it to Google's Antigravity on his Mac mini, which found the task, wrote the change and the tests, and reported back. No prompt was copied from one chat to another. The Curator, his free open-source app, held the shared memory: the goal, the tasks, the handoffs and what comes next, in plain files he owns. Chapter 10 is about coordination. Today's AI News shows what happens when one platform controls the connection: the UK ordered Meta to keep rival AI agents working on WhatsApp while it investigates.",
+        "question": "Dr. Tali's agents from two different companies worked on one project because they shared one record of the goal, the tasks and the handoffs. Before the holidays, what would someone in your team need to read to continue your work in January without asking you anything? Write the three headings of that handoff.",
+        "model_answer": "A good handoff answers three questions. What is done: the deliverables finished and where they live, with links rather than descriptions. What is open: each unfinished task, its next step and the deadline that matters. Who decides: for each open item, who can approve a change while you are away. Keep it in one plain file in a shared folder, not in your inbox or a chat thread, because the next person, human or agent, will look in one place. Dr. Tali's agents work because they read the shared file when they start and write to it before they stop; a team can use the same habit. The WhatsApp case shows the cost of the opposite: when one platform controls the connection, it can cut others off. Keep your handoffs in files you control. The Vanguard move: write your handoff note today, share it with one colleague, and ask them what is missing.",
+    },
 
 
 
@@ -7486,8 +7564,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "OpenAI posted 12 AI-written manuscripts claiming proofs of the abc conjecture and the extended Riemann hypothesis; an MIT mathematician's independent checks of the Lean proof files passed, but he notes they confirm only the formal statements, and the papers still await expert review",
-    "source": "Implicator.ai",
+    "headline": "The UK competition regulator ordered Meta to keep rival AI agents working on WhatsApp while it investigates whether Meta favours its own assistant; the order came the day Meta began cutting rival assistants off in most countries, and Meta says there is no reason for the regulator to intervene",
+    "source": "The Next Web",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7904,6 +7982,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "OpenAI posted 12 AI-written manuscripts claiming proofs of the abc conjecture and the extended Riemann hypothesis; an MIT mathematician's independent checks of the Lean proof files passed, but he notes they confirm only the formal statements, and the papers still await expert review",
         "source": "Implicator.ai",
         "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/",
+    },
+    "2026-12-17": {
+        "headline": "The UK competition regulator ordered Meta to keep rival AI agents working on WhatsApp while it investigates whether Meta favours its own assistant; the order came the day Meta began cutting rival assistants off in most countries, and Meta says there is no reason for the regulator to intervene",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
     },
 }
 

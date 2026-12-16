@@ -271,6 +271,7 @@ def build_briefing():
 "2026-12-14": {"quote": "📄 <b>The AI debate is loud about the things people disagree on. It is quiet about what they already agree on.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537454419647369216/"},
 "2026-12-15": {"quote": "📄 <b>Most of the AI conversation can not just be about code development.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538153919038976000/"},
 "2026-12-16": {"quote": "📄 <b>Every product I have shipped started as a question. Not as a product.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538504367566446592/"},
+"2026-12-17": {"quote": "📄 <b>Today two AI agents from two different AI companies worked on one project of mine.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538924239966494722/"},
     }
 
     lines = []
@@ -439,6 +440,7 @@ def build_briefing():
         "2026-12-14": "Dr. Tali says the AI debate is loud about what people disagree on and quiet about what they already agree on. This week cryptographers and the two biggest AI labs agree on the goal, finding and fixing weak encryption, and argue only about who gets access. Chapter 7: which hard conversation are you saving for January, and what do you and the other person already agree on?",
         "2026-12-15": "An OECD survey found fear of losing your job to AI runs at twice the rate of actual AI job losses, and it is now highest among people who don't use AI. Dr. Tali sees the same in his programmes: the biggest surprises come from people who never wrote a line of code. Chapter 8: which AI fear did you carry this year, and what did trying it actually show you?",
         "2026-12-16": "Dr. Tali opened Block Labs: 14 experiments, 6 products, and every claim fact-checked against its source before it went live. OpenAI just posted claimed proofs of famous maths problems, and an outside check is already testing them. Chapter 9: which AI workflow will you scale next year, and what independent check will it pass first?",
+        "2026-12-17": "Dr. Tali just had Claude plan a task and Google's Antigravity build it, on two computers, with nothing explained twice: The Curator held the shared memory. Meanwhile the UK ordered Meta to keep rival AI agents working on WhatsApp. Chapter 10: where does your tribe still copy and paste between people, and what shared handoff would end it?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
