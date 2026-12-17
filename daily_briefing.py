@@ -272,6 +272,7 @@ def build_briefing():
 "2026-12-15": {"quote": "📄 <b>Most of the AI conversation can not just be about code development.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538153919038976000/"},
 "2026-12-16": {"quote": "📄 <b>Every product I have shipped started as a question. Not as a product.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538504367566446592/"},
 "2026-12-17": {"quote": "📄 <b>Today two AI agents from two different AI companies worked on one project of mine.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538924239966494722/"},
+"2026-12-18": {"quote": "📄 <b>Today two AI agents from two different AI companies worked on one project of mine.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538924239966494722/"},
     }
 
     lines = []
@@ -441,6 +442,7 @@ def build_briefing():
         "2026-12-15": "An OECD survey found fear of losing your job to AI runs at twice the rate of actual AI job losses, and it is now highest among people who don't use AI. Dr. Tali sees the same in his programmes: the biggest surprises come from people who never wrote a line of code. Chapter 8: which AI fear did you carry this year, and what did trying it actually show you?",
         "2026-12-16": "Dr. Tali opened Block Labs: 14 experiments, 6 products, and every claim fact-checked against its source before it went live. OpenAI just posted claimed proofs of famous maths problems, and an outside check is already testing them. Chapter 9: which AI workflow will you scale next year, and what independent check will it pass first?",
         "2026-12-17": "Dr. Tali just had Claude plan a task and Google's Antigravity build it, on two computers, with nothing explained twice: The Curator held the shared memory. Meanwhile the UK ordered Meta to keep rival AI agents working on WhatsApp. Chapter 10: where does your tribe still copy and paste between people, and what shared handoff would end it?",
+        "2026-12-18": "Dražen Kapusta downloaded his own LinkedIn data this week, before the export drops your connections' emails, companies and job titles on 20 December. OpenAI's data shows the AI gap between leading and typical firms grew to 8.1 times. Chapter 11: what do you now possess that is truly yours, in files you own and skills you use every week?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -1551,7 +1553,13 @@ def build_briefing():
         _esc = lambda s: _re.sub(r"&(?!amp;|lt;|gt;|quot;|#)", "&amp;", s)  # 7 Dec: 'Craft & Shokunin' left a bare & in Telegram HTML
         lines.append("<b>" + _esc(vanguard["title"]) + "</b>")
         lines.append("<i>" + _esc(vanguard["chapter"]) + "</i>")
+        if date_key >= "2026-12-17":
+            # 16 Dec: Nardus — every summary is based on Kapusta's book; name it and quote him
+            lines.append("\U0001f4d6 <i>From the book</i> <b>Vanguard Leadership: Leading in the NEO Era</b>")
         lines.append("")
+        if vanguard.get("quote") and date_key >= "2026-12-17":
+            lines.append("<blockquote>\u201c" + _esc(vanguard["quote"]) + "\u201d \u2014 Dra\u017een Kapusta</blockquote>")
+            lines.append("")
         lines.append(_esc(vanguard["summary"]))
         lines.append("")
         if date_key not in ("2026-05-28",):
@@ -1566,6 +1574,7 @@ def build_briefing():
                 kapusta_extra_entries = {
                     "2026-11-21": {"quote": "\U0001f4c4 <b>Chasing Jarvis starts on Friday 27 November in Zagreb–Buzin.</b>\nThree practical days, 27–29 November, to develop and test an AI-powered prototype, with Dr Tali Režun and Srđan Jovanović.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529091347404918784/"},
                     "2026-12-08": {"quote": "\U0001f4c4 <b>Lately I have spent more time building than writing, but some things are still worth sharing with our alumni.</b>\nWhy the NSA now advises an immediate move to post-quantum cryptography: AI found weaknesses in today's encryption faster than we did.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535153358031187968/"},
+                    "2026-12-18": {"quote": "\U0001f4c4 <b>Download your LinkedIn data.</b> From December 2026, your LinkedIn data download will no longer include your connections’ email addresses, current companies or job titles. Your LinkedIn data belongs to you.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537830227792748544/"},
                 }
                 if date_key in kapusta_extra_entries:
                     _ke = kapusta_extra_entries[date_key]

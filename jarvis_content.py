@@ -2169,41 +2169,45 @@ VANGUARD_SUMMARIES = {
     "2026-12-17": {
         "title": "Write the Handoff Before You Leave",
         "chapter": "Chapter 10: Tribe as Coordination",
+        "quote": "Flag problems immediately, not at deadline.",
         "summary": (
-            "Dr. Tali's two AI agents, from two different companies, worked on one project without either being told twice what the other had done. What connected them was a shared record: the goal, the tasks, the handoffs and what comes next. Tribes need the same. Before the year closes, write the note your team would need to continue your work in January: what is done, what is open, and who decides. Coordination is not more meetings; it is fewer things explained twice."
+            "In Chapter 10, Dražen Kapusta argues that tribes beat hierarchies because trust lets people coordinate without being told everything twice, and that trust starts with individual reliability: commit precisely, flag problems early, deliver or renegotiate. Before the year closes, put that into one note your team would need to continue your work in January: what is done, what is open, and who decides. Dr. Tali's two AI agents, from two different companies, coordinated the same way, through one shared record."
         ),
     },
     "2026-12-18": {
-        "title": 'Write Your Year in Five Sentences',
-        "chapter": 'Chapter 11: What You Now Possess',
+        "title": "Not Information. Possession.",
+        "chapter": "Chapter 11: What You Now Possess",
+        "quote": "Not information. Possession.",
         "summary": (
-            'Knowledge you cannot put into words is hard to use again. Write your year in five sentences: the most important thing you learned, the decision you are proudest of, the mistake that taught you most, the skill you now have that you lacked in January, and the one thing you will stop doing. Keep it where you will read it next December. What you can name, you can build on.'
+            "Dražen Kapusta opens Chapter 11 with a demand: take inventory, not of what you have read, but of what you can now do. He calls the chapter accounting, not summary: a clear statement of what you own. Write your year in five sentences: the most important thing you learned, the decision you are proudest of, the mistake that taught you most, the capability you now have that you lacked in January, and the one thing you will stop doing. Then mark which of the five you could use at work tomorrow. That is possession. He practised it this week: he downloaded his own LinkedIn data before the export loses your connections' details."
         ),
     },
     "2026-12-19": {
-        "title": 'Where Did You Play the Sheep This Year?',
-        "chapter": 'Chapter 12: The Three Patterns (Wolf/Sheepdog/Sheep)',
+        "title": "Where Did You Play the Sheep This Year?",
+        "chapter": "Chapter 12: The Three Patterns",
         "summary": (
-            'The sheep pattern is the hardest to see in yourself because it feels like patience or politeness. Look back at the year and find the moment you stayed quiet when something needed saying, or went along with a decision you doubted because objecting felt costly. Name it honestly. Then decide what the sheepdog version of you would do if the same moment came again in January.'
+            "The sheep pattern is the hardest to see in yourself because it feels like patience or politeness. Look back at the year and find the moment you stayed quiet when something needed saying, or went along with a decision you doubted because objecting felt costly. Name it honestly. Then decide what the sheepdog version of you would do if the same moment came again in January."
         ),
     },
     "2026-12-20": {
-        "title": 'One Line for Next Year',
-        "chapter": 'Chapter 13: The Sheepdog Manifesto',
+        "title": "One Line for Next Year",
+        "chapter": "Final Chapter: The Sheepdog Manifesto",
         "summary": (
-            'Close the year by writing one sentence you will hold yourself to next year, about your clients, your tribe or the AI you build with. Make it specific enough to be checked: a promise that can be kept or broken. Share it with one person who will see you work in January. A manifesto is not a document you write once; it is a line you keep redrawing, and then keep.'
+            "Close the year by writing one sentence you will hold yourself to next year, about your clients, your tribe or the AI you build with. Make it specific enough to be checked: a promise that can be kept or broken. Share it with one person who will see you work in January. A manifesto is not a document you write once; it is a line you keep redrawing, and then keep."
         ),
     },
     "2026-12-21": {
-        "title": 'The Last Week Is Still a Work Week',
-        "chapter": 'Chapter 1: Business as Craft & Shokunin',
+        "title": "The Last Week Is Still a Work Week",
+        "chapter": "Chapter 1: The Art of Business",
+        "quote": "Virtue is practiced, not theorized.",
         "summary": (
-            'The last full week before the holidays is where standards quietly slip: rushed handovers, half-finished documents, emails sent without a second read. Shokunin is the decision that the final week of the year gets the same care as the first. Pick the one piece of work you will finish properly before you leave, and leave it in a state you would be proud to come back to in January.'
+            "The last full week before the holidays is where standards quietly slip: rushed handovers, half-finished documents, emails sent without a second read. Shokunin is the decision that the final week of the year gets the same care as the first. Pick the one piece of work you will finish properly before you leave, and leave it in a state you would be proud to come back to in January."
         ),
     },
     "2026-12-22": {
         "title": "Close the Deal You Would Be Proud to Explain",
-        "chapter": "Chapter 2: Prince or Trader",
+        "chapter": "Chapter 2: Prince or Trader: The Choice That Determines Everything",
+        "quote": "Virtue is competitive architecture.",
         "summary": (
             "The trader closes whatever can be closed before the year ends; the prince closes only what he would be proud to explain in March. In the last days before the holidays, look at the one agreement you are rushing to sign. Would you describe its terms to the other side's manager without discomfort? If not, slow it down. A deal won by year-end pressure is often lost by February."
         ),
@@ -2211,27 +2215,31 @@ VANGUARD_SUMMARIES = {
     "2026-12-23": {
         "title": "Settle Your Small Debts Before the Year Turns",
         "chapter": "Chapter 3: The Perfect Merchant for the NEO Era",
+        "quote": "Your reputation is not what you claim. It’s what people reliably observe you doing.",
         "summary": (
             "Cotrugli's merchant closed his accounts before a new season, and the small ones mattered as much as the large. List the small debts you still carry: a promised introduction, an unanswered message, a favour you have not returned, a document you said you would send. Clear as many as you can today. A reputation is built less by big gestures than by the small promises that were kept."
         ),
     },
     "2026-12-24": {
         "title": "Which Axiom Did You Live By When No One Was Watching?",
-        "chapter": "Chapter 4: NEO Cotruglian Philosophy (5 Axioms)",
+        "chapter": "Chapter 4: NEO Cotruglian Philosophy: The Operating System",
+        "quote": "Culture is what happens when nobody’s watching.",
         "summary": (
             "Axioms are easy to state in a workshop and hard to keep on a quiet afternoon. Before the holiday, pick the one principle you say you lead by and find one moment this year when you kept it although nobody would have noticed if you had not. Then find one moment you let it slide. Both belong in the record. The gap between them is next year's work."
         ),
     },
     "2026-12-25": {
         "title": "Rest Is Part of the Campaign",
-        "chapter": "Chapter 5: The NEO Era Battlefield",
+        "chapter": "Chapter 5: The NEO Era: Understanding the Battlefield",
+        "quote": "Think in decades, not transactions.",
         "summary": (
             "No army fights every day, and no leader thinks clearly without rest. Today, step away from the battlefield on purpose: no inbox, no dashboard, no agent running in the background that you feel you must check. The best strategic thinking often arrives when you stop forcing it. Rest is not time lost to the campaign; it is how you come back able to see the whole field."
         ),
     },
     "2026-12-26": {
         "title": "Read the Year Like an After-Action Review",
-        "chapter": "Chapter 6: Business as Warfare",
+        "chapter": "Chapter 6: Business as Warfare: The Military Doctrine for NEO Era",
+        "quote": "Too much data, not enough understanding.",
         "summary": (
             "Armies learn through the after-action review: what was supposed to happen, what actually happened, why there was a difference, and what we will do next time. Take one campaign from your year, a client, a launch, a project, and answer those four questions in writing, without blame. The point is not to judge the year but to make sure January starts with what it taught you."
         ),
@@ -2239,6 +2247,7 @@ VANGUARD_SUMMARIES = {
     "2026-12-27": {
         "title": "The Decision Only You Can Make",
         "chapter": "Chapter 7: The NEO Leadership Challenge",
+        "quote": "Vision without direction is confusion.",
         "summary": (
             "Every team carries a few decisions that keep circling because they belong to the leader and the leader has not made them. Use the quiet between the holidays to name the one decision on your desk that others are waiting for. Write down the options, what you know and what you would need to know. Then set the date you will decide in January, and tell the people who are waiting."
         ),
@@ -2246,6 +2255,7 @@ VANGUARD_SUMMARIES = {
     "2026-12-28": {
         "title": "The Risk You Did Not Take",
         "chapter": "Chapter 8: Fear as Data",
+        "quote": "What is fear actually communicating?",
         "summary": (
             "Looking back at the year, most people count the risks that went wrong. Count the one you did not take instead: the conversation you avoided, the idea you never tested, the role you did not apply for. Was the fear behind it accurate, or just loud? Fear is data, but only if you check it later. Decide whether that risk is worth taking in the first quarter of next year."
         ),
@@ -2253,6 +2263,7 @@ VANGUARD_SUMMARIES = {
     "2026-12-29": {
         "title": "Plan Next Year's First Agent on One Page",
         "chapter": "Chapter 9: AI as Force Multiplier",
+        "quote": "Ethics is the pattern you’re amplifying.",
         "summary": (
             "AI multiplies whatever it is pointed at, so choose the target before the year starts. Write one page for the first task you will hand to an agent in January: the goal, the inputs, the rules you apply without thinking, two examples of good output, and how you will check the result. A clear page now saves weeks of correction later. The model is replaceable; the page is yours."
         ),
@@ -2260,15 +2271,17 @@ VANGUARD_SUMMARIES = {
     "2026-12-30": {
         "title": "Who Made Your Year Easier?",
         "chapter": "Chapter 10: Tribe as Coordination",
+        "quote": "Trust is specific form of reputational capital.",
         "summary": (
             "Coordination runs on trust, and trust is built in small, specific acts. Before the year ends, send three short messages to people in your tribe or team, each naming one concrete thing they did that made your year easier. Not a group message, not a generic thank-you. Specific recognition is one of the cheapest ways to strengthen a network, and it is remembered far longer than it takes to write."
         ),
     },
     "2026-12-31": {
-        "title": "Write Your Year in Five Sentences",
+        "title": "Slow in Quarters, Large in Years",
         "chapter": "Chapter 11: What You Now Possess",
+        "quote": "It is slow in quarters and large in years.",
         "summary": (
-            "Knowledge you cannot put into words is hard to use again. On the last day of the year, write five sentences: the most important thing you learned, the decision you are proudest of, the mistake that taught you most, the skill you now have that you lacked in January, and the one thing you will stop doing. Keep it where you will read it next December. What you can name, you can build on."
+            "Dražen Kapusta ends his accounting in Chapter 11 with a line about patience: the compound interest on reputation, capability and changed patterns is slow in quarters and large in years. On the last day of the year, set your baseline. Write down where you stand today on the three things you most want to grow, and put a reminder in your calendar for next December. Progress you never measured is progress you cannot prove."
         ),
     },
 }
@@ -4947,6 +4960,14 @@ TALI_STEPS = {
         "question": "Dr. Tali's agents from two different companies worked on one project because they shared one record of the goal, the tasks and the handoffs. Before the holidays, what would someone in your team need to read to continue your work in January without asking you anything? Write the three headings of that handoff.",
         "model_answer": "A good handoff answers three questions. What is done: the deliverables finished and where they live, with links rather than descriptions. What is open: each unfinished task, its next step and the deadline that matters. Who decides: for each open item, who can approve a change while you are away. Keep it in one plain file in a shared folder, not in your inbox or a chat thread, because the next person, human or agent, will look in one place. Dr. Tali's agents work because they read the shared file when they start and write to it before they stop; a team can use the same habit. The WhatsApp case shows the cost of the opposite: when one platform controls the connection, it can cut others off. Keep your handoffs in files you control. The Vanguard move: write your handoff note today, share it with one colleague, and ask them what is missing.",
     },
+    "2026-12-18": {
+        "step": "Possession — What You Now Possess",
+        "title": "Not Information. Possession.",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538924239966494722/",
+        "focus": "Dražen Kapusta's Chapter 11 asks for accounting, not summary: what do you now own and can use immediately? He practised it this week by downloading his own LinkedIn data before LinkedIn drops connections' emails, companies and job titles from the export on 20 December. Dr. Tali keeps his agents' shared memory in plain files in a folder he owns. Today's AI News adds the stakes: OpenAI's data shows the AI gap between leading and typical firms grew from 4.9 to 8.1 times this year.",
+        "question": "Kapusta's Chapter 11: 'Not information. Possession.' List three things you now possess that you did not have in January: one capability, one asset in files you own, and one relationship. For each, how would you prove it is yours rather than borrowed?",
+        "model_answer": "Start with the capability, because it is the easiest to overstate. 'I understand AI agents' is information; 'I brief an agent with a context file every Monday and check its report before it goes out' is possession, because you can show the file and the reports. The asset is anything that would survive a platform changing its rules: your contact list exported, your notes in a folder you control, your prompts and context files saved outside any one tool. Kapusta's LinkedIn download is the example: the connections are only his if he holds a copy. The relationship is the hardest to prove and the most valuable: someone who would take your call in January because of how you worked with them this year. If you cannot name the person, it was a contact, not a relationship. The OpenAI gap shows why this matters: the firms pulling ahead are the ones whose people use AI every day, not the ones who have read about it. The Vanguard move: write your three items today, make any borrowed one yours before the holidays, and download your LinkedIn data before 20 December.",
+    },
 
 
 
@@ -7564,8 +7585,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "The UK competition regulator ordered Meta to keep rival AI agents working on WhatsApp while it investigates whether Meta favours its own assistant; the order came the day Meta began cutting rival assistants off in most countries, and Meta says there is no reason for the regulator to intervene",
-    "source": "The Next Web",
+    "headline": "OpenAI's own enterprise data shows typical firms more than doubled their AI use in 2026, but its top 10% of customers now use 8.1 times as much AI per worker, up from 4.9 times in May; the figures measure use of OpenAI's tools, not the value it produced",
+    "source": "MLQ.ai",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -7987,6 +8008,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "The UK competition regulator ordered Meta to keep rival AI agents working on WhatsApp while it investigates whether Meta favours its own assistant; the order came the day Meta began cutting rival assistants off in most countries, and Meta says there is no reason for the regulator to intervene",
         "source": "The Next Web",
         "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+    },
+    "2026-12-18": {
+        "headline": "OpenAI's own enterprise data shows typical firms more than doubled their AI use in 2026, but its top 10% of customers now use 8.1 times as much AI per worker, up from 4.9 times in May; the figures measure use of OpenAI's tools, not the value it produced",
+        "source": "MLQ.ai",
+        "url": "https://mlq.ai/news/openai-agentic-tools-hit-76-of-enterprise-output-as-gap-widens-to-81x/",
     },
 }
 
