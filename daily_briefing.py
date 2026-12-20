@@ -273,6 +273,7 @@ def build_briefing():
 "2026-12-16": {"quote": "📄 <b>Every product I have shipped started as a question. Not as a product.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538504367566446592/"},
 "2026-12-17": {"quote": "📄 <b>Today two AI agents from two different AI companies worked on one project of mine.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538924239966494722/"},
 "2026-12-18": {"quote": "📄 <b>Today two AI agents from two different AI companies worked on one project of mine.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538924239966494722/"},
+"2026-12-21": {"quote": "📄 <b>If you build with coding agents, you already know the real bottleneck: context.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540020986486784000/"},
     }
 
     lines = []
@@ -443,6 +444,7 @@ def build_briefing():
         "2026-12-16": "Dr. Tali opened Block Labs: 14 experiments, 6 products, and every claim fact-checked against its source before it went live. OpenAI just posted claimed proofs of famous maths problems, and an outside check is already testing them. Chapter 9: which AI workflow will you scale next year, and what independent check will it pass first?",
         "2026-12-17": "Dr. Tali just had Claude plan a task and Google's Antigravity build it, on two computers, with nothing explained twice: The Curator held the shared memory. Meanwhile the UK ordered Meta to keep rival AI agents working on WhatsApp. Chapter 10: where does your tribe still copy and paste between people, and what shared handoff would end it?",
         "2026-12-18": "Dražen Kapusta downloaded his own LinkedIn data this week, before the export drops your connections' emails, companies and job titles on 20 December. OpenAI's data shows the AI gap between leading and typical firms grew to 8.1 times. Chapter 11: what do you now possess that is truly yours, in files you own and skills you use every week?",
+        "2026-12-21": "Dr. Tali says the real bottleneck with coding agents is context, so he keeps it in plain files any agent can read. Perplexity just launched a coding agent that switches AI models mid-task and keeps the context. Chapter 1: Kapusta's Shokunin keeps the ceremony even when tired. Which standard will you keep in this last week before the holidays?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":

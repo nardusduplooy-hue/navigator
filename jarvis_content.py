@@ -2199,9 +2199,9 @@ VANGUARD_SUMMARIES = {
     "2026-12-21": {
         "title": "The Last Week Is Still a Work Week",
         "chapter": "Chapter 1: The Art of Business",
-        "quote": "Virtue is practiced, not theorized.",
+        "quote": "The ceremony is how you maintain excellence at scale over time.",
         "summary": (
-            "The last full week before the holidays is where standards quietly slip: rushed handovers, half-finished documents, emails sent without a second read. Shokunin is the decision that the final week of the year gets the same care as the first. Pick the one piece of work you will finish properly before you leave, and leave it in a state you would be proud to come back to in January."
+            "Dražen Kapusta opens his book with Shokunin, the Japanese craftsman's discipline of maintaining standards even when tired, even when shortcuts are available, because the ceremony is not overhead. The last full week before the holidays is where that ceremony quietly slips: rushed handovers, half-finished documents, emails sent without a second read. Pick the one piece of work you will finish properly before you leave, and leave it in a state you would be proud to come back to in January."
         ),
     },
     "2026-12-22": {
@@ -4968,6 +4968,14 @@ TALI_STEPS = {
         "question": "Kapusta's Chapter 11: 'Not information. Possession.' List three things you now possess that you did not have in January: one capability, one asset in files you own, and one relationship. For each, how would you prove it is yours rather than borrowed?",
         "model_answer": "Start with the capability, because it is the easiest to overstate. 'I understand AI agents' is information; 'I brief an agent with a context file every Monday and check its report before it goes out' is possession, because you can show the file and the reports. The asset is anything that would survive a platform changing its rules: your contact list exported, your notes in a folder you control, your prompts and context files saved outside any one tool. Kapusta's LinkedIn download is the example: the connections are only his if he holds a copy. The relationship is the hardest to prove and the most valuable: someone who would take your call in January because of how you worked with them this year. If you cannot name the person, it was a contact, not a relationship. The OpenAI gap shows why this matters: the firms pulling ahead are the ones whose people use AI every day, not the ones who have read about it. The Vanguard move: write your three items today, make any borrowed one yours before the holidays, and download your LinkedIn data before 20 December.",
     },
+    "2026-12-21": {
+        "step": "Shokunin — The Art of Business",
+        "title": "Keep the Ceremony in the Last Week",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540020986486784000/",
+        "focus": "Dražen Kapusta opens his book with Shokunin, the craftsman's discipline of keeping standards even when shortcuts are available, because the ceremony is not overhead. Dr. Tali's new post shows the same craft in AI work: the real bottleneck with coding agents is context, so he keeps his knowledge, the current state of each build and his foundation documents in plain files any agent can read, and switches tools without losing anything. Today's AI News: Perplexity launched a coding agent that switches AI models mid-task while keeping the context.",
+        "question": "Kapusta's Shokunin keeps the ceremony even when tired, because the ceremony is how excellence is maintained over time. Name one ceremony in your work, a check, a handover, a second read, that slips in the last week before the holidays. What will you do this week to keep it?",
+        "model_answer": "The ceremonies that slip are the small, invisible ones: rereading an email before it goes to a client, checking the numbers in a report against the source, writing down where a piece of work stands before you leave it. Nobody notices them on the day you skip them; everyone notices in January, when the client queries an invoice or a colleague cannot find the latest version. Pick the one that matters most in your role and make it non-negotiable for five days. Dr. Tali's version is technical but the same idea: he saves the state of every build to a file, so no agent resumes from stale instructions. Your version might be a three-line handover note on every open task. Kapusta's point is that the ceremony is not overhead; it is how a standard survives tiredness. The Vanguard move: name your ceremony today, put it in your calendar for each day this week, and leave nothing for January that you would be embarrassed to reopen.",
+    },
 
 
 
@@ -7585,8 +7593,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "OpenAI's own enterprise data shows typical firms more than doubled their AI use in 2026, but its top 10% of customers now use 8.1 times as much AI per worker, up from 4.9 times in May; the figures measure use of OpenAI's tools, not the value it produced",
-    "source": "MLQ.ai",
+    "headline": "Perplexity launched Perplexity for Engineering, a coding agent that can switch between AI models from different companies mid-task and keep the context already built; it says 80% of its own pull requests were made with the tool, and its command-line version narrowly tops one independent coding index",
+    "source": "The Next Web",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8013,6 +8021,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "OpenAI's own enterprise data shows typical firms more than doubled their AI use in 2026, but its top 10% of customers now use 8.1 times as much AI per worker, up from 4.9 times in May; the figures measure use of OpenAI's tools, not the value it produced",
         "source": "MLQ.ai",
         "url": "https://mlq.ai/news/openai-agentic-tools-hit-76-of-enterprise-output-as-gap-widens-to-81x/",
+    },
+    "2026-12-21": {
+        "headline": "Perplexity launched Perplexity for Engineering, a coding agent that can switch between AI models from different companies mid-task and keep the context already built; it says 80% of its own pull requests were made with the tool, and its command-line version narrowly tops one independent coding index",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex",
     },
 }
 
