@@ -5,3 +5,7 @@
 logs/
 __pycache__/
 __pycache__/
+subscribers.json
+nohup.out
+.claude/
+Claude outputs/
