@@ -1,6 +1,7 @@
 # daily_briefing.py
 import requests
 import json
+import os
 import sys
 from datetime import datetime, timezone, timedelta
 from jarvis_content import (
@@ -1642,6 +1643,52 @@ def split_parts(full):
         return [single]
     return [p.strip() for p in full.split("⚡⚡SPLIT⚡⚡") if p.strip()]
 
+# ─────────────────────────────────────────────
+# eX ARCHIVE — 21 Dec 2026: Dražen Kapusta asked for every issued briefing as a dated
+# Markdown file in this repo (briefings/YYYY-MM-DD.md, LinkedIn link on the first line),
+# so eX can publish it under Nardus's name. Same text as the Telegram send.
+# ─────────────────────────────────────────────
+ARCHIVE_LINK = "https://www.linkedin.com/in/nardus-du-plooy-9aa803371/"
+ARCHIVE_DIR = "briefings"
+ARCHIVE_BYLINE = "Cotrugli Navigator Daily Briefing, by Nardus du Plooy"
+
+def _telegram_html_to_md(text):
+    import re as _re, html as _html
+    text = text.replace("\u26a1\u26a1SPLIT\u26a1\u26a1\n", "").replace("\u26a1\u26a1SPLIT\u26a1\u26a1", "")
+    def _bq(m):
+        inner = m.group(1).strip("\n")
+        return "\n".join("> " + ln if ln.strip() else ">" for ln in inner.split("\n"))
+    text = _re.sub(r"<blockquote>(.*?)</blockquote>", _bq, text, flags=_re.S)
+    text = _re.sub(r"<a href=['\"]([^'\"]+)['\"]>(.*?)</a>", lambda m: "[" + m.group(2) + "](" + m.group(1) + ")", text, flags=_re.S)
+    text = _re.sub(r"<b>(.*?)</b>", r"**\1**", text, flags=_re.S)
+    text = _re.sub(r"<i>(.*?)</i>", r"*\1*", text, flags=_re.S)
+    text = _re.sub(r"<[^>]+>", "", text)
+    text = _html.unescape(text)
+    text = _re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip() + "\n"
+
+def _archive_redact(md):
+    """The archive is public: leave out Zoom meeting IDs/passcodes and personal email addresses."""
+    import re as _re
+    md = "\n".join(ln for ln in md.split("\n") if not _re.search(r"passcode|meeting id", ln, _re.I))
+    return _re.sub(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}", "(email on the Cotrugli portal)", md)
+
+def write_archive():
+    """Write briefings/<date>.md for the current date (honours --date). Overwrites: an edit updates the issue."""
+    os.makedirs(ARCHIVE_DIR, exist_ok=True)
+    body = _telegram_html_to_md(build_briefing())
+    answer = build_model_answer()
+    md = ARCHIVE_LINK + "\n" + ARCHIVE_BYLINE + "\n\n" + body
+    if answer:
+        md += "\n---\n\n" + _telegram_html_to_md(answer)
+    md = _archive_redact(md)
+    path = os.path.join(ARCHIVE_DIR, today_str() + ".md")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(md)
+    print("Archived " + path)
+    return path
+
+
 def build_model_answer():
     date_key = today_str()
     tali = TALI_STEPS.get(date_key)
@@ -1673,6 +1720,10 @@ def send_briefing():
         return
     if not wait_for_network():
         return
+    try:
+        write_archive()  # 21 Dec: eX archive
+    except Exception as e:
+        print("Archive failed: " + str(e))
     full = build_briefing()
     parts = split_parts(full)
     answer = build_model_answer()
@@ -1770,6 +1821,8 @@ if __name__ == "__main__":
             for i, part in enumerate(parts):
                 ok = send_message(chat_id, part)
                 print(f"Briefing part {i+1} -> {chat_id}: {'OK' if ok else 'FAILED'}")
+    elif "--archive" in sys.argv:
+        write_archive()
     elif "--answer-only" in sys.argv:
         answer = build_model_answer()
         if answer:
