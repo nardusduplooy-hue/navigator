@@ -2205,11 +2205,11 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-22": {
-        "title": "Close the Deal You Would Be Proud to Explain",
+        "title": "Prince or Trader: The Deal You Close Before the Holidays",
         "chapter": "Chapter 2: Prince or Trader: The Choice That Determines Everything",
-        "quote": "Virtue is competitive architecture.",
+        "quote": "What kind of power am I seeking, and how will I pursue it?",
         "summary": (
-            "The trader closes whatever can be closed before the year ends; the prince closes only what he would be proud to explain in March. In the last days before the holidays, look at the one agreement you are rushing to sign. Would you describe its terms to the other side's manager without discomfort? If not, slow it down. A deal won by year-end pressure is often lost by February."
+            "Dražen Kapusta opens Chapter 2 with the choice that determines everything: what kind of power am I seeking, and how will I pursue it? Machiavelli's prince answers with fear and the ends justifying the means; Cotrugli's trader answers with trust, because reputation is the ultimate asset. In the last days before the holidays, look at the one agreement you are rushing to sign. Would you describe its terms to the other side's manager without discomfort? If not, slow it down. A deal won by year-end pressure is a prince's deal; the trader's deal is the one that brings the client back in February."
         ),
     },
     "2026-12-23": {
@@ -4976,6 +4976,14 @@ TALI_STEPS = {
         "question": "Kapusta's Shokunin keeps the ceremony even when tired, because the ceremony is how excellence is maintained over time. Name one ceremony in your work, a check, a handover, a second read, that slips in the last week before the holidays. What will you do this week to keep it?",
         "model_answer": "The ceremonies that slip are the small, invisible ones: rereading an email before it goes to a client, checking the numbers in a report against the source, writing down where a piece of work stands before you leave it. Nobody notices them on the day you skip them; everyone notices in January, when the client queries an invoice or a colleague cannot find the latest version. Pick the one that matters most in your role and make it non-negotiable for five days. Dr. Tali's version is technical but the same idea: he saves the state of every build to a file, so no agent resumes from stale instructions. Your version might be a three-line handover note on every open task. Kapusta's point is that the ceremony is not overhead; it is how a standard survives tiredness. The Vanguard move: name your ceremony today, put it in your calendar for each day this week, and leave nothing for January that you would be embarrassed to reopen.",
     },
+    "2026-12-22": {
+        "step": "Prince or Trader — The Choice That Determines Everything",
+        "title": "Build Trust, Don't Borrow It",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540707403957186560/",
+        "focus": "Dražen Kapusta's Chapter 2 sets Machiavelli's prince, who rules through fear and the ends justifying the means, against Cotrugli's trader, who builds power through trust. Dr. Tali's year-end post adds a habit for 2027: read the primary sources, separate what was measured from what was estimated, and notice who pays a price for their opinion. Kapusta's own new post is about passing knowledge on through time. Today's AI News asks where knowledge comes from: Epoch AI found some AI models write strikingly like a rival's, a possible sign of learning from its outputs, and says clearly that this is not proof.",
+        "question": "Kapusta's Chapter 2 asks: what kind of power am I seeking, and how will I pursue it? Think of one deal or agreement you want to close before the holidays. Would Cotrugli's trader be proud of its terms in February? What would you change so the other side wants to come back?",
+        "model_answer": "The prince's deal is the one closed by pressure: a discount that expires tonight, a clause the other side did not notice, a promise you know will be hard to keep. It looks like a win in December and costs you the relationship by February. The trader's deal is one you could explain line by line to the other side's manager. Test yours with three questions: does the other side understand exactly what they are paying for; would you accept the same terms in their seat; and will delivering it make them more likely to buy again? Any 'no' is the thing to fix before you sign. Dr. Tali's habit helps here too: separate what you have measured about the client's need from what you are estimating, and say which is which. Kapusta calls virtue competitive architecture because trust compounds; shortcuts do not. The Vanguard move: take your one pending agreement, run the three questions today, and fix one term before you sign.",
+    },
 
 
 
@@ -7593,8 +7601,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Perplexity launched Perplexity for Engineering, a coding agent that can switch between AI models from different companies mid-task and keep the context already built; it says 80% of its own pull requests were made with the tool, and its command-line version narrowly tops one independent coding index",
-    "source": "The Next Web",
+    "headline": "Epoch AI compared the writing of 131 AI models and found Moonshot's Kimi K3 and Z.ai's GLM-5.3 write more like Anthropic's Claude Fable 5 than like any other model, a possible sign they learned from its outputs; Epoch says its method cannot prove that, and most models resembled their own lab's earlier ones",
+    "source": "Epoch AI",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8026,6 +8034,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Perplexity launched Perplexity for Engineering, a coding agent that can switch between AI models from different companies mid-task and keep the context already built; it says 80% of its own pull requests were made with the tool, and its command-line version narrowly tops one independent coding index",
         "source": "The Next Web",
         "url": "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex",
+    },
+    "2026-12-22": {
+        "headline": "Epoch AI compared the writing of 131 AI models and found Moonshot's Kimi K3 and Z.ai's GLM-5.3 write more like Anthropic's Claude Fable 5 than like any other model, a possible sign they learned from its outputs; Epoch says its method cannot prove that, and most models resembled their own lab's earlier ones",
+        "source": "Epoch AI",
+        "url": "https://epoch.ai/publications/evidence-of-distillation",
     },
 }
 

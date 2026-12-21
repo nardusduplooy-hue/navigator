@@ -275,6 +275,7 @@ def build_briefing():
 "2026-12-17": {"quote": "📄 <b>Today two AI agents from two different AI companies worked on one project of mine.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538924239966494722/"},
 "2026-12-18": {"quote": "📄 <b>Today two AI agents from two different AI companies worked on one project of mine.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538924239966494722/"},
 "2026-12-21": {"quote": "📄 <b>If you build with coding agents, you already know the real bottleneck: context.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540020986486784000/"},
+"2026-12-22": {"quote": "📄 <b>Looking back at 2026: this was the year the AI debate moved from theory to evidence.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540707403957186560/"},
     }
 
     lines = []
@@ -446,6 +447,7 @@ def build_briefing():
         "2026-12-17": "Dr. Tali just had Claude plan a task and Google's Antigravity build it, on two computers, with nothing explained twice: The Curator held the shared memory. Meanwhile the UK ordered Meta to keep rival AI agents working on WhatsApp. Chapter 10: where does your tribe still copy and paste between people, and what shared handoff would end it?",
         "2026-12-18": "Dražen Kapusta downloaded his own LinkedIn data this week, before the export drops your connections' emails, companies and job titles on 20 December. OpenAI's data shows the AI gap between leading and typical firms grew to 8.1 times. Chapter 11: what do you now possess that is truly yours, in files you own and skills you use every week?",
         "2026-12-21": "Dr. Tali says the real bottleneck with coding agents is context, so he keeps it in plain files any agent can read. Perplexity just launched a coding agent that switches AI models mid-task and keeps the context. Chapter 1: Kapusta's Shokunin keeps the ceremony even when tired. Which standard will you keep in this last week before the holidays?",
+        "2026-12-22": "Dr. Tali says 2026 was the year the AI debate moved from theory to evidence; his habit for 2027 is to separate what was measured from what was estimated. Epoch AI just showed how: similar writing hints that some AI models learned from a rival, but is not proof. Chapter 2: in the deal you close before the holidays, are you building trust or borrowing it?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -1578,6 +1580,7 @@ def build_briefing():
                     "2026-11-21": {"quote": "\U0001f4c4 <b>Chasing Jarvis starts on Friday 27 November in Zagreb–Buzin.</b>\nThree practical days, 27–29 November, to develop and test an AI-powered prototype, with Dr Tali Režun and Srđan Jovanović.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529091347404918784/"},
                     "2026-12-08": {"quote": "\U0001f4c4 <b>Lately I have spent more time building than writing, but some things are still worth sharing with our alumni.</b>\nWhy the NSA now advises an immediate move to post-quantum cryptography: AI found weaknesses in today's encryption faster than we did.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535153358031187968/"},
                     "2026-12-18": {"quote": "\U0001f4c4 <b>Download your LinkedIn data.</b> From December 2026, your LinkedIn data download will no longer include your connections’ email addresses, current companies or job titles. Your LinkedIn data belongs to you.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7537830227792748544/"},
+                    "2026-12-22": {"quote": "\U0001f4c4 <b>Meet eX Uno — The Philosopher Watch.</b> Collectors collect things. Connoisseurs collect knowledge. Perhaps the most precious complication of all is the ability to pass wisdom through time.", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540682725586989072/"},
                 }
                 if date_key in kapusta_extra_entries:
                     _ke = kapusta_extra_entries[date_key]
