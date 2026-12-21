@@ -9,3 +9,6 @@ subscribers.json
 nohup.out
 .claude/
 Claude outputs/
+navigator_data.json
+portal_data.json
+HANDOFF.md
