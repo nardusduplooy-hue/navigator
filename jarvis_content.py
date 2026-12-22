@@ -2217,7 +2217,7 @@ VANGUARD_SUMMARIES = {
         "chapter": "Chapter 3: The Perfect Merchant for the NEO Era",
         "quote": "Your reputation is not what you claim. It’s what people reliably observe you doing.",
         "summary": (
-            "Cotrugli's merchant closed his accounts before a new season, and the small ones mattered as much as the large. List the small debts you still carry: a promised introduction, an unanswered message, a favour you have not returned, a document you said you would send. Clear as many as you can today. A reputation is built less by big gestures than by the small promises that were kept."
+            "In Chapter 3, Dražen Kapusta describes the Perfect Merchant for the NEO Era, a person whose word is a bond, and puts it plainly: your reputation is not what you claim, it is what people reliably observe you doing. Cotrugli's merchant closed his accounts before a new season, and the small ones mattered as much as the large. List the small debts you still carry: a promised introduction, an unanswered message, a favour not returned, a document you said you would send. Clear as many as you can today. Reputation is built less by big gestures than by small promises kept."
         ),
     },
     "2026-12-24": {
@@ -4984,6 +4984,14 @@ TALI_STEPS = {
         "question": "Kapusta's Chapter 2 asks: what kind of power am I seeking, and how will I pursue it? Think of one deal or agreement you want to close before the holidays. Would Cotrugli's trader be proud of its terms in February? What would you change so the other side wants to come back?",
         "model_answer": "The prince's deal is the one closed by pressure: a discount that expires tonight, a clause the other side did not notice, a promise you know will be hard to keep. It looks like a win in December and costs you the relationship by February. The trader's deal is one you could explain line by line to the other side's manager. Test yours with three questions: does the other side understand exactly what they are paying for; would you accept the same terms in their seat; and will delivering it make them more likely to buy again? Any 'no' is the thing to fix before you sign. Dr. Tali's habit helps here too: separate what you have measured about the client's need from what you are estimating, and say which is which. Kapusta calls virtue competitive architecture because trust compounds; shortcuts do not. The Vanguard move: take your one pending agreement, run the three questions today, and fix one term before you sign.",
     },
+    "2026-12-23": {
+        "step": "The Perfect Merchant — Chapter 3",
+        "title": "Numbers, Not Adjectives",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541084675084021760/",
+        "focus": "Dražen Kapusta's Chapter 3 describes the Perfect Merchant for the NEO Era: a person whose word is a bond, because your reputation is not what you claim but what people reliably observe you doing. Dr. Tali's new post lives that standard: he published the numbers behind The Curator's new Ask (23 correct, 8 partial, 0 wrong on his test set) and said plainly what he will not claim. Today's AI News shows the opposite instinct: Stanford researchers found 1,538 contracts with clauses that can stop outsiders testing a product or publishing the results.",
+        "question": "Kapusta: 'Your reputation is not what you claim. It's what people reliably observe you doing.' Name one claim you make about your work, to a client, your manager or your tribe. What would someone observe if they checked it, and which small promise will you settle before the year turns?",
+        "model_answer": "Most professional claims are adjectives: reliable, fast, client-focused, data-driven. Each one can be turned into something observable. 'Reliable' becomes 'every monthly report went out by the fifth this year, except twice, and both times I warned the client first'. If you cannot write the observable version, the claim is borrowed reputation. Dr. Tali shows the habit: he published his test results, including the eight partial answers, and listed what he would not claim. That honesty is what makes the good numbers believable. The Stanford study shows the opposite instinct: stopping others from checking. Then settle your small debts: the introduction you promised, the message you never answered, the document you said you would send. Kapusta's merchant closed his accounts before a new season; small kept promises are what people observe. The Vanguard move: rewrite one adjective about yourself as an observable fact today, and clear three small debts before Thursday.",
+    },
 
 
 
@@ -7601,8 +7609,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Epoch AI compared the writing of 131 AI models and found Moonshot's Kimi K3 and Z.ai's GLM-5.3 write more like Anthropic's Claude Fable 5 than like any other model, a possible sign they learned from its outputs; Epoch says its method cannot prove that, and most models resembled their own lab's earlier ones",
-    "source": "Epoch AI",
+    "headline": "Stanford researchers read 30,003 terms of service and found 1,538 with 'benchmark gag clauses' that can restrict independent testing of software and AI, or publishing the results; in a sample of contracts, the share with such clauses rose about 70% from 2019 to 2026",
+    "source": "Let's Data Science",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8039,6 +8047,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Epoch AI compared the writing of 131 AI models and found Moonshot's Kimi K3 and Z.ai's GLM-5.3 write more like Anthropic's Claude Fable 5 than like any other model, a possible sign they learned from its outputs; Epoch says its method cannot prove that, and most models resembled their own lab's earlier ones",
         "source": "Epoch AI",
         "url": "https://epoch.ai/publications/evidence-of-distillation",
+    },
+    "2026-12-23": {
+        "headline": "Stanford researchers read 30,003 terms of service and found 1,538 with 'benchmark gag clauses' that can restrict independent testing of software and AI, or publishing the results; in a sample of contracts, the share with such clauses rose about 70% from 2019 to 2026",
+        "source": "Let's Data Science",
+        "url": "https://letsdatascience.com/news/stanford-study-finds-benchmark-gag-clauses-rising-in-tech-te-1acc7ee9",
     },
 }
 
