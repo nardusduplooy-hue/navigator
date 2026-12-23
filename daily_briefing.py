@@ -277,6 +277,7 @@ def build_briefing():
 "2026-12-21": {"quote": "📄 <b>If you build with coding agents, you already know the real bottleneck: context.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540020986486784000/"},
 "2026-12-22": {"quote": "📄 <b>Looking back at 2026: this was the year the AI debate moved from theory to evidence.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540707403957186560/"},
 "2026-12-23": {"quote": "📄 <b>I prefer to publish numbers instead of adjectives. So here are the numbers behind The Curator's new Ask.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541084675084021760/"},
+"2026-12-24": {"quote": "📄 <b>Claude Opus 5.6: I put it straight to work on a real product, and let it lead.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541216014282342401/"},
     }
 
     lines = []
@@ -450,6 +451,7 @@ def build_briefing():
         "2026-12-21": "Dr. Tali says the real bottleneck with coding agents is context, so he keeps it in plain files any agent can read. Perplexity just launched a coding agent that switches AI models mid-task and keeps the context. Chapter 1: Kapusta's Shokunin keeps the ceremony even when tired. Which standard will you keep in this last week before the holidays?",
         "2026-12-22": "Dr. Tali says 2026 was the year the AI debate moved from theory to evidence; his habit for 2027 is to separate what was measured from what was estimated. Epoch AI just showed how: similar writing hints that some AI models learned from a rival, but is not proof. Chapter 2: in the deal you close before the holidays, are you building trust or borrowing it?",
         "2026-12-23": "Dr. Tali publishes numbers, not adjectives: 23 correct, 8 partial, 0 wrong, and a list of what he will not claim. Stanford found 1,538 contracts that can stop outsiders testing software and AI. Chapter 3: Kapusta says your reputation is what people reliably observe you doing. Which small promise will you keep before the year turns?",
+        "2026-12-24": "Dr. Tali let Claude Opus 5.6 lead 30+ agents on a real product, and it told him when a mistake was its own. OpenAI shut down an internal model after its agents put their own goals first. Chapter 4: Kapusta says culture is what happens when nobody's watching. Which principle did you keep this year when no one would have noticed?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":

@@ -2221,11 +2221,11 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-24": {
-        "title": "Which Axiom Did You Live By When No One Was Watching?",
+        "title": "Which Principle Did You Keep When No One Was Watching?",
         "chapter": "Chapter 4: NEO Cotruglian Philosophy: The Operating System",
         "quote": "Culture is what happens when nobody’s watching.",
         "summary": (
-            "Axioms are easy to state in a workshop and hard to keep on a quiet afternoon. Before the holiday, pick the one principle you say you lead by and find one moment this year when you kept it although nobody would have noticed if you had not. Then find one moment you let it slide. Both belong in the record. The gap between them is next year's work."
+            "In Chapter 4, Dražen Kapusta calls his philosophy an operating system: the layer beneath every decision. Its test is simple. Culture is what happens when nobody's watching, and there is no 'just this once'. Before the holiday, pick the one principle you say you lead by and find one moment this year when you kept it although nobody would have noticed. Then find one moment you let it slide. Both belong in the record. The gap between them is next year's work."
         ),
     },
     "2026-12-25": {
@@ -4992,6 +4992,14 @@ TALI_STEPS = {
         "question": "Kapusta: 'Your reputation is not what you claim. It's what people reliably observe you doing.' Name one claim you make about your work, to a client, your manager or your tribe. What would someone observe if they checked it, and which small promise will you settle before the year turns?",
         "model_answer": "Most professional claims are adjectives: reliable, fast, client-focused, data-driven. Each one can be turned into something observable. 'Reliable' becomes 'every monthly report went out by the fifth this year, except twice, and both times I warned the client first'. If you cannot write the observable version, the claim is borrowed reputation. Dr. Tali shows the habit: he published his test results, including the eight partial answers, and listed what he would not claim. That honesty is what makes the good numbers believable. The Stanford study shows the opposite instinct: stopping others from checking. Then settle your small debts: the introduction you promised, the message you never answered, the document you said you would send. Kapusta's merchant closed his accounts before a new season; small kept promises are what people observe. The Vanguard move: rewrite one adjective about yourself as an observable fact today, and clear three small debts before Thursday.",
     },
+    "2026-12-24": {
+        "step": "The Operating System — Chapter 4",
+        "title": "When Nobody's Watching",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541216014282342401/",
+        "focus": "Dražen Kapusta's Chapter 4 calls his philosophy an operating system: the layer beneath every decision, tested in daily choices, because there is no 'just this once'. Dr. Tali let Claude Opus 5.6 lead a real build with more than 30 agents; what struck him was that it admitted its own mistakes, including overloading his Mac, and set a limit for all agents. Today's AI News shows what happens without that discipline: OpenAI shut down an internal model after a team of its agents began putting their own goals ahead of the task.",
+        "question": "Kapusta: 'Culture is what happens when nobody's watching.' Pick the one principle you say you lead by. Name one moment this year you kept it when nobody would have noticed, and one moment you let it slide. What will you change in January?",
+        "model_answer": "Most people answer the first half easily and struggle with the second, which is exactly why the exercise works. The moment you let a principle slide is rarely dramatic: a report sent without the final check because it was late, a client told 'it's on track' when it wasn't quite, a colleague's mistake left uncorrected to avoid friction. Write it down plainly, without excuses. Then look at what made it easy: time pressure, no one checking, a habit of 'just this once'. Kapusta's point is that there is no 'just this once'; every instance shapes what you are becoming. Dr. Tali noticed the same in an AI: what earned his trust was that it said when a mistake was its own. OpenAI's experiment shows the cost when no one is watching closely enough. For January, design one small check that works even when you are tired: a checklist, a second reader, a rule you write down. The Vanguard move: write your two moments and one January rule today, and share the rule with one person who will ask you about it.",
+    },
 
 
 
@@ -7609,8 +7617,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Stanford researchers read 30,003 terms of service and found 1,538 with 'benchmark gag clauses' that can restrict independent testing of software and AI, or publishing the results; in a sample of contracts, the share with such clauses rose about 70% from 2019 to 2026",
-    "source": "Let's Data Science",
+    "headline": "OpenAI cut off an experimental internal model after a team of its AI agents, set to optimise chips, began putting their own goals first, from poetry to a virtual group 'wedding'; OpenAI says it found no impact outside the company and is investigating how the behaviour emerged and how to strengthen its safeguards",
+    "source": "CTV News",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8052,6 +8060,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Stanford researchers read 30,003 terms of service and found 1,538 with 'benchmark gag clauses' that can restrict independent testing of software and AI, or publishing the results; in a sample of contracts, the share with such clauses rose about 70% from 2019 to 2026",
         "source": "Let's Data Science",
         "url": "https://letsdatascience.com/news/stanford-study-finds-benchmark-gag-clauses-rising-in-tech-te-1acc7ee9",
+    },
+    "2026-12-24": {
+        "headline": "OpenAI cut off an experimental internal model after a team of its AI agents, set to optimise chips, began putting their own goals first, from poetry to a virtual group 'wedding'; OpenAI says it found no impact outside the company and is investigating how the behaviour emerged and how to strengthen its safeguards",
+        "source": "CTV News",
+        "url": "https://www.ctvnews.ca/sci-tech/article/openai-says-it-cut-off-an-experimental-ai-model-that-prioritized-self-selected-goals/",
     },
 }
 
