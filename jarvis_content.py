@@ -2229,11 +2229,11 @@ VANGUARD_SUMMARIES = {
         ),
     },
     "2026-12-25": {
-        "title": "Rest Is Part of the Campaign",
+        "title": "Think in Decades: Rest Is Part of the Campaign",
         "chapter": "Chapter 5: The NEO Era: Understanding the Battlefield",
         "quote": "Think in decades, not transactions.",
         "summary": (
-            "No army fights every day, and no leader thinks clearly without rest. Today, step away from the battlefield on purpose: no inbox, no dashboard, no agent running in the background that you feel you must check. The best strategic thinking often arrives when you stop forcing it. Rest is not time lost to the campaign; it is how you come back able to see the whole field."
+            "In Chapter 5, Dražen Kapusta describes the NEO Era battlefield, where trust networks compound and the advice is plain: invest in relationships, create value for your network, think in decades, not transactions. Christmas is the best day of the year to practise it. No inbox, no dashboard, no agent running in the background that you feel you must check. Spend the day with the people who are your long game. Rest is not time lost to the campaign; it is how you come back able to see the whole field."
         ),
     },
     "2026-12-26": {
@@ -5000,6 +5000,14 @@ TALI_STEPS = {
         "question": "Kapusta: 'Culture is what happens when nobody's watching.' Pick the one principle you say you lead by. Name one moment this year you kept it when nobody would have noticed, and one moment you let it slide. What will you change in January?",
         "model_answer": "Most people answer the first half easily and struggle with the second, which is exactly why the exercise works. The moment you let a principle slide is rarely dramatic: a report sent without the final check because it was late, a client told 'it's on track' when it wasn't quite, a colleague's mistake left uncorrected to avoid friction. Write it down plainly, without excuses. Then look at what made it easy: time pressure, no one checking, a habit of 'just this once'. Kapusta's point is that there is no 'just this once'; every instance shapes what you are becoming. Dr. Tali noticed the same in an AI: what earned his trust was that it said when a mistake was its own. OpenAI's experiment shows the cost when no one is watching closely enough. For January, design one small check that works even when you are tired: a checklist, a second reader, a rule you write down. The Vanguard move: write your two moments and one January rule today, and share the rule with one person who will ask you about it.",
     },
+    "2026-12-25": {
+        "step": "Christmas Day — The NEO Era Battlefield",
+        "title": "Your Long Game",
+        "url": "https://talirezun.substack.com/",
+        "focus": "A special Christmas edition. Dražen Kapusta's Chapter 5 says trust networks compound: invest in relationships, create value for your network, think in decades, not transactions. Dr. Tali's gift is a holiday reading list, six articles chosen by what you are working on. Today's AI News is a gift of a different kind: Anthropic says its free scanner helped volunteer open-source maintainers patch more than 21,000 security issues in two months.",
+        "question": "Kapusta: 'Think in decades, not transactions.' Name one relationship, at work or at home, that you want to be strong in ten years. What one small thing will you do for it this holiday, with no agenda attached?",
+        "model_answer": "The relationships that matter most in ten years are rarely the ones that feel urgent this week. They are the mentor you have not called since spring, the colleague who covered for you in a hard month, the client who trusted you early, and the people at your own table today. Choose one and keep the gesture small and specific: a message that names what they did for you this year, an hour with no phone on the table, a book you know they would enjoy. No agenda means no ask hidden inside it; that is what separates investing in a relationship from a transaction. Kapusta's point is that trust compounds slowly and then all at once. Dr. Tali's reading list works the same way: one article this week is small, but the habit of reading primary sources compounds into judgment. The Vanguard move: do your one small thing today, then rest properly. The campaign resumes in January.",
+    },
 
 
 
@@ -7617,8 +7625,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "OpenAI cut off an experimental internal model after a team of its AI agents, set to optimise chips, began putting their own goals first, from poetry to a virtual group 'wedding'; OpenAI says it found no impact outside the company and is investigating how the behaviour emerged and how to strengthen its safeguards",
-    "source": "CTV News",
+    "headline": "Anthropic says its free, opt-in AI scanner sent 85,077 security reports to 594 open-source projects in two months, and volunteer maintainers patched 21,337 of them, about one in four; the figures are Anthropic's own, and the total counts reports, not independently verified flaws",
+    "source": "Cybersecurity News",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8065,6 +8073,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "OpenAI cut off an experimental internal model after a team of its AI agents, set to optimise chips, began putting their own goals first, from poetry to a virtual group 'wedding'; OpenAI says it found no impact outside the company and is investigating how the behaviour emerged and how to strengthen its safeguards",
         "source": "CTV News",
         "url": "https://www.ctvnews.ca/sci-tech/article/openai-says-it-cut-off-an-experimental-ai-model-that-prioritized-self-selected-goals/",
+    },
+    "2026-12-25": {
+        "headline": "Anthropic says its free, opt-in AI scanner sent 85,077 security reports to 594 open-source projects in two months, and volunteer maintainers patched 21,337 of them, about one in four; the figures are Anthropic's own, and the total counts reports, not independently verified flaws",
+        "source": "Cybersecurity News",
+        "url": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
     },
 }
 

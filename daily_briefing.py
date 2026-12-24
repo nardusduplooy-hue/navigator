@@ -278,13 +278,19 @@ def build_briefing():
 "2026-12-22": {"quote": "📄 <b>Looking back at 2026: this was the year the AI debate moved from theory to evidence.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540707403957186560/"},
 "2026-12-23": {"quote": "📄 <b>I prefer to publish numbers instead of adjectives. So here are the numbers behind The Curator's new Ask.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541084675084021760/"},
 "2026-12-24": {"quote": "📄 <b>Claude Opus 5.6: I put it straight to work on a real product, and let it lead.</b>", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541216014282342401/"},
+"2026-12-25": {"quote": "🎄 <b>Dr. Tali's holiday reading list</b>\nNot homework, just a trade: one episode less, one article more. Pick by what you're working on:\n🧭 Someone at dinner asks if AI is dangerous → <a href='https://talirezun.substack.com/p/between-progress-and-precaution'>Between Progress and Precaution</a>\n🌊 You want the opening lecture again, in full → <a href='https://talirezun.substack.com/p/read-write-own-think'>Read, Write, Own, Think</a>\n📣 You built something and nobody knows yet → <a href='https://talirezun.substack.com/p/the-founder-is-the-front-page'>The Founder Is the Front Page</a>\n✨ You want to see where an answer came from → <a href='https://talirezun.substack.com/p/constellation-an-answer-you-can-see'>Constellation</a>\n📮 You keep copying between two AI tools → <a href='https://talirezun.substack.com/p/stop-playing-postman-why-i-built'>Stop Playing Postman</a>\n🏭 You work with more than one agent → <a href='https://talirezun.substack.com/p/first-steps-towards-the-software'>First Steps Towards the Software Factory</a>", "url": "https://talirezun.substack.com/", "source": "Substack"},
     }
 
     lines = []
 
     # HEADER
-    lines.append("🧭 <b>NAVIGATOR DAILY BRIEFING</b>")
-    lines.append(today_label())
+    if date_key == "2026-12-25":
+        # 24 Dec: Nardus - special edition, "Christmas Day Briefing"
+        lines.append("🎄 <b>NAVIGATOR CHRISTMAS DAY BRIEFING</b>")
+        lines.append(today_label() + " · <i>Special edition</i>")
+    else:
+        lines.append("🧭 <b>NAVIGATOR DAILY BRIEFING</b>")
+        lines.append(today_label())
     lines.append("")
 
     # VANGUARD TEAMS
@@ -452,6 +458,7 @@ def build_briefing():
         "2026-12-22": "Dr. Tali says 2026 was the year the AI debate moved from theory to evidence; his habit for 2027 is to separate what was measured from what was estimated. Epoch AI just showed how: similar writing hints that some AI models learned from a rival, but is not proof. Chapter 2: in the deal you close before the holidays, are you building trust or borrowing it?",
         "2026-12-23": "Dr. Tali publishes numbers, not adjectives: 23 correct, 8 partial, 0 wrong, and a list of what he will not claim. Stanford found 1,538 contracts that can stop outsiders testing software and AI. Chapter 3: Kapusta says your reputation is what people reliably observe you doing. Which small promise will you keep before the year turns?",
         "2026-12-24": "Dr. Tali let Claude Opus 5.6 lead 30+ agents on a real product, and it told him when a mistake was its own. OpenAI shut down an internal model after its agents put their own goals first. Chapter 4: Kapusta says culture is what happens when nobody's watching. Which principle did you keep this year when no one would have noticed?",
+        "2026-12-25": "Merry Christmas, Vanguard. Dr. Tali sends a holiday reading list: one episode less, one article more. Kapusta's Chapter 5 says think in decades, not transactions. Put the laptop away today and spend time with the people who are your long game. Which one article will you read this holiday, and which relationship will you invest in before January?",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -1628,7 +1635,7 @@ def build_briefing():
     if date_key < "2026-08-03":
         lines.append("📲 Vanguard — want this briefing every morning at 08:00 CAT? Message /addme to @CotNavigatorBot on Telegram and you're in.")
         lines.append("")
-    lines.append("⚡ Navigator out.")
+    lines.append("🎄 Merry Christmas, Vanguard. Navigator out." if date_key == "2026-12-25" else "⚡ Navigator out.")
 
     return "\n".join(lines)
 
@@ -1706,7 +1713,7 @@ def build_model_answer():
     lines.append("")
     lines.append(tali["model_answer"])
     lines.append("")
-    lines.append("⚡ Navigator out.")
+    lines.append("🎄 Merry Christmas, Vanguard. Navigator out." if date_key == "2026-12-25" else "⚡ Navigator out.")
     return "\n".join(lines)
 
 def send_test():
