@@ -2263,9 +2263,9 @@ VANGUARD_SUMMARIES = {
     "2026-12-29": {
         "title": "Plan Next Year's First Agent on One Page",
         "chapter": "Chapter 9: AI as Force Multiplier",
-        "quote": "Ethics is the pattern you’re amplifying.",
+        "quote": "AI is pattern amplifier, not pattern creator.",
         "summary": (
-            "AI multiplies whatever it is pointed at, so choose the target before the year starts. Write one page for the first task you will hand to an agent in January: the goal, the inputs, the rules you apply without thinking, two examples of good output, and how you will check the result. A clear page now saves weeks of correction later. The model is replaceable; the page is yours."
+            "In Chapter 9, Dražen Kapusta calls AI a pattern amplifier, not a pattern creator. Good logic becomes better, faster and broader; bad logic becomes worse, faster and broader. That is why he says ethics is not optional with AI. Before you hand your first task of next year to an agent, write one page: the goal, the inputs, the rules you apply without thinking, two examples of good output, and how you will check the result. You are not only delegating a task; you are choosing the pattern that gets multiplied."
         ),
     },
     "2026-12-30": {
@@ -5016,6 +5016,14 @@ TALI_STEPS = {
         "question": "Kapusta: fear says 'something you value might be lost.' Name one risk you did not take in 2026. What exactly were you afraid of losing, how likely was it really, and what would have reduced it? Is it worth taking in the first quarter of 2027?",
         "model_answer": "Start by naming the thing you valued, because the fear only makes sense next to it: your reputation with a client, your standing in the team, money, time, or the comfort of the familiar. Then put a rough probability on the loss, honestly, not the worst case your mind replays at night. Most untaken risks shrink when written down: the conversation that might have gone badly, but probably would have gone fine; the idea that might have failed, but could have been tested in a week. Then list one mitigation: a smaller first step, a trusted reviewer, a fallback. BBVA did exactly this with AI agents: it did not ban them, it named the real risk and wrote one rule. Kapusta's point is that fear becomes useful only when it turns into a decision. The Vanguard move: write down your untaken risk, the loss, the probability and one mitigation today, and put the first small step in your January calendar.",
     },
+    "2026-12-29": {
+        "step": "AI as Force Multiplier — Chapter 9",
+        "title": "Which Pattern Will AI Multiply?",
+        "url": "https://talirezun.substack.com/",
+        "focus": "Dražen Kapusta's Chapter 9 calls AI a pattern amplifier, not a pattern creator: good logic gets better, faster and broader, and bad logic gets worse, faster and broader. Today's AI News shows the dark side: hackers using AI breached more than 50 Chinese payment firms over Christmas. The same tools multiply whatever pattern they are given. Dr. Tali's holiday reading list is still open for the quiet week.",
+        "question": "Kapusta: AI is a pattern amplifier, not a pattern creator. Pick the first task you will hand to an AI agent in January. Write its one-page brief: goal, inputs, unwritten rules, two examples of good output, and how you will check the result. Which pattern of yours will that agent multiply?",
+        "model_answer": "Pick a task you repeat every month, such as a client report, a billing check or a follow-up email, because repetition is where multiplication pays. The goal is one sentence: what a finished result looks like and who uses it. The inputs are the files and systems the agent reads. The unwritten rules are the hard part: the checks you do without thinking, the client you always treat carefully, the number you never send without a second look. Write those down, because an agent cannot amplify a rule it was never given. Add two real examples of good output, and say how you will check the result before it leaves your hands. Then ask Kapusta's question: if this runs ten times faster, what am I multiplying? If the answer is care, accuracy and trust, you are building. If it is shortcuts, you are scaling them. The Vanguard move: finish the one page this week, so the agent starts in January with your best pattern, not your fastest one.",
+    },
 
 
 
@@ -7633,8 +7641,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Spanish bank BBVA is changing its contracts so customers may not give their bank passwords to outside AI agents; from 24 February, anyone who does is responsible for the transactions that follow. BBVA says it is not banning AI tools, and HSBC, JPMorgan and Wells Fargo have set similar rules",
-    "source": "The Next Web",
+    "headline": "Hackers using AI breached settlement accounts at more than 50 Chinese payment firms over Christmas, and one company lost millions of yuan, Caixin reports. Software vendors told customers to add second approvals, payee whitelists and transfer limits",
+    "source": "Reuters",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8091,6 +8099,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Spanish bank BBVA is changing its contracts so customers may not give their bank passwords to outside AI agents; from 24 February, anyone who does is responsible for the transactions that follow. BBVA says it is not banning AI tools, and HSBC, JPMorgan and Wells Fargo have set similar rules",
         "source": "The Next Web",
         "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+    },
+    "2026-12-29": {
+        "headline": "Hackers using AI breached settlement accounts at more than 50 Chinese payment firms over Christmas, and one company lost millions of yuan, Caixin reports. Software vendors told customers to add second approvals, payee whitelists and transfer limits",
+        "source": "Reuters",
+        "url": "https://www.bangkokpost.com/world/3379066/aipowered-hack-hits-dozens-of-chinese-payment-firms",
     },
 }
 
