@@ -2257,7 +2257,7 @@ VANGUARD_SUMMARIES = {
         "chapter": "Chapter 8: Fear as Data",
         "quote": "What is fear actually communicating?",
         "summary": (
-            "Looking back at the year, most people count the risks that went wrong. Count the one you did not take instead: the conversation you avoided, the idea you never tested, the role you did not apply for. Was the fear behind it accurate, or just loud? Fear is data, but only if you check it later. Decide whether that risk is worth taking in the first quarter of next year."
+            "In Chapter 8, Dražen Kapusta strips fear down to its message: something you value might be lost. Vanguard leaders neither freeze nor panic; they ask what the threat is, how likely it is, what would reduce it, and what the decision is. Use the quiet week to look back at the risk you did not take this year: the conversation you avoided, the idea you never tested, the role you did not apply for. Was the fear accurate, or just loud? Decide whether that risk is worth taking in the first quarter of next year."
         ),
     },
     "2026-12-29": {
@@ -5008,6 +5008,14 @@ TALI_STEPS = {
         "question": "Kapusta: 'Think in decades, not transactions.' Name one relationship, at work or at home, that you want to be strong in ten years. What one small thing will you do for it this holiday, with no agenda attached?",
         "model_answer": "The relationships that matter most in ten years are rarely the ones that feel urgent this week. They are the mentor you have not called since spring, the colleague who covered for you in a hard month, the client who trusted you early, and the people at your own table today. Choose one and keep the gesture small and specific: a message that names what they did for you this year, an hour with no phone on the table, a book you know they would enjoy. No agenda means no ask hidden inside it; that is what separates investing in a relationship from a transaction. Kapusta's point is that trust compounds slowly and then all at once. Dr. Tali's reading list works the same way: one article this week is small, but the habit of reading primary sources compounds into judgment. The Vanguard move: do your one small thing today, then rest properly. The campaign resumes in January.",
     },
+    "2026-12-28": {
+        "step": "Fear as Data — Chapter 8",
+        "title": "Was the Fear Accurate, or Just Loud?",
+        "url": "https://talirezun.substack.com/",
+        "focus": "Dražen Kapusta's Chapter 8 strips fear down to its message: something you value might be lost. Vanguard leaders neither freeze nor panic; they ask what the threat is, how likely it is, what would reduce it, and what the decision is. Today's AI News is a clean example: BBVA turned a real fear about AI agents into one precise rule, keep your bank password to yourself, without banning AI tools. Dr. Tali's holiday reading list is still open for the quiet week.",
+        "question": "Kapusta: fear says 'something you value might be lost.' Name one risk you did not take in 2026. What exactly were you afraid of losing, how likely was it really, and what would have reduced it? Is it worth taking in the first quarter of 2027?",
+        "model_answer": "Start by naming the thing you valued, because the fear only makes sense next to it: your reputation with a client, your standing in the team, money, time, or the comfort of the familiar. Then put a rough probability on the loss, honestly, not the worst case your mind replays at night. Most untaken risks shrink when written down: the conversation that might have gone badly, but probably would have gone fine; the idea that might have failed, but could have been tested in a week. Then list one mitigation: a smaller first step, a trusted reviewer, a fallback. BBVA did exactly this with AI agents: it did not ban them, it named the real risk and wrote one rule. Kapusta's point is that fear becomes useful only when it turns into a decision. The Vanguard move: write down your untaken risk, the loss, the probability and one mitigation today, and put the first small step in your January calendar.",
+    },
 
 
 
@@ -7625,8 +7633,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Anthropic says its free, opt-in AI scanner sent 85,077 security reports to 594 open-source projects in two months, and volunteer maintainers patched 21,337 of them, about one in four; the figures are Anthropic's own, and the total counts reports, not independently verified flaws",
-    "source": "Cybersecurity News",
+    "headline": "Spanish bank BBVA is changing its contracts so customers may not give their bank passwords to outside AI agents; from 24 February, anyone who does is responsible for the transactions that follow. BBVA says it is not banning AI tools, and HSBC, JPMorgan and Wells Fargo have set similar rules",
+    "source": "The Next Web",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8078,6 +8086,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Anthropic says its free, opt-in AI scanner sent 85,077 security reports to 594 open-source projects in two months, and volunteer maintainers patched 21,337 of them, about one in four; the figures are Anthropic's own, and the total counts reports, not independently verified flaws",
         "source": "Cybersecurity News",
         "url": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
+    },
+    "2026-12-28": {
+        "headline": "Spanish bank BBVA is changing its contracts so customers may not give their bank passwords to outside AI agents; from 24 February, anyone who does is responsible for the transactions that follow. BBVA says it is not banning AI tools, and HSBC, JPMorgan and Wells Fargo have set similar rules",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
     },
 }
 
