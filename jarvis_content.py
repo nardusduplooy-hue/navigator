@@ -2273,7 +2273,7 @@ VANGUARD_SUMMARIES = {
         "chapter": "Chapter 10: Tribe as Coordination",
         "quote": "Trust is specific form of reputational capital.",
         "summary": (
-            "Coordination runs on trust, and trust is built in small, specific acts. Before the year ends, send three short messages to people in your tribe or team, each naming one concrete thing they did that made your year easier. Not a group message, not a generic thank-you. Specific recognition is one of the cheapest ways to strengthen a network, and it is remembered far longer than it takes to write."
+            "In Chapter 10, Dražen Kapusta argues that you cannot scale through individual capability or control through hierarchy at NEO tempo. The answer is the tribe: people who coordinate through shared understanding and mutual trust. Trust, he writes, is a specific form of reputational capital, and it compounds. It is built in small, specific acts. Before the year ends, send three short messages to people in your tribe or team, each naming one concrete thing they did that made your year easier. Not a group message, not a generic thank-you."
         ),
     },
     "2026-12-31": {
@@ -5016,6 +5016,14 @@ TALI_STEPS = {
         "question": "Kapusta: fear says 'something you value might be lost.' Name one risk you did not take in 2026. What exactly were you afraid of losing, how likely was it really, and what would have reduced it? Is it worth taking in the first quarter of 2027?",
         "model_answer": "Start by naming the thing you valued, because the fear only makes sense next to it: your reputation with a client, your standing in the team, money, time, or the comfort of the familiar. Then put a rough probability on the loss, honestly, not the worst case your mind replays at night. Most untaken risks shrink when written down: the conversation that might have gone badly, but probably would have gone fine; the idea that might have failed, but could have been tested in a week. Then list one mitigation: a smaller first step, a trusted reviewer, a fallback. BBVA did exactly this with AI agents: it did not ban them, it named the real risk and wrote one rule. Kapusta's point is that fear becomes useful only when it turns into a decision. The Vanguard move: write down your untaken risk, the loss, the probability and one mitigation today, and put the first small step in your January calendar.",
     },
+    "2026-12-30": {
+        "step": "Tribe as Coordination — Chapter 10",
+        "title": "May the Only Bottleneck in 2027 Be the One on the Bottle",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543626145955762176/",
+        "focus": "Dražen Kapusta's Chapter 10 says the tribe coordinates through shared understanding and mutual trust, and that trust is a specific form of reputational capital that compounds. Today's AI News shows the other side: Anthropic apologised for a hidden device check in Claude Desktop, and is now rebuilding trust in public. Dr. Tali closes the year wishing that the only bottleneck in 2027 is the one on the bottle. His holiday reading list is still open.",
+        "question": "Kapusta: trust is a specific form of reputational capital. Name three people in your tribe or team who made your year easier. For each, what exactly did they do? Then answer: what is one thing you did in 2026 that added to your own trust capital, and one thing that cost you some?",
+        "model_answer": "Make each name specific. Not 'thanks for your support', but 'you covered my client call in October when I was stuck, and the client never noticed'. Specific recognition shows you saw the act, and that is what makes it count as trust capital rather than politeness. Send the three messages one to one, not to the group. For your own ledger, be honest in both columns. An addition might be a deadline you met when it was hard, or a mistake you owned before anyone found it. A cost might be a promise that slipped, or a message you never answered. Anthropic's week is a useful mirror: a company that is admired for safety still lost trust in days by not telling users what its software did, and it is now apologising, deleting the data and changing how it reviews releases. Kapusta's point is that trust compounds both ways. The Vanguard move: send the three messages before 31 December, and fix one trust cost in the first week of January.",
+    },
     "2026-12-29": {
         "step": "AI as Force Multiplier — Chapter 9",
         "title": "Which Pattern Will AI Multiply?",
@@ -7641,8 +7649,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Hackers using AI breached settlement accounts at more than 50 Chinese payment firms over Christmas, and one company lost millions of yuan, Caixin reports. Software vendors told customers to add second approvals, payee whitelists and transfer limits",
-    "source": "Reuters",
+    "headline": "Anthropic apologised after a researcher found a hidden device check, called Umber Finch, inside Claude Desktop. It says the test aimed to catch account resellers and did not read chats; it has switched it off, removed the code and is deleting the data",
+    "source": "The Decoder",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8099,6 +8107,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Spanish bank BBVA is changing its contracts so customers may not give their bank passwords to outside AI agents; from 24 February, anyone who does is responsible for the transactions that follow. BBVA says it is not banning AI tools, and HSBC, JPMorgan and Wells Fargo have set similar rules",
         "source": "The Next Web",
         "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+    },
+    "2026-12-30": {
+        "headline": "Anthropic apologised after a researcher found a hidden device check, called Umber Finch, inside Claude Desktop. It says the test aimed to catch account resellers and did not read chats; it has switched it off, removed the code and is deleting the data",
+        "source": "The Decoder",
+        "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
     },
     "2026-12-29": {
         "headline": "Hackers using AI breached settlement accounts at more than 50 Chinese payment firms over Christmas, and one company lost millions of yuan, Caixin reports. Software vendors told customers to add second approvals, payee whitelists and transfer limits",
