@@ -5016,6 +5016,14 @@ TALI_STEPS = {
         "question": "Kapusta: fear says 'something you value might be lost.' Name one risk you did not take in 2026. What exactly were you afraid of losing, how likely was it really, and what would have reduced it? Is it worth taking in the first quarter of 2027?",
         "model_answer": "Start by naming the thing you valued, because the fear only makes sense next to it: your reputation with a client, your standing in the team, money, time, or the comfort of the familiar. Then put a rough probability on the loss, honestly, not the worst case your mind replays at night. Most untaken risks shrink when written down: the conversation that might have gone badly, but probably would have gone fine; the idea that might have failed, but could have been tested in a week. Then list one mitigation: a smaller first step, a trusted reviewer, a fallback. BBVA did exactly this with AI agents: it did not ban them, it named the real risk and wrote one rule. Kapusta's point is that fear becomes useful only when it turns into a decision. The Vanguard move: write down your untaken risk, the loss, the probability and one mitigation today, and put the first small step in your January calendar.",
     },
+    "2026-12-31": {
+        "step": "What You Now Possess — Chapter 11",
+        "title": "I Used to Lose Most of What I Read",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543248338486464512/",
+        "focus": "Dražen Kapusta closes his accounting in Chapter 11 with patience: the compound interest on reputation, capability and changed patterns is slow in quarters and large in years. Dr. Tali's new post starts from a confession many of us share: he used to lose most of what he read. Today's AI News is Reuters looking back at a year in which AI grew smarter, more lucrative and harder to control. His holiday reading list is still open.",
+        "question": "Kapusta: compound interest is slow in quarters and large in years. Name the three things you most want to grow in 2027, such as a skill, a relationship or a result. For each, where do you stand today, in one sentence or one number, and how will you know next December that it moved?",
+        "model_answer": "Choose three, not ten, because a baseline you cannot remember is no baseline. Make each one concrete. A skill: 'I can build a working AI agent for one billing task; today I can only follow a guide.' A relationship: 'I speak to my three key clients once a quarter; I want monthly.' A result: a number you already track, written down today. Then write how you will check it next December: the same question, the same number, the same person to ask. Dr. Tali's confession that he used to lose most of what he read applies to goals too: what is not written down where you will see it again is quietly lost. Reuters' look back at 2026 shows how much changed in one year; most of it looked slow in any single quarter. Kapusta's point is that compounding is invisible up close. The Vanguard move: write the three baselines tonight, save them where you will find them, and set a calendar reminder for 31 December 2027.",
+    },
     "2026-12-30": {
         "step": "Tribe as Coordination — Chapter 10",
         "title": "May the Only Bottleneck in 2027 Be the One on the Bottle",
@@ -7649,8 +7657,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Anthropic apologised after a researcher found a hidden device check, called Umber Finch, inside Claude Desktop. It says the test aimed to catch account resellers and did not read chats; it has switched it off, removed the code and is deleting the data",
-    "source": "The Decoder",
+    "headline": "Reuters looks back at 2026: AI grew smarter, more lucrative and harder to control. Outages hit banks and email systems, and seven in ten Americans told pollsters that AI could trigger a disaster within a decade",
+    "source": "Reuters",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8107,6 +8115,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Spanish bank BBVA is changing its contracts so customers may not give their bank passwords to outside AI agents; from 24 February, anyone who does is responsible for the transactions that follow. BBVA says it is not banning AI tools, and HSBC, JPMorgan and Wells Fargo have set similar rules",
         "source": "The Next Web",
         "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+    },
+    "2026-12-31": {
+        "headline": "Reuters looks back at 2026: AI grew smarter, more lucrative and harder to control. Outages hit banks and email systems, and seven in ten Americans told pollsters that AI could trigger a disaster within a decade",
+        "source": "Reuters",
+        "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
     },
     "2026-12-30": {
         "headline": "Anthropic apologised after a researcher found a hidden device check, called Umber Finch, inside Claude Desktop. It says the test aimed to catch account resellers and did not read chats; it has switched it off, removed the code and is deleting the data",
