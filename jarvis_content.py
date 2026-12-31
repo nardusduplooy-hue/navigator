@@ -2284,6 +2284,14 @@ VANGUARD_SUMMARIES = {
             "Dražen Kapusta ends his accounting in Chapter 11 with a line about patience: the compound interest on reputation, capability and changed patterns is slow in quarters and large in years. On the last day of the year, set your baseline. Write down where you stand today on the three things you most want to grow, and put a reminder in your calendar for next December. Progress you never measured is progress you cannot prove."
         ),
     },
+    "2027-01-01": {
+        "title": "2027: Be the Pattern Worth Multiplying",
+        "chapter": "Chapter 12: The Three Patterns",
+        "quote": "These are the things AI cannot copy.",
+        "summary": (
+            "Dražen Kapusta opens Chapter 12 with a question every leader faces: why do some organisations compound advantage year after year, while rivals with better products, smarter people and more capital burn out? His answer is not tools, strategy or even talent. It is the patterns they reward. AI will equalise most capabilities; what remains are the behaviours that create trust, build reputation, exercise judgment and bring people together around shared intent. In 2027, be the leader whose pattern is worth multiplying."
+        ),
+    },
 }
 
 
@@ -5024,6 +5032,14 @@ TALI_STEPS = {
         "question": "Kapusta: compound interest is slow in quarters and large in years. Name the three things you most want to grow in 2027, such as a skill, a relationship or a result. For each, where do you stand today, in one sentence or one number, and how will you know next December that it moved?",
         "model_answer": "Choose three, not ten, because a baseline you cannot remember is no baseline. Make each one concrete. A skill: 'I can build a working AI agent for one billing task; today I can only follow a guide.' A relationship: 'I speak to my three key clients once a quarter; I want monthly.' A result: a number you already track, written down today. Then write how you will check it next December: the same question, the same number, the same person to ask. Dr. Tali's confession that he used to lose most of what he read applies to goals too: what is not written down where you will see it again is quietly lost. Reuters' look back at 2026 shows how much changed in one year; most of it looked slow in any single quarter. Kapusta's point is that compounding is invisible up close. The Vanguard move: write the three baselines tonight, save them where you will find them, and set a calendar reminder for 31 December 2027.",
     },
+    "2027-01-01": {
+        "step": "The Three Patterns — Chapter 12",
+        "title": "May the Only Bottleneck in 2027 Be the One on the Bottle",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543626145955762176/",
+        "focus": "Happy New Year. Dražen Kapusta opens Chapter 12 with his boldest claim: you do not have a people problem, you have a pattern problem. AI will equalise most capabilities, so the patterns that build trust, reputation, judgment and coordination become the real advantage. Today's AI News proves how far AI has come: Science named AI's transformation of mathematics its Breakthrough of the Year. Dr. Tali's wish for 2027: may the only bottleneck be the one on the bottle.",
+        "question": "Kapusta: AI will equalise most capabilities; what remains are trust, reputation, judgment and the ability to bring people together. Which of these four will you make your signature in 2027? Name one bold goal for the year, the first step you will take this week, and the person who will hold you to it.",
+        "model_answer": "Start with the signature, because a goal without a pattern behind it fades by February. If you choose trust, your goal might be to become the person clients call first when something breaks. If you choose judgment, it might be to make the hard call on one project that has drifted for months. If you choose coordination, it might be to lead one cross-team build from idea to launch. Make the goal bold enough to scare you a little: AI has just helped solve problems that stood for 167 years, so 'a bit better than last year' is too small. Then shrink the first step until you can do it this week: one call, one page, one meeting booked. Finally, name a person, not an app, who will ask you in March how it is going. Kapusta's point is that tools are now equal; patterns are not. The Vanguard move: write the goal, the first step and the name today, send the message to that person, and start before Monday.",
+    },
     "2026-12-30": {
         "step": "Tribe as Coordination — Chapter 10",
         "title": "May the Only Bottleneck in 2027 Be the One on the Bottle",
@@ -7657,8 +7673,8 @@ SUPPLEMENTARY_RESOURCE = {
 }
 
 AI_NEWS_TODAY = {
-    "headline": "Reuters looks back at 2026: AI grew smarter, more lucrative and harder to control. Outages hit banks and email systems, and seven in ten Americans told pollsters that AI could trigger a disaster within a decade",
-    "source": "Reuters",
+    "headline": "Science names AI's transformation of mathematics its 2026 Breakthrough of the Year. AI systems produced hundreds of papers and reportedly solved the 167-year-old Riemann hypothesis, though many AI proofs still await independent checking",
+    "source": "Science (AAAS)",
 }
 
 # AI_NEWS_OVERRIDE — per-date forced AI News, bypassing the live VentureBeat RSS
@@ -8120,6 +8136,11 @@ AI_NEWS_OVERRIDE = {
         "headline": "Reuters looks back at 2026: AI grew smarter, more lucrative and harder to control. Outages hit banks and email systems, and seven in ten Americans told pollsters that AI could trigger a disaster within a decade",
         "source": "Reuters",
         "url": "https://www.usnews.com/news/top-news/articles/2026-12-29/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers",
+    },
+    "2027-01-01": {
+        "headline": "Science names AI's transformation of mathematics its 2026 Breakthrough of the Year. AI systems produced hundreds of papers and reportedly solved the 167-year-old Riemann hypothesis, though many AI proofs still await independent checking",
+        "source": "Science (AAAS)",
+        "url": "https://www.eurekalert.org/news-releases/1155717",
     },
     "2026-12-30": {
         "headline": "Anthropic apologised after a researcher found a hidden device check, called Umber Finch, inside Claude Desktop. It says the test aimed to catch account resellers and did not read chats; it has switched it off, removed the code and is deleting the data",

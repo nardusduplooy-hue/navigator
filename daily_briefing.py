@@ -283,6 +283,7 @@ def build_briefing():
 "2026-12-29": {"quote": "🎄 <b>Dr. Tali's holiday reading list</b>\nNot homework, just a trade: one episode less, one article more. Pick by what you're working on:\n🧭 Someone at dinner asks if AI is dangerous → <a href='https://talirezun.substack.com/p/between-progress-and-precaution'>Between Progress and Precaution</a>\n🌊 You want the opening lecture again, in full → <a href='https://talirezun.substack.com/p/read-write-own-think'>Read, Write, Own, Think</a>\n📣 You built something and nobody knows yet → <a href='https://talirezun.substack.com/p/the-founder-is-the-front-page'>The Founder Is the Front Page</a>\n✨ You want to see where an answer came from → <a href='https://talirezun.substack.com/p/constellation-an-answer-you-can-see'>Constellation</a>\n📮 You keep copying between two AI tools → <a href='https://talirezun.substack.com/p/stop-playing-postman-why-i-built'>Stop Playing Postman</a>\n🏭 You work with more than one agent → <a href='https://talirezun.substack.com/p/first-steps-towards-the-software'>First Steps Towards the Software Factory</a>", "url": "https://talirezun.substack.com/", "source": "Substack"},
 "2026-12-31": {"quote": "📚 <b>I used to lose most of what I read.</b>\n<a href='https://www.linkedin.com/feed/update/urn:li:activity:7543248338486464512/'>→ Read Dr. Tali's post</a>\n\n🎄 <b>Dr. Tali's holiday reading list</b>\nNot homework, just a trade: one episode less, one article more. Pick by what you're working on:\n🧭 Someone at dinner asks if AI is dangerous → <a href='https://talirezun.substack.com/p/between-progress-and-precaution'>Between Progress and Precaution</a>\n🌊 You want the opening lecture again, in full → <a href='https://talirezun.substack.com/p/read-write-own-think'>Read, Write, Own, Think</a>\n📣 You built something and nobody knows yet → <a href='https://talirezun.substack.com/p/the-founder-is-the-front-page'>The Founder Is the Front Page</a>\n✨ You want to see where an answer came from → <a href='https://talirezun.substack.com/p/constellation-an-answer-you-can-see'>Constellation</a>\n📮 You keep copying between two AI tools → <a href='https://talirezun.substack.com/p/stop-playing-postman-why-i-built'>Stop Playing Postman</a>\n🏭 You work with more than one agent → <a href='https://talirezun.substack.com/p/first-steps-towards-the-software'>First Steps Towards the Software Factory</a>", "url": "https://talirezun.substack.com/", "source": "Substack"},
 "2026-12-30": {"quote": "🍾 <b>May the only bottleneck in 2027 be the one on the bottle.</b>\n<a href='https://www.linkedin.com/feed/update/urn:li:activity:7543626145955762176/'>→ Read Dr. Tali's post</a>\n\n🎄 <b>Dr. Tali's holiday reading list</b>\nNot homework, just a trade: one episode less, one article more. Pick by what you're working on:\n🧭 Someone at dinner asks if AI is dangerous → <a href='https://talirezun.substack.com/p/between-progress-and-precaution'>Between Progress and Precaution</a>\n🌊 You want the opening lecture again, in full → <a href='https://talirezun.substack.com/p/read-write-own-think'>Read, Write, Own, Think</a>\n📣 You built something and nobody knows yet → <a href='https://talirezun.substack.com/p/the-founder-is-the-front-page'>The Founder Is the Front Page</a>\n✨ You want to see where an answer came from → <a href='https://talirezun.substack.com/p/constellation-an-answer-you-can-see'>Constellation</a>\n📮 You keep copying between two AI tools → <a href='https://talirezun.substack.com/p/stop-playing-postman-why-i-built'>Stop Playing Postman</a>\n🏭 You work with more than one agent → <a href='https://talirezun.substack.com/p/first-steps-towards-the-software'>First Steps Towards the Software Factory</a>", "url": "https://talirezun.substack.com/", "source": "Substack"},
+"2027-01-01": {"quote": "🍾 <b>May the only bottleneck in 2027 be the one on the bottle.</b>\n<a href='https://www.linkedin.com/feed/update/urn:li:activity:7543626145955762176/'>→ Read Dr. Tali's post</a>\n\n🎄 <b>Dr. Tali's holiday reading list</b>\nNot homework, just a trade: one episode less, one article more. Pick by what you're working on:\n🧭 Someone at dinner asks if AI is dangerous → <a href='https://talirezun.substack.com/p/between-progress-and-precaution'>Between Progress and Precaution</a>\n🌊 You want the opening lecture again, in full → <a href='https://talirezun.substack.com/p/read-write-own-think'>Read, Write, Own, Think</a>\n📣 You built something and nobody knows yet → <a href='https://talirezun.substack.com/p/the-founder-is-the-front-page'>The Founder Is the Front Page</a>\n✨ You want to see where an answer came from → <a href='https://talirezun.substack.com/p/constellation-an-answer-you-can-see'>Constellation</a>\n📮 You keep copying between two AI tools → <a href='https://talirezun.substack.com/p/stop-playing-postman-why-i-built'>Stop Playing Postman</a>\n🏭 You work with more than one agent → <a href='https://talirezun.substack.com/p/first-steps-towards-the-software'>First Steps Towards the Software Factory</a>", "url": "https://talirezun.substack.com/", "source": "Substack"},
     }
 
     lines = []
@@ -291,6 +292,10 @@ def build_briefing():
     if date_key == "2026-12-25":
         # 24 Dec: Nardus - special edition, "Christmas Day Briefing"
         lines.append("🎄 <b>NAVIGATOR CHRISTMAS DAY BRIEFING</b>")
+        lines.append(today_label() + " · <i>Special edition</i>")
+    elif date_key == "2027-01-01":
+        # 30 Dec: Nardus - New Year's Day special edition
+        lines.append("🎆 <b>NAVIGATOR NEW YEAR'S DAY BRIEFING</b>")
         lines.append(today_label() + " · <i>Special edition</i>")
     else:
         lines.append("🧭 <b>NAVIGATOR DAILY BRIEFING</b>")
@@ -467,6 +472,7 @@ def build_briefing():
         "2026-12-29": "Kapusta's Chapter 9 calls AI a pattern amplifier, not a pattern creator: it makes good logic better and bad logic worse, faster and broader. Over Christmas, hackers using AI breached more than 50 Chinese payment firms. Dr. Tali's holiday reading list is still open. Before January, which pattern of yours would you be glad to see multiplied by ten?",
         "2026-12-30": "Kapusta's Chapter 10 says trust is a specific form of reputational capital, and it compounds. This week Anthropic apologised for a hidden device check in Claude Desktop: trust spent in days takes months to rebuild. Dr. Tali wishes you a 2027 where the only bottleneck is on the bottle. Who in your tribe made your year easier, and have you told them?",
         "2026-12-31": "Last day of 2026, and a year of real work from every tribe. Kapusta's Chapter 11 reminds us that what we build compounds slowly. Dr. Tali's new post: he used to lose most of what he read. Tonight, look back once: what is one thing your team did together this year that none of you could have done alone? Happy New Year, Vanguard.",
+        "2027-01-01": "Happy New Year, Vanguard. 2027 starts today, and it starts clean. Kapusta opens Chapter 12 with a hard truth: AI will equalise most skills, so what will set you apart is trust, reputation, judgment and the way you bring people together. AI cannot copy those, and every tribe already has them. Pick one bold thing your team will build by March, and say it out loud today.",
     }
     lines.append(vanguard_teams_lines.get(date_key, "The reputation you are building today was started by how you showed up last month. What are you adding to the ledger this week?"))
     if date_key == "2026-08-10":
@@ -1643,7 +1649,7 @@ def build_briefing():
     if date_key < "2026-08-03":
         lines.append("📲 Vanguard — want this briefing every morning at 08:00 CAT? Message /addme to @CotNavigatorBot on Telegram and you're in.")
         lines.append("")
-    lines.append("🎄 Merry Christmas, Vanguard. Navigator out." if date_key == "2026-12-25" else "⚡ Navigator out.")
+    lines.append("🎄 Merry Christmas, Vanguard. Navigator out." if date_key == "2026-12-25" else "🎆 Happy New Year, Vanguard. Let's go. Navigator out." if date_key == "2027-01-01" else "⚡ Navigator out.")
 
     return "\n".join(lines)
 
@@ -1721,7 +1727,7 @@ def build_model_answer():
     lines.append("")
     lines.append(tali["model_answer"])
     lines.append("")
-    lines.append("🎄 Merry Christmas, Vanguard. Navigator out." if date_key == "2026-12-25" else "⚡ Navigator out.")
+    lines.append("🎄 Merry Christmas, Vanguard. Navigator out." if date_key == "2026-12-25" else "🎆 Happy New Year, Vanguard. Let's go. Navigator out." if date_key == "2027-01-01" else "⚡ Navigator out.")
     return "\n".join(lines)
 
 def send_test():
